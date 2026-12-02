@@ -244,7 +244,7 @@
  "Add phrases (for example \"LFM\") and pick the channels to watch. When someone says one, the whisper sound plays and a small toast shows who said it; click it to whisper them. Your own lines never ring.": "加入詞句（例如「LFM」）並挑選要關注的頻道。有人說出其中一個時，會播放密語音效，並顯示一個小通知，告訴你是誰說的；點擊它即可密語對方。你自己說的話不會觸發。",
  "The combined bag is switched on once, not at every login, and given back when you switch the module off.": "合併背包只會開啟一次，不是每次登入都開啟，並在你關閉模組時還原。",
  "Sort sits beside the search box where the game can sort bags, and search dimming is kept.": "在遊戲可以整理背包的地方，「整理」位於搜尋框旁，並保留搜尋變暗的效果。",
- "In combat the bag keeps its layout and catches up when combat ends.": "戰鬥中背包會保持它的版面配置，並在戰鬥結束時跟上更新。",
+ "The sections hold in a fight too, when you open the bag or loot comes in.": "戰鬥中打開背包或拾取戰利品時，分區也照樣保留。",
  "One switch under {ui:Bars and bags} gives back the plain grid at once.": "「{ui:Bars and bags}」中的一個開關會立即換回簡單的格線。",
  "The combined backpack, in sections with a Sort button and a search box": "合併背包，分成多個區段，附有「整理」按鈕和搜尋框",
  "The combined backpack, in sections with a Sort button and a search box.": "合併背包，分成多個區段，附有「整理」按鈕和搜尋框。",
@@ -1343,5 +1343,17 @@
  "Other languages": "其他語言",
  "Profile names keep the letters of every language, a typed decimal comma counts on a comma client, large numbers use the client's thousands mark, and the group board reads Chinese posts written without spaces.": "設定檔名稱保留任何語言的字母，在以逗號作小數點的用戶端上輸入的小數逗號會被辨識，大數字使用用戶端的千位分隔符號，隊伍公告板能讀取不帶空格的中文貼文。",
  "Quests, chat and tools": "任務、聊天與工具",
- "Quest reward cards link on Shift-click and try on with Ctrl-click, Shift-click on a quest links it while a chat box is open, a module switched off in a fight does nothing it had queued, and a fade that turns back starts from where it is.": "任務獎勵卡可以 Shift-點擊連結、Ctrl-點擊試穿，聊天輸入框開啟時 Shift-點擊任務會連結它，戰鬥中關閉的模組不會再執行它排好的事，回頭的淡出會從目前位置開始。"
+ "Quest reward cards link on Shift-click and try on with Ctrl-click, Shift-click on a quest links it while a chat box is open, a module switched off in a fight does nothing it had queued, and a fade that turns back starts from where it is.": "任務獎勵卡可以 Shift-點擊連結、Ctrl-點擊試穿，聊天輸入框開啟時 Shift-點擊任務會連結它，戰鬥中關閉的模組不會再執行它排好的事，回頭的淡出會從目前位置開始。",
+ "Bug log": "錯誤日誌",
+ "The Feedback page's {ui:Bug log} card keeps the errors Vanguard catches after you log out, each with where you were and how the UI stood; {ui:Note a bug} adds your own words and a screenshot, and {ui:Open the bug log} lists the newest entries.": "意見回饋頁面的「{ui:Bug log}」卡片會在你登出後保留 Vanguard 攔截到的錯誤，每一筆都附上你當時所在的位置和介面的狀態；「{ui:Note a bug}」會加上你自己寫的話和一張截圖，「{ui:Open the bug log}」會列出最新的項目。",
+ "Bars and bags": "快捷列與背包",
+ "A mouse click on a Vanguard bar acts when you let go, so dragging a button to another slot never uses it, and the bag keeps its sections in a fight instead of falling back to one grid.": "在 Vanguard 的快捷列上用滑鼠點擊會在放開時生效，所以把按鈕拖到另一個格子時絕不會使用它；背包在戰鬥中也保留分區，不會退回成單一格線。",
+ "Fights and raids": "戰鬥與團隊",
+ "A moved window, the talking head and the Cooldown Manager rows keep Vanguard's spots in a fight, and raid tiles keep their icons and layout when the raid grows past 10 or 25.": "移動過的視窗、對話頭像和冷卻管理器的各列在戰鬥中保持在 Vanguard 的位置上；團隊超過 10 人或 25 人時，團隊格也保留它們的圖示和版面。",
+ "Keys, setup and profiles": "按鍵、設定與設定檔",
+ "Key setup's {ui:Apply} shows a spell learned while it was open, setup keeps its backups until it ends, so {ui:Undo setup} puts back the profile from before setup, and reset questions act on the profile they asked about.": "按鍵設定的「{ui:Apply}」會顯示在它開啟期間學會的法術，設定會保留備份直到結束，所以「{ui:Undo setup}」能放回設定之前的設定檔；重設問題會作用於它所詢問的那個設定檔。",
+ "Town, quests and chat": "城鎮、任務與聊天",
+ "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.": "商人處的「{ui:Max}」按該行所寫的數量購買；開啟的物品在遊戲的購買分頁上時，拍賣清單會繼續搜尋；戰鬥中的任務對話只在一個視窗中顯示；聊天分頁的「{ui:Rename}」只作用於它自己的分頁。",
+ "Frames, plates and tools": "框架、名條與工具",
+ "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隱藏的能量會顯示你選擇的百分比或缺少的數量，只顯示名字的名條會採用晚到的職業顏色；在正式服上，「{ui:Decline group invites from strangers}」又能拒絕邀請了。"
 }

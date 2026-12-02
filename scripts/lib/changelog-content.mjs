@@ -537,10 +537,25 @@ RELEASE_NOTES["v0.9.9"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.10"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "Bug log", text: "The Feedback page's {ui:Bug log} card keeps the errors Vanguard catches after you log out, each with where you were and how the UI stood; {ui:Note a bug} adds your own words and a screenshot, and {ui:Open the bug log} lists the newest entries.", from: [907] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Bars and bags", text: "A mouse click on a Vanguard bar acts when you let go, so dragging a button to another slot never uses it, and the bag keeps its sections in a fight instead of falling back to one grid.", from: [904, 913] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Fights and raids", text: "A moved window, the talking head and the Cooldown Manager rows keep Vanguard's spots in a fight, and raid tiles keep their icons and layout when the raid grows past 10 or 25.", from: [908, 909] },
+      { label: "Keys, setup and profiles", text: "Key setup's {ui:Apply} shows a spell learned while it was open, setup keeps its backups until it ends, so {ui:Undo setup} puts back the profile from before setup, and reset questions act on the profile they asked about.", from: [909, 913] },
+      { label: "Town, quests and chat", text: "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.", from: [909, 912] },
+      { label: "Frames, plates and tools", text: "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.", from: [913] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.9 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.10 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.9",
+  after: "v0.9.10",
   groups: [],
 };
