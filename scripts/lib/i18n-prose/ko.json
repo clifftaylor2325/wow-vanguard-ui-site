@@ -1355,5 +1355,7 @@
  "Town, quests and chat": "마을, 퀘스트와 대화",
  "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.": "상인의 {ui:Max}은(는) 해당 줄에 적힌 만큼 사고, 경매 목록은 연 아이템이 게임의 구매 탭에 있는 동안 검색을 계속하며, 전투 중 퀘스트 대화는 창 하나에만 표시되고, 대화 탭의 {ui:Rename}은(는) 자기 탭에만 적용됩니다.",
  "Frames, plates and tools": "프레임, 이름표와 도구",
- "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "숨긴 자원은 고른 퍼센트나 부족한 양을 보여 주고, 이름만 있는 이름표는 늦게 도착한 직업 색상을 받으며, 리테일에서 {ui:Decline group invites from strangers}이(가) 다시 초대를 거절합니다."
+ "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "숨긴 자원은 고른 퍼센트나 부족한 양을 보여 주고, 이름만 있는 이름표는 늦게 도착한 직업 색상을 받으며, 리테일에서 {ui:Decline group invites from strangers}이(가) 다시 초대를 거절합니다.",
+ "Heraldic banners": "문장 깃발",
+ "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.": "{ui:Standards} 배치에서는 큰 깃발에 놋쇠 가로대, 술 장식, 음영이 들어간 머리띠가 있는 문장 장식이 붙고, 레벨과 이름은 깃발 위 이름판 가운데에 놓이며, 전투 중 표시는 모든 배치에서 배지가 됩니다."
 }

@@ -1355,5 +1355,7 @@
  "Town, quests and chat": "城鎮、任務與聊天",
  "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.": "商人處的「{ui:Max}」按該行所寫的數量購買；開啟的物品在遊戲的購買分頁上時，拍賣清單會繼續搜尋；戰鬥中的任務對話只在一個視窗中顯示；聊天分頁的「{ui:Rename}」只作用於它自己的分頁。",
  "Frames, plates and tools": "框架、名條與工具",
- "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隱藏的能量會顯示你選擇的百分比或缺少的數量，只顯示名字的名條會採用晚到的職業顏色；在正式服上，「{ui:Decline group invites from strangers}」又能拒絕邀請了。"
+ "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隱藏的能量會顯示你選擇的百分比或缺少的數量，只顯示名字的名條會採用晚到的職業顏色；在正式服上，「{ui:Decline group invites from strangers}」又能拒絕邀請了。",
+ "Heraldic banners": "紋章旗幟",
+ "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.": "在 {ui:Standards} 版面下，大旗幟換上紋章裝飾，帶有黃銅橫桿、流蘇和有陰影的頂部飾帶，等級和名字置中顯示在旗幟上方的名牌上，戰鬥中標記在每種版面中都變成一枚徽章。"
 }

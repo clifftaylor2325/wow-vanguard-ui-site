@@ -539,6 +539,7 @@ RELEASE_NOTES["v0.9.9"] = { groups: [
 
 RELEASE_NOTES["v0.9.10"] = { groups: [
     { id: "new", title: "New", items: [
+      { label: "Heraldic banners", text: "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.", from: [914] },
       { label: "Bug log", text: "The Feedback page's {ui:Bug log} card keeps the errors Vanguard catches after you log out, each with where you were and how the UI stood; {ui:Note a bug} adds your own words and a screenshot, and {ui:Open the bug log} lists the newest entries.", from: [907] },
     ] },
     { id: "improved", title: "Improved", items: [

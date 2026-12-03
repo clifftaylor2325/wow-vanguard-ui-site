@@ -1355,5 +1355,7 @@
  "Town, quests and chat": "城镇、任务与聊天",
  "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.": "商人处的“{ui:Max}”按该行所写的数量购买；打开的物品在游戏的购买标签上时，拍卖清单会继续搜索；战斗中的任务对话只在一个窗口中显示；聊天标签的“{ui:Rename}”只作用于它自己的标签。",
  "Frames, plates and tools": "框体、姓名板与工具",
- "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隐藏的能量会显示你选择的百分比或缺少的数量，只显示名字的姓名板会采用晚到的职业颜色；在正式服上，“{ui:Decline group invites from strangers}”又能拒绝邀请了。"
+ "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隐藏的能量会显示你选择的百分比或缺少的数量，只显示名字的姓名板会采用晚到的职业颜色；在正式服上，“{ui:Decline group invites from strangers}”又能拒绝邀请了。",
+ "Heraldic banners": "纹章旗帜",
+ "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.": "在 {ui:Standards} 布局下，大旗帜换上纹章装饰，带有黄铜横杆、流苏和有阴影的顶部饰带，等级和名字居中显示在旗帜上方的名牌上，战斗中标记在每种布局中都变成一枚徽章。"
 }
