@@ -10,16 +10,23 @@ export const SHOT_GROUPS = [
   {
     "id": "first-look",
     "title": "First look",
-    "intro": "The default layout, the setup wizard and the options window.",
+    "intro": "The HUD, the setup wizard and the options window.",
     "shots": [
       {
         "file": "01-hud-overview",
         "w": 1600,
-        "h": 899,
-        "alt": "The default layout",
-        "caption": "The default layout: your frames either side of your character, the action bars, the quest tracker and the info strip under the minimap, and the bag and menu bar in the corner.",
-        "next": false,
-        "retake": true
+        "h": 900,
+        "alt": "Vanguard in the game",
+        "caption": "Your frame and your target's either side of the crest under your character, the action bars, the quest tracker and the info strip under the minimap, the meter, and the bag and menu bar in the corner.",
+        "next": false
+      },
+      {
+        "file": "01b-hud-standards",
+        "w": 1600,
+        "h": 900,
+        "alt": "The {ui:Standards} layout",
+        "caption": "The {ui:Standards} layout: your frame and your target's stand as tall banners either side of your character.",
+        "next": false
       },
       {
         "file": "02-setup-wizard",
@@ -32,21 +39,19 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "03-options-general",
-        "w": 1041,
-        "h": 815,
+        "w": 812,
+        "h": 1111,
         "alt": "The options window",
         "caption": "The options window (/vg): General, with a live preview at the top and the page list on the left.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "04-options-modules",
-        "w": 1041,
-        "h": 815,
+        "w": 812,
+        "h": 1111,
         "alt": "The Modules page",
         "caption": "The Modules page: every part is a module you can switch off, and an off module costs nothing.",
-        "next": false,
-        "retake": true
+        "next": false
       }
     ]
   },
@@ -58,29 +63,26 @@ export const SHOT_GROUPS = [
       {
         "file": "05-unlock-mode",
         "w": 1600,
-        "h": 899,
+        "h": 900,
         "alt": "Unlock mode",
         "caption": "Unlock mode (/vg unlock): a handle on every frame, a grid, and {ui:Exit without saving} or {ui:Save and lock} at the top.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "06-mover-popover",
-        "w": 475,
-        "h": 525,
+        "w": 570,
+        "h": 425,
         "alt": "Right-click a handle for its anchor, offsets, scale, opacity and whether it matches another frame's width or height",
         "caption": "Right-click a handle for its anchor, offsets, scale, opacity and whether it matches another frame's width or height.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "07a-profile-picker",
-        "w": 1041,
-        "h": 815,
+        "w": 812,
+        "h": 1111,
         "alt": "The profile picker in the options header, with the backups Vanguard keeps beside each profile",
         "caption": "The profile picker in the options header, with the backups Vanguard keeps beside each profile.",
-        "next": false,
-        "retake": true
+        "next": false
       }
     ]
   },
@@ -91,75 +93,67 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "08-theme-slate-brass",
-        "w": 1145,
-        "h": 875,
+        "w": 812,
+        "h": 1111,
         "alt": "Slate and brass, the default",
         "caption": "Slate and brass, the default.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08a-theme-contrast",
-        "w": 1135,
-        "h": 836,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:High contrast}",
         "caption": "{ui:High contrast}: opaque panels and white text.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08b-theme-vellum",
-        "w": 1073,
-        "h": 834,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Vellum and ink}",
         "caption": "{ui:Vellum and ink}: a warm dark with cream text.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08c-theme-classic",
-        "w": 1063,
-        "h": 827,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Classic look}",
         "caption": "{ui:Classic look}: dark leather and bronze.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08d-theme-midnight",
-        "w": 1061,
-        "h": 823,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Midnight}",
         "caption": "{ui:Midnight}.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08e-theme-obsidian",
-        "w": 1055,
-        "h": 823,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Obsidian}",
         "caption": "{ui:Obsidian}.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08f-theme-moss",
-        "w": 1090,
-        "h": 818,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Moss}",
         "caption": "{ui:Moss}.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "08g-theme-ember",
-        "w": 1081,
-        "h": 848,
+        "w": 812,
+        "h": 1111,
         "alt": "{ui:Ash and ember}",
         "caption": "{ui:Ash and ember}.",
-        "next": false,
-        "retake": true
+        "next": false
       }
     ]
   },
@@ -170,30 +164,27 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "10-bags",
-        "w": 602,
-        "h": 464,
+        "w": 690,
+        "h": 730,
         "alt": "The combined backpack, in sections with a Sort button and a search box",
         "caption": "The combined backpack, in sections with a Sort button and a search box.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "11-bag-menu-bar",
-        "w": 390,
-        "h": 182,
+        "w": 355,
+        "h": 110,
         "alt": "The bag and menu bar in the corner",
         "caption": "The bag and menu bar in the corner: a bar on each bag slot shows how full it is.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "12-game-windows",
-        "w": 1206,
-        "h": 843,
-        "alt": "The character pane in Vanguard's look, with durability on each slot",
-        "caption": "The character pane in Vanguard's look, with durability on each slot.",
-        "next": false,
-        "retake": true
+        "w": 665,
+        "h": 535,
+        "alt": "The character pane in Vanguard's look",
+        "caption": "The character pane in Vanguard's look, with your stats beside the model.",
+        "next": false
       }
     ]
   },
@@ -204,12 +195,11 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "14-merchant",
-        "w": 528,
-        "h": 934,
+        "w": 375,
+        "h": 505,
         "alt": "A merchant's window",
         "caption": "A merchant's window.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "15-quest-dialog",
@@ -222,21 +212,19 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "16-quest-log",
-        "w": 1018,
-        "h": 632,
-        "alt": "The quest log, with zones folded and the chosen quest's text and buttons",
-        "caption": "The quest log, with zones folded and the chosen quest's text and buttons.",
-        "next": false,
-        "retake": true
+        "w": 680,
+        "h": 475,
+        "alt": "The quest log, by zone, with the chosen quest's text and buttons",
+        "caption": "The quest log, by zone, with the chosen quest's text and buttons.",
+        "next": false
       },
       {
         "file": "17-quest-tracker",
-        "w": 366,
-        "h": 195,
+        "w": 290,
+        "h": 325,
         "alt": "The quest tracker",
         "caption": "The quest tracker under the info strip, with its objectives and a quest item button.",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "18-trainer-train-all",
@@ -265,48 +253,51 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "20-party-preview",
-        "w": 379,
-        "h": 573,
+        "w": 280,
+        "h": 490,
         "alt": "Party frames growing up from just above your player frame",
         "caption": "Party frames growing up from just above your player frame (shown with /vg preview party).",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "21-raid-preview-25",
-        "w": 728,
-        "h": 507,
+        "w": 560,
+        "h": 270,
         "alt": "A raid of 25, with roles, a dead and an offline tile",
         "caption": "A raid of 25, with roles, a dead and an offline tile (/vg preview 25).",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "21b-raid-preview-40",
-        "w": 589,
-        "h": 439,
+        "w": 445,
+        "h": 335,
         "alt": "A raid of 40 drawn smaller so it fits",
         "caption": "A raid of 40 drawn smaller so it fits (/vg preview 40).",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "21c-raid-preview-10",
-        "w": 345,
-        "h": 550,
+        "w": 295,
+        "h": 335,
         "alt": "A raid of 10",
         "caption": "A raid of 10 (/vg preview 10).",
-        "next": false,
-        "retake": true
+        "next": false
       },
       {
         "file": "22-click-casting",
-        "w": 1184,
-        "h": 852,
+        "w": 812,
+        "h": 1111,
         "alt": "Click casting",
-        "caption": "Click casting: keys while hovering a frame, and a Try it tile.",
-        "next": false,
-        "retake": true
+        "caption": "Click casting: the keys that cast a spell on the frame you hover.",
+        "next": false
+      },
+      {
+        "file": "22b-click-casting-try-it",
+        "w": 812,
+        "h": 1111,
+        "alt": "Click casting's Try it tile",
+        "caption": "Click casting's Try it tile: hover it and press a key or click to see what would happen, without casting.",
+        "next": false
       }
     ]
   },

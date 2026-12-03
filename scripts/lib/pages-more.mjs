@@ -1040,6 +1040,6 @@ export function screenshotsPage(model, loc = EN) {
     body: `${pageHero(loc.t("title./screenshots/"), lead)}
 ${glance([count, ...(model && !model.same ? [loc.p("Shots of things only the next release has hide with the rest of it")] : []), ...(n ? [loc.p(`The same pictures sit beside their module on <a href="/features/">Features</a>`)] : [])])}
 <div class="dis-grid">${SHOT_GROUPS.map((g) => shotGroup(g, loc)).join("\n")}</div>
-${n ? `<p class="small">${loc.p("Taken in WoW Forever with the default Slate and brass look. Names of other players are blurred or cropped out.")}</p>` : ""}`,
+${n ? `<p class="small">${loc.p("Taken in WoW Forever, in the Slate and brass look unless the caption names another. Names of other players are blurred or cropped out.")}</p>` : ""}`,
   };
 }

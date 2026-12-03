@@ -118,11 +118,11 @@ function highlightCard(m, version, loc) {
 </a></li>`;
 }
 
-// The layout at a glance: a real screenshot of the default layout, with what is in it.
+// The layout at a glance: a real screenshot of the HUD, with its caption (what is in it).
 function layoutShot(loc) {
-  const layout = "The default layout in the game: player and target frames either side of your character, your cast bar between them, the action bars underneath, the quest tracker and an info strip under the square minimap, and the bag and menu bar in the corner.";
-  const more = readyShots().length ? loc.p(`${layout} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(layout);
-  return `${shotFigure(shotByFile("01-hud-overview"), { caption: false, loc, sizes: "wide" })}
+  const shot = shotByFile("01-hud-overview");
+  const more = readyShots().length ? loc.p(`${shot.caption} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(shot.caption);
+  return `${shotFigure(shot, { caption: false, loc, sizes: "wide" })}
 <p class="small">${more}</p>`;
 }
 
