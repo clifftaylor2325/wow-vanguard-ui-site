@@ -307,7 +307,7 @@ export const LONGER = {
   Bags: [
     R("The combined bag is switched on once, not at every login, and given back when you switch the module off.", "switched on once, not at every login, and given back when you switch the module off"),
     R("Sort sits beside the search box where the game can sort bags, and search dimming is kept.", "with a Sort button beside the search box where the game can sort bags", "search dimming kept"),
-    R("In combat the bag keeps its layout and catches up when combat ends.", "in combat the bag keeps its layout and catches up when combat ends"),
+    R("The sections hold in a fight too, when you open the bag or loot comes in.", "the sections hold in combat too, opened in a fight or as loot comes in"),
     R("One switch under {ui:Bars and bags} gives back the plain grid at once.", "one switch under Bars and bags gives back the plain grid at once"),
   ],
   Merchant: [
@@ -383,7 +383,7 @@ export const LONGER = {
     R("The addons that share feeds bring what the strip needs, so with none of them installed it stays hidden.", "the addons that share feeds load it, so with none of them the strip stays hidden"),
   ],
   GameAlerts: [
-    R("Loss of control (stunned, feared...) shows a little above your character and the talking head at the top left, under the raid tools; hiding the talking head is your choice under {ui:Combat tools}.", "Loss of control (stunned, feared...) shows on a flat panel a little above your character", "the talking head on one at the top left", "under the raid tools", "or hidden; your choice under Combat tools)"),
+    R("Loss of control (stunned, feared...) shows a little above your character and the talking head at the top left, under the raid tools; hiding the talking head is your choice under {ui:Combat tools}.", "Loss of control (stunned, feared...) shows on a flat panel a little above your character", "the talking head on one at the top left", "under the raid tools", "your choice under Combat tools;"),
     R("The rare announcement is off until you switch it on under {ui:Combat tools}; it plays the raid warning sound with one chat line, out of combat and once per rare.", "(off until you switch it on, under Combat tools), a rare", "with the raid warning sound and one chat line, out of combat and once per rare"),
   ],
   InstancePrep: [
