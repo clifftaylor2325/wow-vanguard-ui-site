@@ -1357,5 +1357,9 @@
  "Frames, plates and tools": "框体、姓名板与工具",
  "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.": "隐藏的能量会显示你选择的百分比或缺少的数量，只显示名字的姓名板会采用晚到的职业颜色；在正式服上，“{ui:Decline group invites from strangers}”又能拒绝邀请了。",
  "Heraldic banners": "纹章旗帜",
- "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.": "在 {ui:Standards} 布局下，大旗帜换上纹章装饰，带有黄铜横杆、流苏和有阴影的顶部饰带，等级和名字居中显示在旗帜上方的名牌上，战斗中标记在每种布局中都变成一枚徽章。"
+ "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.": "在 {ui:Standards} 布局下，大旗帜换上纹章装饰，带有黄铜横杆、流苏和有阴影的顶部饰带，等级和名字居中显示在旗帜上方的名牌上，战斗中标记在每种布局中都变成一枚徽章。",
+ "Heraldic frames": "纹章框体",
+ "Under {ui:Centered} and {ui:The keep}, your frame and your target's wear a heraldic dress, with the level and name on one centred plate and a brass crossbar along the top, and the keep's wall gets merlons, a tower at each end and brass studs.": "在 {ui:Centered} 和 {ui:The keep} 下，你的框体和目标的框体换上纹章装饰：等级和名字显示在居中的名牌上，顶部有一根黄铜横杆；城堡的墙也加上了城垛、两端各一座塔和黄铜铆钉。",
+ "Chat beside the wall": "墙边的聊天框",
+ "Under {ui:The keep} the chat stays in its bottom-left corner when it clears the wall, and moves up over the wall's left end only when it would reach it.": "在 {ui:The keep} 下，聊天框不碰到墙时会留在左下角，只有会碰到墙时才移到墙的左端上方。"
 }

@@ -553,10 +553,19 @@ RELEASE_NOTES["v0.9.10"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.11"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Heraldic frames", text: "Under {ui:Centered} and {ui:The keep}, your frame and your target's wear a heraldic dress, with the level and name on one centred plate and a brass crossbar along the top, and the keep's wall gets merlons, a tower at each end and brass studs.", from: [916] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Chat beside the wall", text: "Under {ui:The keep} the chat stays in its bottom-left corner when it clears the wall, and moves up over the wall's left end only when it would reach it.", from: [916] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.10 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.11 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.10",
+  after: "v0.9.11",
   groups: [],
 };
