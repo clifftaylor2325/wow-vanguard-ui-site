@@ -755,7 +755,7 @@ test("no module on Features is shown by its key with an empty description", () =
   for (const key of ["HudText", "Coexist", "QuestArrow"]) assert.ok(info[key], `${key} is read from its own file`);
   const bare = Object.keys(info).filter((key) => { const card = featureCardOf(html, key); return card && card.includes("<p></p>"); });
   assert.deepEqual(bare, []);
-  assert.match(html, /<h2 id="other-addons">Other addons<\/h2>/, "the other-addons table keeps the id it was published with");
+  assert.match(html, /<h2 id="other-addons">Other addons<\/h2>/, "the other-addons section keeps the id it was published with");
   assert.ok(html.includes('<article class="card mod" id="other-addons-module"'), "the module card takes the other id");
   assert.equal(html.split('id="other-addons"').length, 2, "one element owns #other-addons");
 });
@@ -932,9 +932,14 @@ test("Settings lists a current row's release choices, with the next release's ne
   }
 });
 
-// The Feedback page counts the lines /vg status prints from the addon's own command, whatever its argument list.
-test("Feedback says how many lines /vg status prints, as counted in the addon", () => {
+// The Feedback page sends players to /vg report's one block once the release has it, or counts /vg status's lines before.
+test("Feedback asks for /vg report's block, or says how many lines /vg status prints in a release without it", () => {
   const slash = show(refs.release, "Core/Slash.lua");
+  if (/\{ "report",/.test(slash)) {
+    assert.match(page("feedback"), /<strong>Type <code>\/vg report<\/code><\/strong>\. It opens one block/);
+    assert.ok(page("feedback").includes("/vg report (paste the whole block):"), "the template asks for the block");
+    return;
+  }
   const body = slash.match(/local function statusCommand\([^)]*\)([\s\S]*?)\nend/)?.[1] || "";
   const lines = (body.match(/\bchat\(/g) || []).length;
   assert.ok(lines >= 2, "the status command was found");
@@ -1204,7 +1209,7 @@ test("Support: a page, a sidebar button, and one UTM-tagged Ko-fi ask each on In
 
 test("/feedback/: the copyable bug template only sends players to chat for errors when /vg errors does not exist", () => {
   const h = page("feedback");
-  const hasErrors = /Type <code>\/vg errors<\/code>/.test(h);
+  const hasErrors = /Type <code>\/vg (?:errors|report)<\/code>/.test(h);
   assert.equal(/failed to load/.test(h.slice(h.indexOf("Vanguard bug report"))), !hasErrors, "template and steps agree about /vg errors");
 });
 
@@ -1548,16 +1553,6 @@ test("quoted addon text and changelog labels use the page's language's marks", (
     assert.ok(/<strong>[^<]+：<\/strong>/.test(log), `${dir}: a full-width colon after a label`);
     assert.ok(!/<strong>[^<]+:<\/strong>/.test(log), `${dir}: no ASCII colon after a label`);
   }
-});
-
-// The Features search reaches the Other addons table: its section is a group and its rows are items, with no data-count so
-// the counter still counts modules (that "bagnon" opens it in a browser is checkOtherAddonsSearch in npm run shots).
-test("Features search covers the Other addons rows", () => {
-  const html = page("features");
-  assert.match(html, /data-items="\.mod, \.overlaps tbody tr" data-groups="\.area"/);
-  assert.match(html, /<details class="disclosure area"[^>]*>\s*<summary><h2 id="other-addons">/);
-  const table = html.match(/<table class="stack overlaps">[^]*?<\/table>/)[0];
-  assert.ok(!/data-count/.test(table), "the rows are not counted as modules");
 });
 
 // The mirror of "Retail only": rows of files the TOC loads on WoW Forever only, rows whose setting belongs to a module
