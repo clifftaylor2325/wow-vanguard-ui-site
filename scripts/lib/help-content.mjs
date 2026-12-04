@@ -41,6 +41,10 @@ export const FACTS = [
   ["perfRecipe", "rel", "README.md", /(To measure Vanguard's CPU cost yourself)/],
   ["perfSlows", "rel", "README.md", /(it slows every addon a little, so turn it off when done)/],
   ["reportHelp", "rel", "Core/Slash.lua", /"report"?,?\s+"?(one block to copy for a bug report[^"]*)"/],
+  ["bugLogKeeps", "rel", "Core/BugLog.lua", /"(Vanguard keeps the errors it catches after you log out, each with where you were and how the UI stood\.)"/],
+  ["bugLogOpen", "rel", "Core/BugLog.lua", /"button", "(Open the bug log)"/],
+  ["bugLogNote", "rel", "Core/BugLog.lua", /"button", "(Note a bug)"/],
+  ["bugLogNoteHelp", "rel", "Core/BugLog.lua", /"(Note a bug adds your own words and a screenshot; \/vg bug also notes what the mouse is over\.)"/],
   ["reportTitle", "rel", "Core/Slash.lua", /ns\.ShowText\("(Vanguard report: Ctrl\+C, then paste at [^"]+)"/],
 ];
 
@@ -86,6 +90,9 @@ export const SECTIONS = [
     { id: "report", q: "What do I put in a bug report?",
       a: `<p>Type <code>/vg report</code>: {reportHelp}. It opens in a box, already selected; the box's title says “{reportTitle}”. Paste it whole into the <a href="/feedback/">Feedback</a> form, with what you did and what happened.</p>`,
       src: ["Core/Slash.lua (report)"] },
+    { id: "bug-log", q: "The errors are gone after a reload or logout",
+      a: `<p><code>/vg errors</code> lists this session's errors only. Vanguard also keeps a bug log for your account: its {ui:Feedback} page in <code>/vg</code> says “{bugLogKeeps}” <strong>{bugLogOpen}</strong> there lists the newest entries, and <strong>{bugLogNote}</strong> adds a bug you saw yourself: “{bugLogNoteHelp}”</p><p>The game saves addon data only when you log out or reload, so a session that ends in a crash keeps nothing.</p>`,
+      src: ["Core/BugLog.lua (Bug log card)", "Core/Slash.lua (bug)"] },
     { id: "broken", q: "Everything is broken",
       a: `<p><code>/vg profile reset</code> asks first (“{profResetAsk}”), keeps a copy of the profile you're using, and puts it back to defaults (“{profReset}”); then reload.</p><p>To test without losing your settings, switch this character to a new, empty profile instead: <code>/vg profile Test</code>. It happens at your next reload: “{nextSwitch}” See <a href="/profiles/">Profiles</a>.</p>`,
       src: ["Core/Slash.lua (profile, profile reset)", "Core/Options.lua (Reset this profile)"] },

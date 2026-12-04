@@ -75,14 +75,14 @@ test("each language has a release feed with every release, linked from every pag
   }
 });
 
-test("Features lists every addon Vanguard notices at login, with the module it overlaps", () => {
+test("Features says what Vanguard does about other addons, and names none of them", () => {
   const lua = show("Modules/Coexist.lua");
   const block = (lua.match(/CX\.OVERLAPS = \{([\s\S]*?)\n\}/) || ["", ""])[1].replace(/--[^\n]*/g, "");
   const names = [...block.matchAll(/(?:^|\},)\s*(?:\["([^"]+)"\]|([A-Za-z_]\w*))\s*=\s*\{/gm)].map((m) => m[1] || m[2]);
   assert.ok(names.length > 20, "the release lists the other addons");
   const section = html("features").split('id="other-addons"')[1] || "";
-  for (const n of names) assert.ok(section.includes(`<code>${n}</code>`), `Features names ${n}`);
-  assert.match(section, /<a href="\/features\/#bags">Bags<\/a>/);
+  assert.match(section, /offers to turn Vanguard's part off or keep both/);
+  for (const n of names) assert.ok(!html("features").includes(`<code>${n}</code>`), `Features does not name ${n}`);
 });
 
 test("Credits has the press and privacy sections, and the crest drawing ships", () => {
