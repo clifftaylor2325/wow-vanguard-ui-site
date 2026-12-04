@@ -1378,5 +1378,11 @@
  "/vg report (paste the whole block):": "/vg report (collez tout le bloc) :",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "Ou tapez <code>/vg feedback</code> dans le jeu : il pose les mêmes questions et écrit un bloc à coller.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Tapez <code>/vg report</code></strong>. Il ouvre un bloc avec ce que disent <code>/vg status</code> et <code>/vg errors</code>, déjà sélectionné : appuyez sur <kbd>Ctrl</kbd>+<kbd>C</kbd> pour le copier, et gardez-le en entier.",
- "Can't copy it? Type out the lines that matter, or describe them.": "Impossible de le copier ? Recopiez les lignes importantes, ou décrivez-les."
+ "Can't copy it? Type out the lines that matter, or describe them.": "Impossible de le copier ? Recopiez les lignes importantes, ou décrivez-les.",
+ "Smoother windows": "Fenêtres plus nettes",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "Les fenêtres du jeu et celles de Vanguard se lisent chacune comme une seule fenêtre : un bord par fenêtre, des creux qui se rejoignent sur une seule ligne, et les lignes d’argent et de coût sur le panneau de la fenêtre plutôt que dans leurs propres cases.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Mettre en vente la dernière pile d’un objet ne provoque plus d’erreur d’icône, et la carte garde l’icône de l’objet.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "Le {ui:Calm HUD} ne provoque plus d’erreur sur une valeur de souris que le jeu garde secrète, et la porte du donjon suit l’icône de sort de votre barre d’incantation.",
+ "Selling at auction": "Vendre aux enchères"
 }

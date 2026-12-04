@@ -1378,5 +1378,11 @@
  "/vg report (paste the whole block):": "/vg report (cole o bloco inteiro):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "Ou digite <code>/vg feedback</code> no jogo: ele faz as mesmas perguntas e escreve um bloco para colar.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Digite <code>/vg report</code></strong>. Ele abre um bloco com o que <code>/vg status</code> e <code>/vg errors</code> dizem, já selecionado: pressione <kbd>Ctrl</kbd>+<kbd>C</kbd> para copiar e guarde tudo.",
- "Can't copy it? Type out the lines that matter, or describe them.": "Não consegue copiar? Digite as linhas importantes, ou descreva-as."
+ "Can't copy it? Type out the lines that matter, or describe them.": "Não consegue copiar? Digite as linhas importantes, ou descreva-as.",
+ "Smoother windows": "Janelas mais limpas",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "As janelas do jogo e as do Vanguard se leem cada uma como uma só janela: uma borda por janela, poços que se encontram numa única linha, e as linhas de dinheiro e de custo no painel da janela em vez de em caixas próprias.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Anunciar a última pilha de um item não dá mais erro de ícone, e o cartão mantém o ícone do item.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "O {ui:Calm HUD} não dá mais erro por um valor do mouse que o jogo mantém em segredo, e o portão da fortaleza segue o ícone de feitiço da sua barra de lançamento.",
+ "Selling at auction": "Vender em leilão"
 }

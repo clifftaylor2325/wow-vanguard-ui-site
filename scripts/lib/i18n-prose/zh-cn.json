@@ -1366,5 +1366,11 @@
  "/vg report (paste the whole block):": "/vg report（粘贴整个文本块）：",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "或者在游戏中输入 <code>/vg feedback</code>：它会问同样的问题，并写出一个可粘贴的文本块。",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>输入 <code>/vg report</code></strong>。它会打开一个文本块，包含 <code>/vg status</code> 和 <code>/vg errors</code> 的内容，并已选中：按 <kbd>Ctrl</kbd>+<kbd>C</kbd> 复制，完整保留。",
- "Can't copy it? Type out the lines that matter, or describe them.": "无法复制？把重要的行抄下来，或描述它们。"
+ "Can't copy it? Type out the lines that matter, or describe them.": "无法复制？把重要的行抄下来，或描述它们。",
+ "Smoother windows": "更平整的窗口",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "游戏窗口和 Vanguard 自己的窗口各自看起来像一个整体：每个窗口只有一条边，凹槽在同一条线上相接，金钱和费用行放在窗口面板上，而不是放在单独的框里。",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "上架某件物品的最后一组时不再出现图标错误，卡片也会保留物品的图标。",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "“{ui:Calm HUD}”不会再因为游戏保密的鼠标值而报错，城堡的城门会跟随你施法条的法术图标。",
+ "Selling at auction": "拍卖出售"
 }

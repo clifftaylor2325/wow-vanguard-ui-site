@@ -1372,5 +1372,11 @@
  "/vg report (paste the whole block):": "/vg report (den ganzen Block einfügen):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "Oder gib im Spiel <code>/vg feedback</code> ein: Es stellt dieselben Fragen und schreibt einen Block zum Einfügen.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Gib <code>/vg report</code> ein</strong>. Es öffnet einen Block mit dem, was <code>/vg status</code> und <code>/vg errors</code> sagen, bereits markiert: Drücke <kbd>Ctrl</kbd>+<kbd>C</kbd>, um ihn zu kopieren, und behalte alles davon.",
- "Can't copy it? Type out the lines that matter, or describe them.": "Kopieren klappt nicht? Tippe die wichtigen Zeilen ab oder beschreibe sie."
+ "Can't copy it? Type out the lines that matter, or describe them.": "Kopieren klappt nicht? Tippe die wichtigen Zeilen ab oder beschreibe sie.",
+ "Smoother windows": "Glattere Fenster",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "Spielfenster und Vanguards eigene wirken jeweils wie ein Fenster: eine Kante pro Fenster, Vertiefungen, die sich in einer einzigen Linie treffen, und Geld- und Kostenzeilen auf der Fensterfläche statt in eigenen Kästen.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Wenn du den letzten Stapel eines Gegenstands einstellst, erscheint kein Symbolfehler mehr, und die Karte behält das Symbol des Gegenstands.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "Das {ui:Calm HUD} löst keinen Fehler mehr bei einem Mauswert aus, den das Spiel geheim hält, und das Torhaus der Burg folgt dem Zaubersymbol deiner Zauberleiste.",
+ "Selling at auction": "Verkaufen im Auktionshaus"
 }

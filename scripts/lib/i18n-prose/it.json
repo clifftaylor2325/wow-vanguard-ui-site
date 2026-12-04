@@ -1378,5 +1378,11 @@
  "/vg report (paste the whole block):": "/vg report (incolla tutto il blocco):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "Oppure scrivi <code>/vg feedback</code> nel gioco: fa le stesse domande e scrive un blocco da incollare.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Scrivi <code>/vg report</code></strong>. Apre un blocco con ciò che dicono <code>/vg status</code> e <code>/vg errors</code>, già selezionato: premi <kbd>Ctrl</kbd>+<kbd>C</kbd> per copiarlo e tienilo tutto.",
- "Can't copy it? Type out the lines that matter, or describe them.": "Non riesci a copiarlo? Trascrivi le righe importanti, o descrivile."
+ "Can't copy it? Type out the lines that matter, or describe them.": "Non riesci a copiarlo? Trascrivi le righe importanti, o descrivile.",
+ "Smoother windows": "Finestre più pulite",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "Le finestre del gioco e quelle di Vanguard si leggono ognuna come una sola finestra: un bordo per finestra, incavi che si incontrano su una sola linea, e le righe di denaro e di costo sul pannello della finestra invece che in riquadri propri.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Mettere all’asta l’ultima pila di un oggetto non dà più un errore d’icona, e la scheda mantiene l’icona dell’oggetto.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "Il {ui:Calm HUD} non dà più errore per un valore del mouse che il gioco tiene segreto, e il portale della rocca segue l’icona dell’incantesimo della tua barra di lancio.",
+ "Selling at auction": "Vendere all’asta"
 }
