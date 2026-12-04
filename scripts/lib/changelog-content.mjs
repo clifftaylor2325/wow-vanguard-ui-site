@@ -562,10 +562,20 @@ RELEASE_NOTES["v0.9.11"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.12"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Smoother windows", text: "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.", from: [919, 921] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Selling at auction", text: "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.", from: [920] },
+      { label: "HUD", text: "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.", from: [918, 921] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.11 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.12 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.11",
+  after: "v0.9.12",
   groups: [],
 };

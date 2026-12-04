@@ -1366,5 +1366,11 @@
  "/vg report (paste the whole block):": "/vg report (블록 전체를 붙여 넣기):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "또는 게임에서 <code>/vg feedback</code>를 입력하세요. 같은 질문을 하고 붙여 넣을 블록 하나를 만들어 줍니다.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong><code>/vg report</code>를 입력하세요</strong>. <code>/vg status</code>와 <code>/vg errors</code>의 내용이 담긴 블록이 이미 선택된 채로 열립니다. <kbd>Ctrl</kbd>+<kbd>C</kbd>로 복사하고 전부 보관하세요.",
- "Can't copy it? Type out the lines that matter, or describe them.": "복사할 수 없나요? 중요한 줄을 직접 적거나 설명해 주세요."
+ "Can't copy it? Type out the lines that matter, or describe them.": "복사할 수 없나요? 중요한 줄을 직접 적거나 설명해 주세요.",
+ "Smoother windows": "더 매끄러운 창",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "게임 창과 Vanguard 자체 창이 각각 하나의 창처럼 보입니다. 창마다 테두리가 하나이고, 움푹한 칸들이 한 줄에서 만나며, 금액과 비용 줄이 별도의 상자 대신 창 패널 위에 놓입니다.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "아이템의 마지막 묶음을 경매에 올려도 더 이상 아이콘 오류가 나지 않고, 카드는 아이템 아이콘을 유지합니다.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "{ui:Calm HUD}은(는) 게임이 비밀로 두는 마우스 값 때문에 더 이상 오류를 내지 않고, 성채의 성문은 시전 바의 주문 아이콘을 따라갑니다.",
+ "Selling at auction": "경매 판매"
 }

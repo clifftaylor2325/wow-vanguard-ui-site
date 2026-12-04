@@ -16,7 +16,7 @@ export const MORE = {
   ComboPoints: { more: "Combo points for rogues and druids, above the player frame.",
     check: ["Combo points for rogues and druids above the player frame"], from: "Unit frames" },
   ClassBars: { more: "Shamans get their totems above the player frame (icon and time left; right-click one to destroy it), and druids their mana under it while bear or cat form shows rage or energy.",
-    check: ["Above it (clear of", "shamans get their totems (icon and time left; right-click one to destroy it", "under it, druids get their mana while bear or cat form shows rage or energy"], from: "Unit frames" },
+    check: ["Above it (clear of", "shamans get their totems (icon and time left; right-click one to destroy it", "under it, druids get their mana", "while bear or cat form shows rage or energy"], from: "Unit frames" },
   PowerTicks: { more: "A spark on your power bar counts down the five-second rule after each mana spell, or crosses the bar with every two-second energy tick.",
     check: ["a spark counts down the five-second rule after each mana spell, or crosses the bar with every two-second energy tick"], from: "Combat timers" },
   SwingTimer: { more: "One row per hand: main hand, off hand, and ranged for a hunter's Auto Shot. It's on for warriors, rogues, hunters, paladins, shamans and druids, dims while your target is out of reach, and can be set to always or never.",

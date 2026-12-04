@@ -1378,5 +1378,11 @@
  "/vg report (paste the whole block):": "/vg report (pega el bloque entero):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "O escribe <code>/vg feedback</code> en el juego: hace las mismas preguntas y escribe un bloque para pegar.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Escribe <code>/vg report</code></strong>. Abre un bloque con lo que dicen <code>/vg status</code> y <code>/vg errors</code>, ya seleccionado: pulsa <kbd>Ctrl</kbd>+<kbd>C</kbd> para copiarlo y guárdalo entero.",
- "Can't copy it? Type out the lines that matter, or describe them.": "¿No puedes copiarlo? Escribe las líneas importantes, o descríbelas."
+ "Can't copy it? Type out the lines that matter, or describe them.": "¿No puedes copiarlo? Escribe las líneas importantes, o descríbelas.",
+ "Smoother windows": "Ventanas más limpias",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "Las ventanas del juego y las de Vanguard se leen cada una como una sola ventana: un borde por ventana, huecos que se unen en una sola línea, y las líneas de dinero y coste sobre el panel de la ventana en vez de en cajas propias.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Poner a la venta el último montón de un objeto ya no da un error de icono, y la tarjeta conserva el icono del objeto.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "El {ui:Calm HUD} ya no da error por un valor del ratón que el juego mantiene en secreto, y la puerta de la fortaleza sigue el icono de hechizo de tu barra de lanzamiento.",
+ "Selling at auction": "Vender en subasta"
 }

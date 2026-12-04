@@ -1384,5 +1384,11 @@
  "/vg report (paste the whole block):": "/vg report (вставьте блок целиком):",
  "Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.": "Или введите в игре <code>/vg feedback</code>: он задаст те же вопросы и составит один блок для вставки.",
  "<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.": "<strong>Введите <code>/vg report</code></strong>. Откроется один блок с тем, что сообщают <code>/vg status</code> и <code>/vg errors</code>, уже выделенный: нажмите <kbd>Ctrl</kbd>+<kbd>C</kbd>, чтобы скопировать, и сохраните его целиком.",
- "Can't copy it? Type out the lines that matter, or describe them.": "Не получается скопировать? Перепишите важные строки или опишите их."
+ "Can't copy it? Type out the lines that matter, or describe them.": "Не получается скопировать? Перепишите важные строки или опишите их.",
+ "Smoother windows": "Аккуратнее окна",
+ "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.": "Окна игры и окна Vanguard читаются каждое как одно окно: одна кромка на окно, углубления сходятся в одну линию, а строки денег и стоимости стоят на панели окна, а не в отдельных рамках.",
+ "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Выставление последней пачки предмета больше не вызывает ошибку значка, и карточка сохраняет значок предмета.",
+ "HUD": "HUD",
+ "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "«{ui:Calm HUD}» больше не вызывает ошибку из-за значения мыши, которое игра держит в секрете, а ворота крепости следуют за значком заклинания вашей полосы заклинаний.",
+ "Selling at auction": "Продажа на аукционе"
 }
