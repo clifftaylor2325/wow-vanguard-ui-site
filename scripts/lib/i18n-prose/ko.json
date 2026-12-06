@@ -1372,5 +1372,14 @@
  "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "아이템의 마지막 묶음을 경매에 올려도 더 이상 아이콘 오류가 나지 않고, 카드는 아이템 아이콘을 유지합니다.",
  "HUD": "HUD",
  "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "{ui:Calm HUD}은(는) 게임이 비밀로 두는 마우스 값 때문에 더 이상 오류를 내지 않고, 성채의 성문은 시전 바의 주문 아이콘을 따라갑니다.",
- "Selling at auction": "경매 판매"
+ "Selling at auction": "경매 판매",
+ "A softer, rounder look": "더 부드럽고 둥근 모습",
+ "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.": "모서리는 기본적으로 둥글며, 카드나 컨트롤보다 창에서 더 둥글고, {ui:Square}은(는) 여전히 모양에 있습니다. 창 안쪽의 테두리는 부드럽고, 창의 진행 막대는 가는 게이지가 되며, 버튼과 드롭다운은 카드보다 한 단 위에 섭니다. HUD는 자체의 각진 모양을 유지합니다.",
+ "Options tabs": "옵션 탭",
+ "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.": "옵션 페이지는 탭을 한 줄에 두고 나머지는 {ui:More}에 넣으며, 모양은 묶음으로 나뉘고, 설정의 도움말은 그 ?를 가리키면 나타납니다.",
+ "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.": "은행이 한 덩어리로 보이고, HUD의 아래쪽 줄은 대화 패널과 하나의 면으로 보이며, 리테일에서는 던전 찾기의 준비 창과 특성 구성 대화 상자가 Vanguard 모양을 갖춥니다. 탈것에서는 1번 바가 탈것의 능력을 담고 게임의 탈것 바는 숨겨진 채로 남습니다.",
+ "Profiles": "프로필",
+ "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.": "전투 중 다시 불러오기를 해도 프로필의 편집 모드 배치가 유지되고, 배치 문자열이나 {ui:Copy here}(으)로 가져온 배치는 다음 다시 불러오기에 쓰이며, 0.9.13 이전에 만든 내 프로필 문자열도 원래 프로필과 그대로 맞습니다.",
+ "Keys and the keep": "단축키와 성채",
+ "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.": "단축키 설정은 바의 버튼 수를 넘는 버튼에 따로 이유를 알려 주고, 성채는 가방과 메뉴 바를 끌어 놓은 자리에서 잽니다."
 }

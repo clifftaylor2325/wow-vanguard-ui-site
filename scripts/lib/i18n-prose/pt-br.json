@@ -1384,5 +1384,14 @@
  "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Anunciar a última pilha de um item não dá mais erro de ícone, e o cartão mantém o ícone do item.",
  "HUD": "HUD",
  "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "O {ui:Calm HUD} não dá mais erro por um valor do mouse que o jogo mantém em segredo, e o portão da fortaleza segue o ícone de feitiço da sua barra de lançamento.",
- "Selling at auction": "Vender em leilão"
+ "Selling at auction": "Vender em leilão",
+ "A softer, rounder look": "Um visual mais suave e arredondado",
+ "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.": "Os cantos são arredondados por padrão, mais nas janelas do que nos cartões e controles, e {ui:Square} continua em Aparência; as bordas dentro das janelas são suaves, as barras de progresso nas janelas são medidores finos, e botões e menus suspensos ficam um degrau acima do cartão. O HUD mantém as próprias formas quadradas.",
+ "Options tabs": "Abas das opções",
+ "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.": "As páginas de opções mantêm as abas numa só fileira, o resto em {ui:More}, Aparência fica em grupos, e a dica de um ajuste aparece quando você aponta para o ? dele.",
+ "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.": "O banco é de uma peça só, a fileira de baixo do HUD se lê como uma única superfície com o painel do bate-papo, e no Retail a janela de pronto do localizador de masmorras e os diálogos de configurações de talentos ganham o visual do Vanguard. Num veículo, a barra 1 traz as habilidades do veículo e a barra de veículo do jogo continua oculta.",
+ "Profiles": "Perfis",
+ "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.": "Recarregar em combate mantém o layout do modo de Edição do perfil, um layout trazido por uma string de layout ou por {ui:Copy here} é usado no recarregamento seguinte, e a sua própria string de perfil de antes da 0.9.13 continua batendo com o perfil de onde veio.",
+ "Keys and the keep": "Teclas e a fortaleza",
+ "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.": "A configuração de teclas dá um motivo próprio a um botão além da quantidade de botões da barra, e a fortaleza mede a bolsa e a barra de menu onde ficam depois de arrastadas."
 }

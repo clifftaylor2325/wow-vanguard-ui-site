@@ -1390,5 +1390,14 @@
  "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "Выставление последней пачки предмета больше не вызывает ошибку значка, и карточка сохраняет значок предмета.",
  "HUD": "HUD",
  "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "«{ui:Calm HUD}» больше не вызывает ошибку из-за значения мыши, которое игра держит в секрете, а ворота крепости следуют за значком заклинания вашей полосы заклинаний.",
- "Selling at auction": "Продажа на аукционе"
+ "Selling at auction": "Продажа на аукционе",
+ "A softer, rounder look": "Более мягкий и округлый вид",
+ "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.": "Углы по умолчанию скруглены, у окон сильнее, чем у карточек и элементов управления, а «{ui:Square}» по-прежнему есть в разделе «Вид»; края внутри окон мягкие, полосы прогресса в окнах стали тонкими шкалами, а кнопки и выпадающие списки стоят на ступень выше своей карточки. Интерфейс боя сохраняет свои квадратные формы.",
+ "Options tabs": "Вкладки настроек",
+ "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.": "Страницы настроек держат вкладки в один ряд, остальное — под «{ui:More}», раздел «Вид» разбит на группы, а подсказка к настройке появляется, когда вы наводите на её ?.",
+ "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.": "Банк стал цельным, нижний ряд интерфейса боя читается как одна поверхность с панелью чата, а на Retail окно готовности поиска подземелий и диалоги наборов талантов получили вид Vanguard. В транспорте панель 1 держит способности транспорта, а панель транспорта игры остаётся скрытой.",
+ "Profiles": "Профили",
+ "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.": "Перезагрузка в бою сохраняет раскладку режима редактирования профиля, раскладка из строки раскладки или из «{ui:Copy here}» применяется при следующей перезагрузке, а ваша собственная строка профиля из версий до 0.9.13 по-прежнему совпадает с профилем, из которого она взята.",
+ "Keys and the keep": "Клавиши и крепость",
+ "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.": "Настройка клавиш называет отдельную причину для кнопки сверх числа кнопок панели, а крепость измеряет сумку и панель меню там, где они стоят после перетаскивания."
 }
