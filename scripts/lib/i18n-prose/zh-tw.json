@@ -1372,5 +1372,14 @@
  "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.": "上架某件物品的最後一組時不再出現圖示錯誤，卡片也會保留物品的圖示。",
  "HUD": "HUD",
  "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.": "「{ui:Calm HUD}」不會再因為遊戲保密的滑鼠值而出錯，城堡的城門會跟隨你施法條的法術圖示。",
- "Selling at auction": "拍賣出售"
+ "Selling at auction": "拍賣出售",
+ "A softer, rounder look": "更柔和、更圓潤的外觀",
+ "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.": "角預設是圓的，視窗比卡片和控制項更圓，「{ui:Square}」仍在外觀中；視窗內的邊緣是柔和的，視窗裡的進度條變成細長的計量條，按鈕和下拉選單比所在卡片高出一級。HUD 保留自己的方形外觀。",
+ "Options tabs": "選項分頁",
+ "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.": "選項頁面把分頁放在一列裡，其餘的放在「{ui:More}」下，外觀分成幾組，指向設定的 ? 時會顯示它的提示。",
+ "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.": "銀行成為一個整體，HUD 的底部一列和聊天面板看起來是同一塊面板，在正式服上地城搜尋器的就緒視窗和天賦設定對話框也換上了 Vanguard 外觀。在載具中，1 號快捷列放著載具的技能，遊戲自己的載具列保持隱藏。",
+ "Profiles": "設定檔",
+ "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.": "在戰鬥中重新載入會保留設定檔的編輯模式版面，透過版面字串或「{ui:Copy here}」帶來的版面會在下次重新載入時使用，你自己在 0.9.13 之前的設定檔字串仍與它來自的設定檔一致。",
+ "Keys and the keep": "按鍵與城堡",
+ "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.": "按鍵設定會為超出快捷列按鈕數量的按鈕給出單獨的原因，城堡會在背包和選單列拖動之後按它們所在的位置測量。"
 }

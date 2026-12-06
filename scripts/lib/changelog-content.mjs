@@ -572,10 +572,22 @@ RELEASE_NOTES["v0.9.12"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.13"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "A softer, rounder look", text: "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.", from: [925, 926, 927, 928] },
+      { label: "Options tabs", text: "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.", from: [926, 927, 928] },
+      { label: "Windows", text: "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.", from: [924, 925] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Profiles", text: "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.", from: [923, 928] },
+      { label: "Keys and the keep", text: "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.", from: [923] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.12 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.13 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.12",
+  after: "v0.9.13",
   groups: [],
 };
