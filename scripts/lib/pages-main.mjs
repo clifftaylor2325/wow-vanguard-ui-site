@@ -7,7 +7,7 @@ import { crestImg } from "./brand.mjs";
 import { AREAS } from "./model.mjs";
 import { MORE, longerRows, readmeSays } from "./features-content.mjs";
 import { EN, withoutReloadWords } from "./i18n-site.mjs";
-import { splitHelp, showSlots } from "./extract.mjs";
+import { checkedInGame, splitHelp, showSlots } from "./extract.mjs";
 
 // "September 27, 2026" in New York time, in the page's language.
 export function dateET(iso, loc = EN) {
@@ -178,6 +178,18 @@ export function launchCountdown(site, loc = EN) {
   return `<p class="hero-countdown" ${attrs}>${text}</p>`;
 }
 
+// Home's line on how far to trust this release: "checked in game" when every core path step passed on it in the game
+// (the addon's docs/smoke-results.json at the release), else that Vanguard is new; both say how to report a problem.
+function trustNotice(model, loc) {
+  const checked = checkedInGame(model.rel.checks, model.version);
+  const report = loc.p(`If something looks wrong, type <code>/vg feedback</code> in the game and it writes the report for you, or use the <a href="/feedback/">Feedback page</a>. The <a href="/help/#known-issues">known issues</a> are on Troubleshooting.`);
+  // Both leads are looked up every build, so each language's prose for the other one stays checked (and never stale).
+  const leads = [loc.p("<strong>Checked in game on v{version}.</strong> Before it shipped, all {n} steps every player meets were played on the release build and passed.", { version: esc(model.version), n: checked?.steps ?? 0 }),
+    loc.p("<strong>Vanguard is new and made by one person.</strong>")];
+  const lead = checked ? leads[0] : leads[1];
+  return `<div class="notice info early${checked ? " checked" : ""}"><p>${lead} ${report}</p></div>`;
+}
+
 export function homePage(model, loc = EN, site = null) {
   const { rel } = model;
   const relMods = model.modules.filter((m) => m.inRel);
@@ -207,7 +219,7 @@ ${homeTiles(loc)}
 
 ${disclosure({ id: "mock-h", title: loc.p("The layout at a glance"), open: "always", body: layoutShot(loc) })}
 
-<div class="notice info early"><p>${loc.p(`<strong>Vanguard is new and made by one person.</strong> If something looks wrong, type <code>/vg feedback</code> in the game and it writes the report for you, or use the <a href="/feedback/">Feedback page</a>. The <a href="/help/#known-issues">known issues</a> are on Troubleshooting.`)}</p></div>
+${trustNotice(model, loc)}
 
 ${disclosure({ id: "hl-h", title: loc.p("What's in v{version}", { version: esc(model.version) }), meta: loc.pn({ one: "{n} module", other: "{n} modules" }, n), body: `<p>${loc.p(`A few of its modules, in the words the addon uses on its own Modules page. <a href="/features/">All {n} are on Features</a>, and each can be turned off under <strong>/vg → {modules}</strong>.`, { n, modules: esc(loc.addon("Modules")) })}</p>
 <ul class="feats">${highlights.map((m) => highlightCard(m, model.version, loc)).join("\n")}</ul>` })}`,

@@ -453,7 +453,10 @@ test("player-facing copy describes the early release honestly", () => {
     .filter((f) => banned.test(fs.readFileSync(f, "utf8")))
     .map((f) => path.relative(dist, f));
   assert.deepEqual(bad, [], `old unverified wording found in dist/: ${bad.join(", ")}`);
-  assert.match(page(""), /<strong>Vanguard is new and made by one person\.<\/strong>/);
+  const rel = extractAddon(gitReader(cfg.sourcePath, meta.current));
+  const checked = EXTRACT.checkedInGame(rel.checks, rel.meta.Version);
+  const lead = checked ? new RegExp(`<strong>Checked in game on v${rel.meta.Version.replaceAll(".", "\\.")}\\.</strong> Before it shipped, all ${checked.steps} steps`) : /<strong>Vanguard is new and made by one person\.<\/strong>/;
+  assert.match(page(""), lead, "Home says the release was checked in game only when every core path step passed on it");
   assert.doesNotMatch(page(""), /None of this has been checked in game yet|early release/);
   for (const d of LANG_DIRS) assert.doesNotMatch(page(`${d}install`).match(/<footer[\s\S]*<\/footer>/)[0], /early release|still being checked/, `/${d}: the footer repeats the trust line`);
 });
@@ -1578,4 +1581,20 @@ test("Settings marks what only WoW Forever has, in every language", () => {
     assert.ok(loc.strings["badge.foreverOnly"].includes("WoW Forever"), `${loc.code} has its word for it`);
     assert.ok(page(`${loc.code}/settings`).includes(loc.strings["badge.foreverOnly"]), `${loc.code} page shows it`);
   }
+});
+
+test("checked in game: only a version whose every core path step has a pass, with the latest pass's date", () => {
+  const md = "intro\n## Core path (the 1.0 gate)\n\n- `1.3` Status\n- `14.8.3` Inside\n- `33.1084` One click\n\n## Report block\n- `9.9` not core\n";
+  assert.deepEqual(EXTRACT.coreSteps(md), ["1.3", "14.8.3", "33.1084"], "the core path's ids, from its own section only");
+  assert.deepEqual(EXTRACT.coreSteps("## Report block\n- `1.4` x\n"), [], "no section, no core path");
+  const core = ["1.3", "14.8.3"];
+  const pass = (step, build, date = "2026-12-09") => ({ step, build, date, result: "pass", note: "seen" });
+  assert.deepEqual(EXTRACT.checkedInGame({ core, ledger: [pass("1.3", "1.0.0", "2026-12-08"), pass("14.8.3", "1.0.0", "2026-12-10")] }, "1.0.0"), { steps: 2, date: "2026-12-10" });
+  assert.equal(EXTRACT.checkedInGame({ core, ledger: [pass("1.3", "1.0.0"), { ...pass("14.8.3", "1.0.0"), result: "partial" }] }, "1.0.0"), null, "a partial is no pass");
+  assert.equal(EXTRACT.checkedInGame({ core, ledger: [pass("1.3", "1.0.0"), pass("14.8.3", "0.9.13")] }, "1.0.0"), null, "a pass on another build doesn't count");
+  assert.equal(EXTRACT.checkedInGame({ core: [], ledger: [] }, "1.0.0"), null, "no core path, no claim");
+  assert.equal(EXTRACT.checkedInGame(undefined, "1.0.0"), null, "a ref without the files makes no claim");
+  const reader = (files) => ({ read: (f) => files[f] ?? null });
+  assert.deepEqual(EXTRACT.extractChecks(reader({ "docs/smoke-results.json": "{oops", "docs/SMOKE-TEST.md": md })), { ledger: [], core: ["1.3", "14.8.3", "33.1084"] }, "a ledger that doesn't parse counts as empty");
+  assert.deepEqual(EXTRACT.extractChecks(reader({})), { ledger: [], core: [] }, "an old release has neither file");
 });

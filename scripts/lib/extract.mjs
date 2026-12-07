@@ -944,6 +944,40 @@ export function specReader(reader) {
   return (file) => (file === "README.md" ? specText(reader) : reader.read(file));
 }
 
+// The step ids the "## Core path" section of SMOKE-TEST.md lists ("- `1.3` Status"), in order: the steps every
+// player meets, which a major release must pass in game (the addon's scripts/lib/smoke-results.mjs reads them the same way).
+export function coreSteps(md) {
+  const start = String(md || "").indexOf("\n## Core path");
+  if (start < 0) return [];
+  const rest = md.slice(start + 1);
+  const end = rest.indexOf("\n## ");
+  const section = end < 0 ? rest : rest.slice(0, end);
+  return [...section.matchAll(/^- `(\d+(?:\.\d+)*[a-z]?)` /gm)].map((m) => m[1]);
+}
+
+// The in-game results ledger (docs/smoke-results.json, a list; empty when a ref has none or it doesn't parse) and the
+// core path, for the "checked in game" line (checkedInGame).
+export function extractChecks(reader) {
+  let ledger;
+  try {
+    ledger = JSON.parse(reader.read("docs/smoke-results.json") || "[]");
+  } catch {
+    ledger = [];
+  }
+  return { ledger: Array.isArray(ledger) ? ledger : [], core: coreSteps(reader.read("docs/SMOKE-TEST.md")) };
+}
+
+// Whether a version was checked in game: every core path step has a pass recorded for it (build is the version), as
+// the release script requires before a major release. { steps, date } (the latest of those passes) or null.
+export function checkedInGame(checks, version) {
+  const passes = (checks?.ledger || []).filter((e) => e && e.build === version && e.result === "pass");
+  const core = checks?.core || [];
+  const passed = new Set(passes.map((e) => e.step));
+  if (!core.length || !core.every((id) => passed.has(id))) return null;
+  const date = passes.filter((e) => core.includes(e.step)).map((e) => String(e.date)).sort().at(-1);
+  return { steps: core.length, date };
+}
+
 // All data for one ref.
 export function extractAddon(reader) {
   // Vanguard.toc from 0.4.0; ForeverUI.toc in releases made before the rename.
@@ -967,6 +1001,7 @@ export function extractAddon(reader) {
     rowTips: extractRowTips(reader),
     theme: extractTheme(reader),
     setup: extractSetup(reader),
+    checks: extractChecks(reader),
     readme: specText(reader),
     license: reader.read("LICENSE") || "",
     has: (file) => reader.read(file) != null,
