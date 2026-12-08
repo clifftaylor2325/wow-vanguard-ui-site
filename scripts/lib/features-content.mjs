@@ -23,10 +23,10 @@ export const MORE = {
     check: ["a swing timer with a row per hand (main hand, off hand, and ranged for a hunter's Auto Shot)", "on for warriors, rogues, hunters, paladins, shamans and druids", "and can be set to always or never", "A row dims to 40% while your target is out of that hand's reach"], from: "Combat timers" },
   UnitExtras: { more: "Your threat on your target as a percent above the target frame, in the threat colors once you have aggro, and a glyph on the pet frame for a hunter pet's happiness: a green check happy, an amber triangle content, a red cross unhappy.",
     check: ["your threat on your target as a percent above the target frame (in the threat colors once you have aggro)", "a glyph on the pet frame for a hunter pet's happiness: a green check happy, an amber triangle content, a red cross unhappy"], from: "Readouts" },
-  RaidFrames: { more: "Tiles laid out in zones that never overlap: the name at the top, missing health, Dead or Offline under it, and the power bar along the bottom. By default, class colors are softened into the panel color so tiles read at a glance. A raid of more than 10 is drawn smaller so all 40 fit, and groups can be laid out as columns or as rows, so a big healing raid is wide and short.",
-    check: ["Laid out in zones that never overlap: name at the top, status (missing health, Dead, Ghost, Offline", "the power bar along the bottom", "Readable at a glance: class colors softened into the panel color by default", "A raid of more than 10 is also drawn smaller (80%, or 72% above 25) so all 40 fit", "Groups as columns (the default) or rows", "a big healing raid is wide and short"], from: "Raid frames; Centered layout" },
-  RaidAuras: { more: "The first debuff you can dispel, then up to two others (boss debuffs included), and your heals over time, lit while they're in their refresh window. A debuff you can dispel washes the tile in its type's color.",
-    check: ["the first debuff you can dispel, then up to two others (boss debuffs included)", "your HoTs, lit while they're in their refresh window", "A debuff you can dispel washes the tile in its type's color"], from: "Raid frames (Auras)" },
+  RaidFrames: { more: "Tiles laid out in zones that never overlap: the name at the top, missing health under it, Dead, Ghost or Offline as a whole word in the middle, and the power bar along the bottom. By default, class colors are softened into the panel color so tiles read at a glance. A raid of more than 10 is drawn smaller so all 40 fit, and groups can be laid out as columns or as rows, so a big healing raid is wide and short.",
+    check: ["Laid out in zones that never overlap: name at the top, the missing health under it, Dead, Ghost or Offline said whole in the middle of the tile", "the power bar along the bottom", "Readable at a glance: class colors softened into the panel color by default", "A raid of more than 10 is also drawn smaller (80%, or 72% above 25) so all 40 fit", "Groups as columns (the default) or rows", "a big healing raid is wide and short"], from: "Raid frames; Centered layout" },
+  RaidAuras: { more: "The first debuff you can dispel, then up to two others (boss debuffs included), and your heals over time, lit while they're in their refresh window. A debuff you can dispel colors the tile's edge in its type's color.",
+    check: ["the first debuff you can dispel, then up to two others (boss debuffs included)", "your HoTs, lit while they're in their refresh window", "A debuff you can dispel colors the tile's edge in its type's color"], from: "Raid frames (Auras)" },
   RaidHealing: { more: "Incoming heals and shields, an aggro strip, and a mark for a missing buff (hidden while the game hides auras, so it never cries wolf).",
     check: ["incoming heals and shields", "aggro strip, missing-buff marker (on a player who lacks a buff ticked", "hidden while the game hides auras", "so it never cries wolf"], from: "Raid frames (Healing)" },
   RaidStatus: { more: "Players out of range fade, with raid target icons, the ready check (a check, cross or three dots), a resurrection mark, the game's summon icon, a gold crown for the leader and a small diamond for assistants.",
@@ -53,8 +53,8 @@ export const MORE = {
     check: ["The bag buttons and the micro menu share one bar in the bottom-right corner", "Every button sits on a slot 24 pixels wide", "Each bag's slot has a thin bar along its bottom showing how full that bag is", "no more double XP bar", "and so are the clock and calendar button while the info strip shows them", "the armoured-man durability figure whenever the info strip is on"], from: "The game's extras, tidied" },
   Chat: { more: "Vanguard's skin on the chat, which starts in a spot at the bottom left under the frames. Chat has its own Small, Medium or Large text size on top of Vanguard's text size.",
     check: ["chat skin", "Chat starts in a bottom-left spot under the frames", "Chat has its own Small, Medium or Large on top"], from: "Everything else; Centered layout; Text size" },
-  Bags: { more: "One combined bag, with a Sort button, items bordered in their quality color, and sections for quest items, equipment, consumables, trade goods, other, junk and empty slots. The bank gets the same look.",
-    check: ["combined bag", "with a Sort button beside the search box", "item slots bordered in each item's quality color", "quest items, equipment, consumables, trade goods, other, junk (gray items", "and empty slots", "the bank in the same look"], from: "Everything else" },
+  Bags: { more: "One combined bag, with a Sort button, items bordered in their quality color, and cards for fresh loot, your own groups, quest items, equipment, consumables, trade goods, other, junk and free space. The bank gets the same look.",
+    check: ["combined bag", "with a Sort button beside the search box", "item slots bordered in each item's quality color", "(fresh loot, your own groups, quest items, equipment, consumables)", "(trade goods, other, junk and free space)", "the bank in the same look"], from: "Everything else" },
   Merchant: { more: "Repairs with your own gold and sells your gray items. The error line drops what the action bar already shows (ability not ready, not enough rage or energy, no target). Each part can be turned off.",
     check: ["repairs with your own gold and sells your gray items", "The error line drops what the action bar already shows (ability not ready, not enough rage or energy, no target", "Each can be turned off"], from: "At a merchant" },
   ChatExtras: { more: "Web addresses in chat become links you can click to copy. A Copy button (or /vg copy) opens the shown tab's recent chat as plain text. {ui:Short channel names} are on by default, and Ctrl + mouse wheel jumps to the top or bottom of a chat window.",
@@ -173,11 +173,11 @@ export const LONGER = {
   ],
   RaidAuras: [
     R("These small icons have no timer numbers.", "no timer numbers on these small icons"),
-    R("The color of a debuff you can dispel washes the tile from the bottom and colors its edge.", "washes the tile in its type's color from the bottom and colors its edge"),
+    R("A debuff you can dispel colors the tile's edge in its type's color, with no wash over the bar.", "colors the tile's edge in its type's color, with no wash over the bar"),
   ],
   RaidHealing: [
     R("Click casting and hover keys work on the tiles, and a hover key can carry Shift, Ctrl or Alt: with the pointer over a player, Shift-Q casts on them.", "a hover key can carry Shift, Ctrl or Alt: while the pointer is over a frame, Shift-Q casts on that player"),
-    R("Your target gets an accent edge, and the tile under the mouse a faint wash.", "an accent edge on your target, a faint wash under the mouse"),
+    R("Your target gets an accent ring just outside its tile, and the tile under the mouse a faint wash.", "an accent ring one pixel outside your target's tile", "a faint wash under the mouse"),
   ],
   RaidStatus: [
     R("The ready check, a summon or the resurrection mark shows big in the middle of the tile, and the missing-health text steps aside while they do.", "the ready check, a summon or the resurrection big in the center", "the missing-health text steps aside"),
@@ -307,7 +307,7 @@ export const LONGER = {
   Bags: [
     R("The combined bag is switched on once, not at every login, and given back when you switch the module off.", "switched on once, not at every login, and given back when you switch the module off"),
     R("Sort sits beside the search box where the game can sort bags, and search dimming is kept.", "with a Sort button beside the search box where the game can sort bags", "search dimming kept"),
-    R("The sections hold in a fight too, when you open the bag or loot comes in.", "the sections hold in combat too, opened in a fight or as loot comes in"),
+    R("The cards hold in a fight too, when you open the bag or loot comes in.", "the cards hold in combat too, opened in a fight or as loot comes in"),
     R("One switch under {ui:Bars and bags} gives back the plain grid at once.", "one switch under Bars and bags gives back the plain grid at once"),
   ],
   Merchant: [
