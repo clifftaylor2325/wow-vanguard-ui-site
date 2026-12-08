@@ -584,10 +584,24 @@ RELEASE_NOTES["v0.9.13"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.14"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "One-click setup", text: "Setup's Layout step has {ui:Use recommended for my role}: after backing up your profile it applies the layout marked for your role, your screen's preset and every step's recommended switches, then shows what changed with {ui:Undo setup}.", from: [932] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Options as cards", text: "Options pages are cards in one scrolling column, the page list is in two groups (combat, then the world), and {ui:Reset this page} is in the footer. A setting that needs a switch above it sits one step in and is greyed while that switch is off, a greyed button says why, and a slider's value can be typed.", from: [931] },
+      { label: "Inputs and buttons", text: "Edit boxes, check boxes and radios show their edge at rest, {ui:High contrast} gets stronger edges and states, buttons the game set flush against each other keep a small gap, and raised tiles you click lose their bevel.", from: [930] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "World map waypoints", text: "A waypoint another map addon sets with a Ctrl-click on the world map no longer raises a Lua error.", from: [935] },
+      { label: "Unlock popover", text: "The unlock popover's lists open over the popover, so their choices show and can be picked at any text size.", from: [934] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.13 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.14 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.13",
+  after: "v0.9.14",
   groups: [],
 };

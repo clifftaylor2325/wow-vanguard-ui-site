@@ -420,6 +420,13 @@ function fieldEntries(ctx, text, at) {
   return rows.length && rows.length === table.array.length ? rows : null;
 }
 
+// A loop table row's numbered items, also when the row carries named fields beside them
+// ({ "popups", L["Popups (reload)"], label = L["Dialogs and menus"] }).
+function rowItems(row) {
+  const value = plain(row);
+  return Array.isArray(value) ? value : value?._array;
+}
+
 // The rows of a local table of { key, caption } pairs a loop walks, when the caption is the second item of the loop
 // variable (`for _, g in ipairs(WINDOW_GROUPS) ... check(g[2], reloadSetting("Windows", g[1]))`): one { value, key }
 // for each row; null when it is not such a table of strings.
@@ -427,7 +434,7 @@ function indexEntries(ctx, text, at) {
   const item = text.match(/^([A-Za-z_]\w*)\[2\]$/);
   const loops = item ? [...ctx.m.bare.slice(0, at).matchAll(new RegExp(`\\bfor\\s+\\w+\\s*,\\s*${item[1]}\\s+in\\s+ipairs\\(\\s*([A-Za-z_]\\w*)\\s*\\)`, "g"))] : [];
   const table = loops.length ? findTable(ctx.m, `local ${loops.pop()[1]}`) : null;
-  const rows = (table?.array || []).map((row) => plain(row)).map((pair) => ({ value: pair?.[1], key: pair?.[0] }));
+  const rows = (table?.array || []).map(rowItems).map((pair) => ({ value: pair?.[1], key: pair?.[0] }));
   return rows.length && rows.every((e) => typeof e.value === "string" && typeof e.key === "string") ? rows : null;
 }
 
@@ -497,7 +504,7 @@ function loopTableStrings(ctx, name, index, at) {
   const { m } = ctx;
   const loops = [...m.bare.slice(0, at).matchAll(new RegExp(`\\bfor\\s+\\w+\\s*,\\s*${name}\\s+in\\s+ipairs\\(\\s*([A-Za-z_]\\w*)\\s*\\)`, "g"))];
   const table = loops.length ? findTable(m, `local ${loops.pop()[1]}`) : null;
-  const strings = table?.array.map((row) => plain(row)?.[index - 1]);
+  const strings = table?.array.map((row) => rowItems(row)?.[index - 1]);
   return strings?.length && strings.every((v) => typeof v === "string") ? strings : null;
 }
 
