@@ -598,10 +598,22 @@ RELEASE_NOTES["v0.9.14"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.15"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Raid tiles", text: "Raid tiles take the {ui:HUD look}: {ui:Shield} cuts their two left corners, {ui:Rimmed} rounds them, and a class-coloured strip runs down each health bar. Missing health has room for four digits, {ui:Dead} and {ui:Offline} show as a whole word, and your target wears an accent ring outside its tile.", from: [938, 943] },
+      { label: "Bag cards", text: "The combined bag is a set of cards you fold by their title. New loot waits on the {ui:Fresh loot} card until you put it away, a meter shows the free slots, and {ui:Gained ribbon beside the bag} lists a burst of new loot.", from: [937] },
+      { label: "Spellbook tabs", text: "The spellbook's school tabs are rounded squares with their icons cut to match.", from: [939, 943] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Talent search", text: "On WoW Forever with the gamepad interface on, the talents page's search box and its options arrow stay in place, with no error each time the window opens.", from: [943] },
+      { label: "Greyed options", text: "A greyed option says why it is greyed.", from: [943] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.14 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.15 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.14",
+  after: "v0.9.15",
   groups: [],
 };
