@@ -1413,5 +1413,13 @@
  "Posts counted": "上架計數",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "只有遊戲說已上架時，一次上架才會計數。被拒絕的上架會把那一疊留在卡片上，並顯示遊戲給的原因。",
  "Price store": "價格庫",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "價格庫滿了也絕不會丟掉你清單上、{ui:Keep stocked} 中或背包裡物品的價格。{ui:Clear prices...} 是選項「城鎮」頁面上的按鈕。"
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "價格庫滿了也絕不會丟掉你清單上、{ui:Keep stocked} 中或背包裡物品的價格。{ui:Clear prices...} 是選項「城鎮」頁面上的按鈕。",
+ "Pouch and keyring cards": "草藥袋和鑰匙圈卡片",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "在 WoW Forever 中，草藥袋和鑰匙圈成為整合背包中消耗品下方的卡片，點擊標題即可摺疊。不再有獨立的視窗遮住卡片。",
+ "Auction tabs": "拍賣分頁",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}、{ui:Posting} 和 {ui:Ledger} 成為與遊戲分頁一樣高的加框分頁，Ledger 的合計列位於最後一列之下，拍賣選項以助手自己的開關開頭。",
+ "Big raids": "大型團隊",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "當 {ui:HUD layout} 設為 {ui:Standards} 時，25 人或 40 人團隊的網格位於你的玩家旗幟上方，而不是壓在上面，{ui:Dead} 和 {ui:Offline} 在格子中置中。",
+ "Auctions page": "拍賣頁面",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "遊戲的拍賣頁面已對齊：拍賣和出價分頁位於清單上方，取消拍賣按鈕與清單齊平，欄標題延伸到清單邊緣。"
 }

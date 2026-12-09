@@ -1425,5 +1425,13 @@
  "Posts counted": "Inserimenti contati",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "Un inserimento conta solo quando il gioco dice che è all’asta. Un inserimento rifiutato lascia la sua pila sulla scheda e mostra il motivo del gioco.",
  "Price store": "Archivio dei prezzi",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Un archivio dei prezzi pieno non scarta mai i prezzi degli oggetti nelle tue liste, in {ui:Keep stocked} o nelle tue borse. {ui:Clear prices...} è un pulsante nella pagina Città delle opzioni."
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Un archivio dei prezzi pieno non scarta mai i prezzi degli oggetti nelle tue liste, in {ui:Keep stocked} o nelle tue borse. {ui:Clear prices...} è un pulsante nella pagina Città delle opzioni.",
+ "Pouch and keyring cards": "Schede per sacca e portachiavi",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "Su WoW Forever, la sacca per erbe e il portachiavi sono schede nella borsa unificata, sotto Consumabili, che si richiudono dal titolo. Nessuna finestra separata copre più le schede.",
+ "Auction tabs": "Schede delle aste",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}, {ui:Posting} e {ui:Ledger} sono schede incorniciate alte quanto quelle del gioco, la riga dei totali di Ledger sta sotto la sua ultima riga, e le opzioni delle aste iniziano con l’interruttore proprio dell’assistente.",
+ "Big raids": "Incursioni grandi",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Con {ui:HUD layout} impostato su {ui:Standards}, la griglia di un’incursione da 25 o 40 giocatori sta sopra il tuo stendardo invece di coprirlo, e {ui:Dead} e {ui:Offline} sono centrati nel loro riquadro.",
+ "Auctions page": "Pagina delle aste",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La pagina Aste del gioco è allineata: le sue schede Aste e Offerte stanno sopra la loro lista, il pulsante per annullare un’asta è all’altezza delle liste, e le intestazioni delle colonne arrivano al bordo della lista."
 }

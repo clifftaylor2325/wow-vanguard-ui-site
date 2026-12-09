@@ -625,10 +625,21 @@ RELEASE_NOTES["v0.9.16"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.17"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Pouch and keyring cards", text: "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.", from: [946] },
+      { label: "Auction tabs", text: "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.", from: [946] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Big raids", text: "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.", from: [949] },
+      { label: "Auctions page", text: "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.", from: [948] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.16 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.17 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.16",
+  after: "v0.9.17",
   groups: [],
 };

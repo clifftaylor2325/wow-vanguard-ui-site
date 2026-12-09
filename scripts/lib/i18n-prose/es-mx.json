@@ -1425,5 +1425,13 @@
  "Posts counted": "Publicaciones contadas",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "Una publicación solo cuenta cuando el juego dice que quedó a la venta. Una publicación rechazada deja su pila en la tarjeta y muestra el motivo del juego.",
  "Price store": "Almacén de precios",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Un almacén de precios lleno nunca descarta los precios de los objetos de tus listas, de {ui:Keep stocked} o de tus bolsas. {ui:Clear prices...} es un botón en la página Ciudad de las opciones."
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Un almacén de precios lleno nunca descarta los precios de los objetos de tus listas, de {ui:Keep stocked} o de tus bolsas. {ui:Clear prices...} es un botón en la página Ciudad de las opciones.",
+ "Pouch and keyring cards": "Tarjetas de bolsa y llavero",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "En WoW Forever, la bolsa de hierbas y el llavero son tarjetas en la bolsa combinada, debajo de Consumibles, que se pliegan con su título. Ya no hay una ventana aparte que tape las tarjetas.",
+ "Auction tabs": "Pestañas de subastas",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}, {ui:Posting} y {ui:Ledger} son pestañas con recuadro tan altas como las del juego, la línea de totales de Ledger queda debajo de su última fila, y las opciones de subastas empiezan con el interruptor propio del asistente.",
+ "Big raids": "Bandas grandes",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Con {ui:HUD layout} en {ui:Standards}, la cuadrícula de una banda de 25 o 40 jugadores queda arriba de tu estandarte de jugador en lugar de encima de él, y {ui:Dead} y {ui:Offline} quedan centrados en su casilla.",
+ "Auctions page": "Página de subastas",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La página de subastas del juego queda alineada: sus pestañas de subastas y pujas están sobre su lista, el botón para cancelar una subasta queda a la altura de las listas, y los encabezados de columna llegan al borde de la lista."
 }

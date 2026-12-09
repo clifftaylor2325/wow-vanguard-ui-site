@@ -1419,5 +1419,13 @@
  "Posts counted": "Gezählte Auktionen",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "Eine Auktion zählt erst, wenn das Spiel sagt, dass sie eingestellt ist. Eine abgelehnte Auktion lässt ihren Stapel auf der Karte und zeigt den Grund des Spiels.",
  "Price store": "Preisspeicher",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Ein voller Preisspeicher verwirft nie die Preise von Gegenständen auf deinen Listen, auf {ui:Keep stocked} oder in deinen Taschen. {ui:Clear prices...} ist ein Button auf der Seite Stadt der Optionen."
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Ein voller Preisspeicher verwirft nie die Preise von Gegenständen auf deinen Listen, auf {ui:Keep stocked} oder in deinen Taschen. {ui:Clear prices...} ist ein Button auf der Seite Stadt der Optionen.",
+ "Pouch and keyring cards": "Karten für Beutel und Schlüsselbund",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "Auf WoW Forever sind der Kräuterbeutel und der Schlüsselbund Karten in der kombinierten Tasche, unter Verbrauchsgüter, und lassen sich über ihren Titel einklappen. Kein eigenes Fenster verdeckt die Karten mehr.",
+ "Auction tabs": "Auktionsreiter",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}, {ui:Posting} und {ui:Ledger} sind umrandete Reiter, so hoch wie die des Spiels, die Summenzeile von Ledger sitzt unter ihrer letzten Zeile, und die Auktionsoptionen beginnen mit dem eigenen Schalter des Helfers.",
+ "Big raids": "Große Schlachtzüge",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Mit {ui:HUD layout} auf {ui:Standards} steht das Raster eines Schlachtzugs mit 25 oder 40 Spielern über deinem Spielerbanner statt darauf, und {ui:Dead} und {ui:Offline} stehen mittig in ihrer Kachel.",
+ "Auctions page": "Auktionsseite",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Die Auktionsseite des Spiels ist ausgerichtet: ihre Reiter für Auktionen und Gebote sitzen über ihrer Liste, der Button zum Abbrechen einer Auktion steht auf Höhe der Listen, und die Spaltenköpfe reichen bis zum Rand der Liste."
 }
