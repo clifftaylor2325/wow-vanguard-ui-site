@@ -1,6 +1,6 @@
 # Vanguard website
 
-Author: Clifton Taylor.
+Author: Cliff Hearthvale.
 
 The player website for [Vanguard](https://github.com/clifftaylor2325/wow-vanguard-ui), a UI addon for WoW Forever. Vanguard is on CurseForge and Wago, so the site doesn't host or offer the addon as a download: it points players to those two listings instead (a "Coming soon" badge shows for a store whose URL constant in `scripts/lib/html.mjs` is `null`). It's a static site (plain HTML and CSS, plus a little vanilla JS for search, copy buttons and the mobile menu). It is **generated from the addon's own source**, so the commands, modules, settings, colors and release facts on the site always match the addon.
 
@@ -220,4 +220,4 @@ CI (`.github/workflows/check.yml`) runs `npm run check` on every pull request (t
 
 ## License
 
-Copyright (c) 2026 Clifton Taylor. All rights reserved; see `LICENSE`. The bundled fonts are under the SIL Open Font License 1.1 (`dist/fonts/OFL.txt`). Every page's footer says "© 2026 Cliff Hearthvale. All rights reserved." (`COPYRIGHT` in `scripts/lib/html.mjs`; Cliff Hearthvale is Cliff's in-game name, and the build writes it wherever the addon's own text says Clifton Taylor or clifftaylor2325). The Credits page shows the current release's own license, read from its `LICENSE` and README (v0.4.0 and earlier were MIT).
+Copyright (c) 2026 Cliff Hearthvale. All rights reserved; see `LICENSE`. The bundled fonts are under the SIL Open Font License 1.1 (`dist/fonts/OFL.txt`). Every page's footer says "© 2026 Cliff Hearthvale. All rights reserved." (`COPYRIGHT` in `scripts/lib/html.mjs`; Cliff Hearthvale is Cliff's in-game name, and the build writes it wherever the addon's own text names Cliff any other way: `OLD_AUTHORS` in `scripts/build.mjs`). The Credits page shows the current release's own license, read from its `LICENSE` and README (v0.4.0 and earlier were MIT).
