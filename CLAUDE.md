@@ -78,6 +78,7 @@ Anything only in `sourceRef` is tagged "Next release" and hidden until the reade
 - Run `npm run check` before you say a change is done. Run `npm run shots` too if you changed layout, the menu, search or the feedback form.
 - Read the affected generator and its test in `test/` before changing it.
 - Branch and open a PR. Don't commit to `main` directly.
+- Approval follows risk (Cliff, 2026-12-09; the addon's CLAUDE.md, Risk and approval, has the whole rule). Low risk (prose, layout, styles, screenshots, tests) merges once `npm run check` and one `/code-review` of the finished diff are clean. High risk waits for Cliff's card: the feedback Function and its Turnstile, rate caps and sanitizing, the deploy and feedback-setup workflows, secrets, and attribution. Ask again only when a PR's intent or scope grows, and fix a red `main` before anything else.
 - Don't commit `dist/`, `.cache/`, `shots/`, `.dev.vars` or `node_modules/`.
 - Don't add a doc file unless the user asks.
 
