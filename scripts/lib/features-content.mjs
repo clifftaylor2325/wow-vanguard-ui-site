@@ -53,8 +53,8 @@ export const MORE = {
     check: ["The bag buttons and the micro menu share one bar in the bottom-right corner", "Every button sits on a slot 24 pixels wide", "Each bag's slot has a thin bar along its bottom showing how full that bag is", "no more double XP bar", "and so are the clock and calendar button while the info strip shows them", "the armoured-man durability figure whenever the info strip is on"], from: "The game's extras, tidied" },
   Chat: { more: "Vanguard's skin on the chat, which starts in a spot at the bottom left under the frames. Chat has its own Small, Medium or Large text size on top of Vanguard's text size.",
     check: ["chat skin", "Chat starts in a bottom-left spot under the frames", "Chat has its own Small, Medium or Large on top"], from: "Everything else; Centered layout; Text size" },
-  Bags: { more: "One combined bag, with a Sort button, items bordered in their quality color, and cards for fresh loot, your own groups, quest items, equipment, consumables, trade goods, other, junk and free space. The bank gets the same look.",
-    check: ["combined bag", "with a Sort button beside the search box", "item slots bordered in each item's quality color", "(fresh loot, your own groups, quest items, equipment, consumables)", "(trade goods, other, junk and free space)", "the bank in the same look"], from: "Everything else" },
+  Bags: { more: "One combined bag of cards you fold by their title: fresh loot, your own groups, quest items, equipment and consumables on the left, trade goods, other, junk and free space on the right. It has a Sort button and items bordered in their quality color, and new loot waits on {ui:Fresh loot} until you press {ui:Put away}. The bank gets the same look.",
+    check: ["combined bag", "click a card's title to fold it", "(fresh loot, your own groups, quest items, equipment, consumables)", "(trade goods, other, junk and free space)", "with a Sort button beside the search box", "item slots bordered in each item's quality color", "kept there until you press its **Put away** button", "the bank in the same look"], from: "Everything else" },
   Merchant: { more: "Repairs with your own gold and sells your gray items. The error line drops what the action bar already shows (ability not ready, not enough rage or energy, no target). Each part can be turned off.",
     check: ["repairs with your own gold and sells your gray items", "The error line drops what the action bar already shows (ability not ready, not enough rage or energy, no target", "Each can be turned off"], from: "At a merchant" },
   ChatExtras: { more: "Web addresses in chat become links you can click to copy. A Copy button (or /vg copy) opens the shown tab's recent chat as plain text. {ui:Short channel names} are on by default, and Ctrl + mouse wheel jumps to the top or bottom of a chat window.",
@@ -124,7 +124,8 @@ const RC = (s, readme, file, ...has) => ({ s, readme, code: { file, has } });
 export const LONGER = {
   UnitFrames: [
     R("The game's own boss frames are hidden.", "the game's own boss frames are hidden"),
-    R("The player and target frames are sized for a 1080p screen at the 80% UI scale that first-run setup picks.", "sized for a 1080p screen at setup's 80% UI scale"),
+    R("The {ui:HUD look} sets the frames' shape: {ui:Shield}, the default, makes each one a shield pointing away from your character, its bars filling toward you; {ui:Hairline} leaves a name row over thin bars closed by a brass line; {ui:Rimmed} rounds them inside a brass rim; {ui:Tabs} puts each name on a tab over its frame; and {ui:Plain} keeps the flat frames.", "Shield by default", "**Shield**: every unit frame is a shield pointing away from your character", "Every health and power bar fills from the frame's inner edge toward your character", "**Hairline**: the quiet look. The unit frames lose their plates", "closed by one brass hairline along the bottom", "**Rimmed**: every unit frame and tool (the cast bars, the bar backing) rounds four pixels and carries a two-line rim", "moves onto a tab over its outer top corner", "**Plain**: the flat frames as before 0.9.5"),
+    R("{ui:HUD layout} decides where they stand: {ui:Centered} by default, {ui:The keep} on one wall at the foot of the screen with your cast bar in its gatehouse, or {ui:Standards}, with your frame and your target's as tall banners either side of you.", "Centered by default", "**The keep**: one wall at the foot of the screen", "the bars in the middle under a gatehouse holding your cast bar", "**Standards**: your frame and your target's stand as 40 x 160 banners either side of your character"),
     R("Player and target sit either side of your character, with your cast bar and swing timer between them, the target of target outside the target, the pet over the player frame's right end and the focus above the player.", "Player and target sit either side of your character with your cast bar and swing timer between them", "the target of target outside the target, the pet over the player frame's right end", "the focus above the player"),
   ],
   CastBars: [
@@ -167,8 +168,8 @@ export const LONGER = {
   ],
   RaidFrames: [
     R("A party or a raid of 10 grows up from just above your player frame, centered on it. A bigger raid (25 or 40) moves to the left of your character and stacks its groups as rows.", "A party or a raid of 10 grows up from just above your player frame, centered on it", "A bigger raid (25 or 40) moves to the left of your character"),
-    R("A raid of more than 10 is drawn at 80% size, or 72% above 25.", "A raid of more than 10 is also drawn smaller (80%, or 72% above 25)"),
-    R("A thin line in the full class color runs along each tile's top, so close colors like shaman and mage blues still tell apart; you can also pick dark bars with class-colored names, or bright class colors.", "so close colors (shaman and mage blues, rogue and paladin yellows) still tell apart", "or dark bars with class-colored names, or bright class colors"),
+    R("A strip in the full class color runs down the left edge of each health bar, so close colors like shaman and mage blues still tell apart; you can also pick dark bars with class-colored names, or bright class colors.", "down the health bar's left edge) in the full class color so close colors (shaman and mage blues, rogue and paladin yellows) still tell apart", "or dark bars with class-colored names, or bright class colors"),
+    R("The {ui:HUD look} shapes the tiles: {ui:Shield} cuts their two left corners so the whole grid points one way, {ui:Rimmed} rounds them, and the other looks keep them square.", "under Shield the tiles' two left corners are cut, so the whole grid points one way", "under Rimmed they round; under Hairline, Tabs and Plain they stay square"),
     R("Tanks get a small shield and healers a cross before the name, and the raid's main tank gets the shield in your accent color.", "a small shield for tanks and a cross for healers before the name", "The raid's main tank gets the shield in your accent color"),
   ],
   RaidAuras: [
@@ -201,6 +202,7 @@ export const LONGER = {
   ActionBars: [
     R("The bottom bars stack with bar 1 on top, and a bar with bigger buttons or more rows pushes the ones above it up.", "The bottom bars stack with bar 1 on top", "pushes the ones above it up"),
     R("In keybind mode (/vg keybind), hover a button and press a key, the middle or a side mouse button, or roll the wheel to bind it. Backspace or Delete clears a button's keys, and chat says when a key is taken from something else. It works out of combat only.", "Keybind mode (`/vg keybind`", "and press a key, the middle or a side mouse button, or roll the wheel", "Backspace or Delete clears them", "chat says from what", "It works out of combat only"),
+    R("In a vehicle, the game's own vehicle bar is hidden, so the vehicle's abilities show once, on bar 1, beside Vanguard's exit button.", "so a vehicle shows its abilities once, on bar 1, beside Vanguard's exit button"),
     R("The right-edge bars (4 and 5) start off, and show on mouseover once you turn them on.", "The right-edge bars (4 and 5) start off; turned on, they show on mouseover"),
   ],
   SpecialBars: [
@@ -305,10 +307,10 @@ export const LONGER = {
     R("In dungeons, raids and encounters, where the game hides chat from addons, nothing matches.", "In dungeons, raids and encounters, where the game hides chat from addons, nothing matches"),
   ],
   Bags: [
-    R("The combined bag is switched on once, not at every login, and given back when you switch the module off.", "switched on once, not at every login, and given back when you switch the module off"),
-    R("Sort sits beside the search box where the game can sort bags, and search dimming is kept.", "with a Sort button beside the search box where the game can sort bags", "search dimming kept"),
-    R("The cards hold in a fight too, when you open the bag or loot comes in.", "the cards hold in combat too, opened in a fight or as loot comes in"),
     R("One switch under {ui:Bars and bags} gives back the plain grid at once.", "one switch under Bars and bags gives back the plain grid at once"),
+    R("The herb pouch in the fifth bag slot and the keyring are cards of their own at the foot of the left column.", "the fifth bag slot (a herb pouch) and the keyring, are cards of their own at the foot of the left column"),
+    R("A meter on the money line fills as your bags do, and its tooltip says what came into your bags this session and what it sells for.", "a meter on the money line fills as your general bags do", "what came into your bags this session and what it sells for"),
+    R("A moment after a burst of loot, a ribbon beside the bag lists what came in, never in a fight; {ui:Gained ribbon beside the bag} turns it off.", "lists a burst of loot, icons and names with how many, a moment after it ends", "never in a fight, and **Gained ribbon beside the bag** under Bars and bags turns it off"),
   ],
   Merchant: [
     R("Selling is tried again a few times, since the server limits how fast items sell.", "tried again a few times, since the server limits how fast items sell"),
@@ -325,9 +327,9 @@ export const LONGER = {
     R("/vg vendors says how many merchants are remembered, and /vg vendors clear forgets them.", "`/vg vendors` says how many merchants are remembered and `/vg vendors clear` forgets them"),
   ],
   AuctionHelper: [
-    R("Up to 20 shopping lists of 50 items are kept for the account, and a list is searched at most one item a second, well under the game's limit.", "up to 20 lists of 50 items, kept for the account", "at most one a second, so well under the game's limit"),
     R("The asking price is 1 silver under the cheapest (or 1 copper, 1 %, or the same price), or under your 7-day low when nothing is up.", "1 silver under the cheapest (or 1 copper, 1 %, or the same price", "else under the 7-day low when nothing is up"),
     R("A full scan is allowed once every 15 minutes, the game's own limit, and after one, item tooltips everywhere show the price, like \"AH: 1s 0c · market 1s 50c (today)\".", "one scan every 15 minutes for the whole account, the game's own limit", "AH: 1s 0c · market 1s 50c (today)"),
+    R("{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.", "makes the shopping list Restock from what you're short of", "your class's reagents for your level", "each press takes the next item that Instance prep and Keep stocked say is still short", "with the same two presses"),
     R("The {ui:Upgrades list} shows the armor and weapons your scans and searches saw that beat what you wear, the biggest gain first; click one and the game's own list shows it, to buy there.", "lists the armor and weapons your scans and item searches saw that beat what you wear", "the biggest gain first", "Click one and the game's own list shows that item, to buy there; nothing is bought for you"),
   ],
   QuestDialog: [
@@ -405,8 +407,8 @@ export const LONGER = {
   Windows: [
     R("Friends, the dressing room, the flight map, books and letters get the same look, with pages in light text on the dark panel.", "Friends, the dressing room, the flight map, books and letters (their pages in light text on the dark panel)"),
     R("Tabs become flat tiles with the selected one raised and the others sunk, scroll bars lose their track and arrows and keep one thin line for a thumb, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.", "becomes a flat dark tile that keeps its text and icon, with the selected one raised and the others sunk", "lose their track and arrows and get one thin line for a thumb, half bright, and full bright under the mouse or while you drag it", "every right-click menu and dropdown", "opens on a flat Vanguard panel with a soft shadow", "The other tooltips (item comparison from chat links, the game's buff and party buff tooltips"),
+    R("Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.", "Rounded is the default, with the radius by size", "4 pixels on controls, tabs and HUD frames, 6 on cards, wells, menus and tooltips, 8 on windows and dialogs", "Square gives the panels, tabs and HUD frames square corners again"),
     R("The character pane shows each worn item's durability on its slot, colored like the info strip's.", "The character pane shows each worn item's durability on its slot, colored like the info strip's"),
-    R("Their own layout and buttons stay as the game has them, and the quest and gossip windows get the look only when Vanguard's quest dialog is switched off.", "quest and gossip (only when Vanguard's quest dialog is switched off)", "Their own layout and buttons stay as the game has them"),
   ],
   Tooltips: [
     R("Vanguard's text size slider (under General, 70% to 130%) sizes tooltip text too.", "slider (/vg > General, 70% to 130%) sizes all of Vanguard's text, chat and tooltips included"),

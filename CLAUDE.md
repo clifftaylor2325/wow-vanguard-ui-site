@@ -4,7 +4,7 @@ Read this before touching anything. README.md has the full detail on how the sit
 
 ## What this is
 
-- The player website for Vanguard (vanguardui.com), the UI addon for WoW Forever. Author Clifton Taylor.
+- The player website for Vanguard (vanguardui.com), the UI addon for WoW Forever. Author Cliff Hearthvale (Cliff's in-game name, used in all public text and in this repo; never his real name).
 - It is a static site: plain HTML and CSS, plus a little vanilla JS (search, copy buttons, mobile menu). Built to `dist/` by Node scripts.
 - **The site is generated from the addon's own Lua.** Commands, modules, settings, colours and release facts come from the addon at build time. Never hand-edit those facts on the site. If one is wrong, fix the addon or the generator in `scripts/`.
 - The addon is `clifftaylor2325/wow-vanguard-ui`. The build clones it through `gh`. It is public now; a read-only token (`ADDON_READ_TOKEN`) is needed only if it goes private.
