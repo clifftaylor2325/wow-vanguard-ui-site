@@ -1439,5 +1439,20 @@
  "Big raids": "Большие рейды",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Когда {ui:HUD layout} — {ui:Standards}, сетка рейда на 25 или 40 игроков стоит над вашим знаменем игрока, а не поверх него, а {ui:Dead} и {ui:Offline} стоят по центру своей плитки.",
  "Auctions page": "Страница аукционов",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Страница аукционов игры выровнена: её вкладки аукционов и ставок стоят над своим списком, кнопка отмены аукциона на уровне списков, а заголовки столбцов доходят до края списка."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Страница аукционов игры выровнена: её вкладки аукционов и ставок стоят над своим списком, кнопка отмены аукциона на уровне списков, а заголовки столбцов доходят до края списка.",
+ "Lined-up controls": "Выровненные элементы",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Карточки настроек, клавиши наведения в заклинаниях по щелчку, карточка продажи на аукционе, Ledger и панель рейдовых инструментов выровнены: элементы управления стоят по одному краю.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} и {ui:Ledger} совпадают с вкладками аукциона игры, с той же мелкой подписью, и подсвечена только одна вкладка.",
+ "Commodity buying": "Покупка товаров",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Переход на одну из вкладок аукциона игры отменяет цену, которую вы собирались подтвердить, {ui:Confirm} отклоняет истёкшую цену, а потерянный поиск больше не заставляет чат сообщать, что ничего не куплено, когда покупка была.",
+ "Stopped runs": "Остановленные обходы",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "{ui:Posting run}, который вы остановили, больше не засчитывает запоздавший лот.",
+ "Spells waiting for a target": "Заклинания, ждущие цель",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Пока заклинание ждёт цель (распыление, чары, камень, яд), шаблоны почты, продажа, продажа хлама и отправка группы из сумки в банк больше не трогают предметы в сумках, чтобы заклинание не попало не на тот предмет.",
+ "Swing bars": "Полосы ударов",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "После перезагрузки в бою полосы ударов игры больше не показываются рядом с таймером ударов Vanguard.",
+ "Buy tab": "Вкладка покупки",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Поверх страницы аукциона Vanguard вкладка покупки игры сразу принимает щелчок.",
+ "Smaller fixes": "Мелкие исправления",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Заголовки списков в окне заклинаний по щелчку больше не подсвечиваются как строки, а замена весов характеристик из импорта после отключения улучшений снаряжения больше не вызывает ошибку Lua."
 }

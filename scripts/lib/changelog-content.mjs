@@ -636,10 +636,25 @@ RELEASE_NOTES["v0.9.17"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.18"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Lined-up controls", text: "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.", from: [952] },
+      { label: "Auction tabs", text: "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.", from: [954] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Commodity buying", text: "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.", from: [953] },
+      { label: "Stopped runs", text: "A {ui:Posting run} you stopped no longer counts a late listing.", from: [953] },
+      { label: "Spells waiting for a target", text: "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.", from: [953] },
+      { label: "Swing bars", text: "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.", from: [953] },
+      { label: "Buy tab", text: "Over a Vanguard auction page, the game's Buy tab takes a click straight away.", from: [954] },
+      { label: "Smaller fixes", text: "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.", from: [953] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.17 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.18 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.17",
+  after: "v0.9.18",
   groups: [],
 };

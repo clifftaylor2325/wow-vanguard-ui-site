@@ -515,7 +515,7 @@ Object.assign(LONGER, {
     R("It is off until you turn it on under {ui:Town and gear} → {ui:Mail tools}.", "off until you turn it on under Town and gear → Mail tools"),
     R("/vg mail followed by words prints the same matches in chat.", "`/vg mail <words>` prints the same matches in chat"),
     R("A preset is made with /vg mail preset add <name> <character> [words]; its button types the character in and attaches the matching items, up to the game's 12.", "`/vg mail preset add <name> <character> [words]`", "up to the game's 12"),
-    R("Attaching happens out of combat, and you press Send.", "out of combat; you press Send"),
+    R("Attaching happens out of combat, and you press Send.", "out of combat and never while a spell waits for its target", "; you press Send"),
   ],
   Rolls: [
     R("It is on by default, with its switches under {ui:Combat tools}.", "on by default; switches under Combat tools"),

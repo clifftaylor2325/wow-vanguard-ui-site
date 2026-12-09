@@ -1421,5 +1421,20 @@
  "Big raids": "大型團隊",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "當 {ui:HUD layout} 設為 {ui:Standards} 時，25 人或 40 人團隊的網格位於你的玩家旗幟上方，而不是壓在上面，{ui:Dead} 和 {ui:Offline} 在格子中置中。",
  "Auctions page": "拍賣頁面",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "遊戲的拍賣頁面已對齊：拍賣和出價分頁位於清單上方，取消拍賣按鈕與清單齊平，欄標題延伸到清單邊緣。"
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "遊戲的拍賣頁面已對齊：拍賣和出價分頁位於清單上方，取消拍賣按鈕與清單齊平，欄標題延伸到清單邊緣。",
+ "Lined-up controls": "對齊的控制項",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "選項卡片、點擊施法的滑鼠懸停按鍵、拍賣場出售卡片、Ledger 和團隊工具列已對齊：控制項共用同一條邊。",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}、{ui:Posting} 和 {ui:Ledger} 與遊戲自己的拍賣分頁一致，標題同樣小，而且一次只亮起一個分頁。",
+ "Commodity buying": "購買商品",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "切換到遊戲自己的拍賣分頁會放棄你正要確認的價格，{ui:Confirm} 會拒絕已過期的價格，搜尋中斷也不再讓聊天說什麼都沒買，其實已經買到。",
+ "Stopped runs": "已停止的巡迴",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "你停止的 {ui:Posting run} 不再計入遲到的上架。",
+ "Spells waiting for a target": "等待目標的法術",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "當法術在等待目標時（分解、附魔、磨刀石、毒藥），郵件預設、出售、出售垃圾和把背包分組送到銀行都不再使用你背包裡的物品，以免法術落到錯誤的物品上。",
+ "Swing bars": "揮擊條",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "在戰鬥中重載後，遊戲自己的揮擊條不再出現在 Vanguard 攻擊計時器旁邊。",
+ "Buy tab": "購買分頁",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "在 Vanguard 拍賣頁面上，遊戲的購買分頁可以立即回應點擊。",
+ "Smaller fixes": "小修正",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "點擊施法視窗的清單標題不再像列一樣亮起，關閉裝備提升後從匯入取代屬性權重也不再引發 Lua 錯誤。"
 }

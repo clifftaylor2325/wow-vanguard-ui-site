@@ -1421,5 +1421,20 @@
  "Big raids": "大型团队",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "当 {ui:HUD layout} 设为 {ui:Standards} 时，25 人或 40 人团队的网格位于你的玩家旗帜上方，而不是压在上面，{ui:Dead} 和 {ui:Offline} 在格子中居中。",
  "Auctions page": "拍卖页面",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "游戏的拍卖页面已对齐：拍卖和竞标标签位于列表上方，取消拍卖按钮与列表齐平，列标题延伸到列表边缘。"
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "游戏的拍卖页面已对齐：拍卖和竞标标签位于列表上方，取消拍卖按钮与列表齐平，列标题延伸到列表边缘。",
+ "Lined-up controls": "对齐的控件",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "选项卡片、点击施法的悬停按键、拍卖行出售卡片、Ledger 和团队工具栏已对齐：控件共用同一条边。",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}、{ui:Posting} 和 {ui:Ledger} 与游戏自己的拍卖标签一致，标题同样小，并且一次只点亮一个标签。",
+ "Commodity buying": "购买商品",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "切换到游戏自己的拍卖标签会放弃你正要确认的价格，{ui:Confirm} 会拒绝已过期的价格，搜索中断也不再让聊天说什么都没买，而其实已买到。",
+ "Stopped runs": "已停止的巡回",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "你停止的 {ui:Posting run} 不再计入迟到的上架。",
+ "Spells waiting for a target": "等待目标的法术",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "当法术在等待目标时（分解、附魔、磨刀石、毒药），邮件预设、出售、出售垃圾和把背包分组送到银行都不再使用你背包里的物品，以免法术落到错误的物品上。",
+ "Swing bars": "挥击条",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "在战斗中重载后，游戏自己的挥击条不再出现在 Vanguard 挥击计时器旁边。",
+ "Buy tab": "购买标签",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "在 Vanguard 拍卖页面上，游戏的购买标签可以立即响应点击。",
+ "Smaller fixes": "小修正",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "点击施法窗口的列表标题不再像行一样亮起，关闭装备提升后从导入替换属性权重也不再引发 Lua 错误。"
 }
