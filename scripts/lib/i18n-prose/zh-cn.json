@@ -1413,5 +1413,13 @@
  "Posts counted": "上架计数",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "只有游戏说已上架时，一次上架才计数。被拒绝的上架会把那一堆留在卡片上，并显示游戏给出的原因。",
  "Price store": "价格库",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "价格库满时，绝不会丢弃你清单上、{ui:Keep stocked} 中或背包里物品的价格。{ui:Clear prices...} 是选项“城镇”页面上的按钮。"
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "价格库满时，绝不会丢弃你清单上、{ui:Keep stocked} 中或背包里物品的价格。{ui:Clear prices...} 是选项“城镇”页面上的按钮。",
+ "Pouch and keyring cards": "草药袋和钥匙链卡片",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "在 WoW Forever 中，草药袋和钥匙链成为整合背包中“消耗品”下方的卡片，点击标题即可折叠。不再有单独的窗口遮住卡片。",
+ "Auction tabs": "拍卖标签",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}、{ui:Posting} 和 {ui:Ledger} 成为与游戏标签一样高的带框标签，Ledger 的合计行位于最后一行之下，拍卖选项以助手自己的开关开头。",
+ "Big raids": "大型团队",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "当 {ui:HUD layout} 设为 {ui:Standards} 时，25 人或 40 人团队的网格位于你的玩家旗帜上方，而不是压在上面，{ui:Dead} 和 {ui:Offline} 在格子中居中。",
+ "Auctions page": "拍卖页面",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "游戏的拍卖页面已对齐：拍卖和竞标标签位于列表上方，取消拍卖按钮与列表齐平，列标题延伸到列表边缘。"
 }

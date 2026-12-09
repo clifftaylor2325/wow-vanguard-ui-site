@@ -1431,5 +1431,13 @@
  "Posts counted": "Учёт лотов",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "Лот засчитывается, только когда игра сообщает, что он выставлен. Отклонённый лот оставляет свою стопку на карточке и показывает причину от игры.",
  "Price store": "Хранилище цен",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Заполненное хранилище цен никогда не удаляет цены предметов из ваших списков, из {ui:Keep stocked} или из ваших сумок. {ui:Clear prices...} — кнопка на странице «Город» в настройках."
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Заполненное хранилище цен никогда не удаляет цены предметов из ваших списков, из {ui:Keep stocked} или из ваших сумок. {ui:Clear prices...} — кнопка на странице «Город» в настройках.",
+ "Pouch and keyring cards": "Карточки сумки и ключницы",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "В WoW Forever сумка для трав и ключница стали карточками в общей сумке, под расходуемыми предметами, и сворачиваются по заголовку. Отдельное окно больше не закрывает карточки.",
+ "Auction tabs": "Вкладки аукциона",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}, {ui:Posting} и {ui:Ledger} — вкладки в рамке высотой с вкладки игры, строка итогов Ledger стоит под последней строкой, а настройки аукциона начинаются с собственного переключателя помощника.",
+ "Big raids": "Большие рейды",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Когда {ui:HUD layout} — {ui:Standards}, сетка рейда на 25 или 40 игроков стоит над вашим знаменем игрока, а не поверх него, а {ui:Dead} и {ui:Offline} стоят по центру своей плитки.",
+ "Auctions page": "Страница аукционов",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Страница аукционов игры выровнена: её вкладки аукционов и ставок стоят над своим списком, кнопка отмены аукциона на уровне списков, а заголовки столбцов доходят до края списка."
 }

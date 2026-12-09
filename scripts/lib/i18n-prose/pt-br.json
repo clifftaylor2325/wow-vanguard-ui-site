@@ -1425,5 +1425,13 @@
  "Posts counted": "Anúncios contados",
  "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.": "Um anúncio só conta quando o jogo diz que ele foi listado. Um anúncio recusado mantém sua pilha no cartão e mostra o motivo do jogo.",
  "Price store": "Armazém de preços",
- "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Um armazém de preços cheio nunca descarta os preços dos itens das suas listas, de {ui:Keep stocked} ou das suas bolsas. {ui:Clear prices...} é um botão na página Cidade das opções."
+ "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.": "Um armazém de preços cheio nunca descarta os preços dos itens das suas listas, de {ui:Keep stocked} ou das suas bolsas. {ui:Clear prices...} é um botão na página Cidade das opções.",
+ "Pouch and keyring cards": "Cartões da bolsa e do chaveiro",
+ "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.": "No WoW Forever, a bolsa de ervas e o chaveiro são cartões na bolsa combinada, abaixo de Consumíveis, recolhidos pelo título. Nenhuma janela separada cobre mais os cartões.",
+ "Auction tabs": "Abas do leilão",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.": "{ui:Search}, {ui:Posting} e {ui:Ledger} são abas com moldura tão altas quanto as do jogo, a linha de totais do Ledger fica abaixo da última linha, e as opções do leilão começam pela chave própria do assistente.",
+ "Big raids": "Raides grandes",
+ "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Com {ui:HUD layout} em {ui:Standards}, a grade de uma raide de 25 ou 40 jogadores fica acima do seu estandarte de jogador em vez de cobri-lo, e {ui:Dead} e {ui:Offline} ficam centralizados no quadro.",
+ "Auctions page": "Página de leilões",
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "A página de leilões do jogo fica alinhada: as abas de leilões e lances ficam sobre a lista, o botão de cancelar leilão fica na altura das listas, e os cabeçalhos das colunas chegam à borda da lista."
 }
