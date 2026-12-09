@@ -1421,5 +1421,20 @@
  "Big raids": "대규모 공격대",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "{ui:HUD layout}을(를) {ui:Standards}(으)로 두면 25인 또는 40인 공격대의 격자가 플레이어 깃발 위를 덮지 않고 그 위쪽에 서며, {ui:Dead}와(과) {ui:Offline}은(는) 칸 가운데에 놓입니다.",
  "Auctions page": "경매 페이지",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "게임의 경매 페이지가 정렬됩니다. 경매와 입찰 탭이 목록 위에 놓이고, 경매 취소 버튼이 목록과 같은 높이에 있으며, 열 머리글이 목록 끝까지 닿습니다."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "게임의 경매 페이지가 정렬됩니다. 경매와 입찰 탭이 목록 위에 놓이고, 경매 취소 버튼이 목록과 같은 높이에 있으며, 열 머리글이 목록 끝까지 닿습니다.",
+ "Lined-up controls": "정렬된 컨트롤",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "설정 카드, 클릭 시전의 마우스오버 키, 경매장 판매 카드, Ledger, 공격대 도구 막대가 정렬되어 컨트롤이 한 가장자리를 공유합니다.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting}, {ui:Ledger}은(는) 같은 작은 글씨로 게임의 경매 탭과 맞춰지며, 한 번에 탭 하나만 켜집니다.",
+ "Commodity buying": "거래 물품 구매",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "게임 자체 경매 탭으로 가면 확인하려던 가격은 취소되고, {ui:Confirm}은(는) 만료된 가격을 거절하며, 끊긴 검색 때문에 실제로 샀는데도 아무것도 사지 않았다고 대화창에 나오지 않습니다.",
+ "Stopped runs": "중지한 순회",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "중지한 {ui:Posting run}은(는) 늦게 들어온 등록을 더 이상 세지 않습니다.",
+ "Spells waiting for a target": "대상을 기다리는 주문",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "주문이 대상을 기다리는 동안(마력 추출, 마법부여, 숫돌, 독) 우편 설정, 판매, 잡동사니 판매, 가방 그룹 은행 보내기가 가방 아이템을 쓰지 않아 주문이 엉뚱한 아이템에 걸리지 않습니다.",
+ "Swing bars": "공격 막대",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "전투 중 다시 불러온 뒤에도 게임 자체 공격 막대가 Vanguard 공격 타이머 옆에 나타나지 않습니다.",
+ "Buy tab": "구매 탭",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Vanguard 경매 페이지 위에서 게임의 구매 탭이 바로 클릭을 받습니다.",
+ "Smaller fixes": "작은 수정",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "클릭 시전 창의 목록 머리글이 더 이상 행처럼 밝아지지 않으며, 장비 업그레이드를 끈 뒤 가져오기에서 능력치 가중치를 바꿔도 Lua 오류가 나지 않습니다."
 }

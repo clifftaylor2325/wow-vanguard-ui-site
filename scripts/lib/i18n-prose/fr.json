@@ -1433,5 +1433,20 @@
  "Big raids": "Grands raids",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Avec {ui:HUD layout} réglé sur {ui:Standards}, la grille d’un raid de 25 ou 40 joueurs se place au-dessus de votre bannière de joueur au lieu de la recouvrir, et {ui:Dead} et {ui:Offline} sont centrés dans leur case.",
  "Auctions page": "Page des enchères",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La page Enchères du jeu est alignée : ses onglets Enchères et Offres sont au-dessus de leur liste, le bouton d’annulation d’enchère est au niveau des listes, et les en-têtes de colonne vont jusqu’au bord de la liste."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La page Enchères du jeu est alignée : ses onglets Enchères et Offres sont au-dessus de leur liste, le bouton d’annulation d’enchère est au niveau des listes, et les en-têtes de colonne vont jusqu’au bord de la liste.",
+ "Lined-up controls": "Commandes alignées",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Les cartes d’options, les touches de survol des sorts au clic, la carte de vente de l’hôtel des ventes, le Ledger et la barre des outils de raid sont alignés : les commandes partagent un même bord.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} et {ui:Ledger} s’accordent avec les onglets d’enchères du jeu, avec la même petite légende, et un seul onglet est allumé à la fois.",
+ "Commodity buying": "Achat de marchandises",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Passer à l’un des onglets d’enchères du jeu abandonne le prix que vous alliez confirmer, {ui:Confirm} refuse un prix expiré, et une recherche perdue ne fait plus dire au fil de discussion que rien n’a été acheté alors que si.",
+ "Stopped runs": "Tournées arrêtées",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "Une {ui:Posting run} que vous avez arrêtée ne compte plus une mise en vente tardive.",
+ "Spells waiting for a target": "Sorts en attente d’une cible",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Quand un sort attend sa cible (Désenchanter, un enchantement, une pierre, un poison), les modèles de courrier, la vente, la vente des camelotes et l’envoi d’un groupe de sac à la banque n’utilisent plus les objets de vos sacs, pour que le sort ne tombe pas sur le mauvais objet.",
+ "Swing bars": "Barres d’élan",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "Après un rechargement en combat, les barres d’élan du jeu n’apparaissent plus à côté du minuteur d’élan de Vanguard.",
+ "Buy tab": "Onglet Acheter",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Sur une page d’enchères de Vanguard, l’onglet Acheter du jeu prend un clic tout de suite.",
+ "Smaller fixes": "Petites corrections",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Les en-têtes de liste de la fenêtre des sorts au clic ne s’allument plus comme des lignes, et remplacer les poids de caractéristiques depuis une importation après avoir désactivé les améliorations d’équipement ne déclenche plus d’erreur Lua."
 }

@@ -1433,5 +1433,20 @@
  "Big raids": "Incursioni grandi",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Con {ui:HUD layout} impostato su {ui:Standards}, la griglia di un’incursione da 25 o 40 giocatori sta sopra il tuo stendardo invece di coprirlo, e {ui:Dead} e {ui:Offline} sono centrati nel loro riquadro.",
  "Auctions page": "Pagina delle aste",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La pagina Aste del gioco è allineata: le sue schede Aste e Offerte stanno sopra la loro lista, il pulsante per annullare un’asta è all’altezza delle liste, e le intestazioni delle colonne arrivano al bordo della lista."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La pagina Aste del gioco è allineata: le sue schede Aste e Offerte stanno sopra la loro lista, il pulsante per annullare un’asta è all’altezza delle liste, e le intestazioni delle colonne arrivano al bordo della lista.",
+ "Lined-up controls": "Controlli allineati",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Le schede delle opzioni, i tasti al passaggio degli incantesimi al clic, la scheda di vendita della casa d’aste, il Ledger e la barra degli strumenti d’incursione sono allineati: i controlli condividono un unico bordo.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} e {ui:Ledger} si accordano con le schede d’asta del gioco, con la stessa piccola didascalia, e si illumina una sola scheda alla volta.",
+ "Commodity buying": "Acquisto di merci",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Passare a una delle schede d’asta del gioco abbandona il prezzo che stavi per confermare, {ui:Confirm} rifiuta un prezzo scaduto, e una ricerca persa non fa più dire alla chat che non è stato comprato nulla quando invece sì.",
+ "Stopped runs": "Giri fermati",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "Un {ui:Posting run} che hai fermato non conta più un inserimento in ritardo.",
+ "Spells waiting for a target": "Incantesimi in attesa di bersaglio",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Con un incantesimo in attesa del bersaglio (Disincantare, un incantamento, una pietra, un veleno), i modelli di posta, la vendita, la vendita delle cianfrusaglie e l’invio di un gruppo di borsa alla banca non usano più gli oggetti delle tue borse, così l’incantesimo non finisce sull’oggetto sbagliato.",
+ "Swing bars": "Barre dei colpi",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "Dopo un ricaricamento in combattimento, le barre dei colpi del gioco non compaiono più accanto al timer del colpo di Vanguard.",
+ "Buy tab": "Scheda Compra",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Sopra una pagina d’asta di Vanguard, la scheda Compra del gioco accetta subito un clic.",
+ "Smaller fixes": "Correzioni minori",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Le intestazioni di elenco della finestra degli incantesimi al clic non si illuminano più come righe, e sostituire i pesi delle statistiche da un’importazione dopo aver disattivato i miglioramenti d’equipaggiamento non genera più un errore Lua."
 }

@@ -1433,5 +1433,20 @@
  "Big raids": "Raides grandes",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Com {ui:HUD layout} em {ui:Standards}, a grade de uma raide de 25 ou 40 jogadores fica acima do seu estandarte de jogador em vez de cobri-lo, e {ui:Dead} e {ui:Offline} ficam centralizados no quadro.",
  "Auctions page": "Página de leilões",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "A página de leilões do jogo fica alinhada: as abas de leilões e lances ficam sobre a lista, o botão de cancelar leilão fica na altura das listas, e os cabeçalhos das colunas chegam à borda da lista."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "A página de leilões do jogo fica alinhada: as abas de leilões e lances ficam sobre a lista, o botão de cancelar leilão fica na altura das listas, e os cabeçalhos das colunas chegam à borda da lista.",
+ "Lined-up controls": "Controles alinhados",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Os cartões de opções, as teclas ao passar o mouse dos feitiços por clique, o cartão de venda da casa de leilões, o Ledger e a barra de ferramentas de raide ficam alinhados: os controles dividem uma mesma borda.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} e {ui:Ledger} combinam com as abas de leilão do jogo, com a mesma legenda pequena, e só uma aba fica acesa por vez.",
+ "Commodity buying": "Compra de itens empilháveis",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Ir para uma das abas de leilão do jogo descarta o preço que você ia confirmar, {ui:Confirm} recusa um preço vencido, e uma busca perdida não faz mais o bate-papo dizer que nada foi comprado quando foi.",
+ "Stopped runs": "Rodadas interrompidas",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "Uma {ui:Posting run} que você interrompeu não conta mais um anúncio atrasado.",
+ "Spells waiting for a target": "Feitiços esperando alvo",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Com um feitiço esperando o alvo (Desencantar, um encantamento, uma pedra, um veneno), os modelos de correio, a venda, a venda de sucata e o envio de um grupo de bolsa ao banco não usam mais os itens das suas bolsas, para o feitiço não cair no item errado.",
+ "Swing bars": "Barras de golpe",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "Depois de recarregar em combate, as barras de golpe do jogo não aparecem mais ao lado do cronômetro de golpe do Vanguard.",
+ "Buy tab": "Aba Comprar",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Sobre uma página de leilão do Vanguard, a aba Comprar do jogo aceita um clique na hora.",
+ "Smaller fixes": "Correções menores",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Os cabeçalhos de lista da janela de feitiços por clique não se acendem mais como linhas, e substituir os pesos de atributos de uma importação depois de desligar as melhorias de equipamento não gera mais um erro de Lua."
 }

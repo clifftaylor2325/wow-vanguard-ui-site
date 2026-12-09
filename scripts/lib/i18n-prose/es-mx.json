@@ -1433,5 +1433,20 @@
  "Big raids": "Bandas grandes",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Con {ui:HUD layout} en {ui:Standards}, la cuadrícula de una banda de 25 o 40 jugadores queda arriba de tu estandarte de jugador en lugar de encima de él, y {ui:Dead} y {ui:Offline} quedan centrados en su casilla.",
  "Auctions page": "Página de subastas",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La página de subastas del juego queda alineada: sus pestañas de subastas y pujas están sobre su lista, el botón para cancelar una subasta queda a la altura de las listas, y los encabezados de columna llegan al borde de la lista."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "La página de subastas del juego queda alineada: sus pestañas de subastas y pujas están sobre su lista, el botón para cancelar una subasta queda a la altura de las listas, y los encabezados de columna llegan al borde de la lista.",
+ "Lined-up controls": "Controles alineados",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Las tarjetas de opciones, las teclas al pasar el mouse de los hechizos con clic, la tarjeta de venta de la casa de subastas, el Ledger y la barra de herramientas de banda quedan alineados: los controles comparten un mismo borde.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} y {ui:Ledger} coinciden con las pestañas de subastas del juego, con el mismo rótulo pequeño, y solo una pestaña se ilumina a la vez.",
+ "Commodity buying": "Compra de mercancías",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Ir a una de las pestañas de subastas del juego descarta el precio que ibas a confirmar, {ui:Confirm} rechaza un precio vencido, y una búsqueda perdida ya no hace que el chat diga que no se compró nada cuando sí se compró.",
+ "Stopped runs": "Rondas detenidas",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "Una {ui:Posting run} que detuviste ya no cuenta una publicación tardía.",
+ "Spells waiting for a target": "Hechizos esperando objetivo",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Con un hechizo esperando su objetivo (Desencantar, un encantamiento, una piedra, un veneno), las plantillas de correo, la venta, la venta de chatarra y el envío de un grupo de bolsa al banco ya no usan los objetos de tus bolsas, para que el hechizo no caiga en el objeto equivocado.",
+ "Swing bars": "Barras de golpe",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "Después de recargar en combate, las barras de golpe del juego ya no aparecen junto al temporizador de golpe de Vanguard.",
+ "Buy tab": "Pestaña Comprar",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Sobre una página de subastas de Vanguard, la pestaña Comprar del juego acepta un clic de inmediato.",
+ "Smaller fixes": "Arreglos menores",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Los encabezados de lista de la ventana de hechizos con clic ya no se iluminan como filas, y reemplazar los pesos de estadísticas desde una importación después de desactivar las mejoras de equipo ya no provoca un error de Lua."
 }

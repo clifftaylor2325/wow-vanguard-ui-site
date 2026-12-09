@@ -1427,5 +1427,20 @@
  "Big raids": "Große Schlachtzüge",
  "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.": "Mit {ui:HUD layout} auf {ui:Standards} steht das Raster eines Schlachtzugs mit 25 oder 40 Spielern über deinem Spielerbanner statt darauf, und {ui:Dead} und {ui:Offline} stehen mittig in ihrer Kachel.",
  "Auctions page": "Auktionsseite",
- "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Die Auktionsseite des Spiels ist ausgerichtet: ihre Reiter für Auktionen und Gebote sitzen über ihrer Liste, der Button zum Abbrechen einer Auktion steht auf Höhe der Listen, und die Spaltenköpfe reichen bis zum Rand der Liste."
+ "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.": "Die Auktionsseite des Spiels ist ausgerichtet: ihre Reiter für Auktionen und Gebote sitzen über ihrer Liste, der Button zum Abbrechen einer Auktion steht auf Höhe der Listen, und die Spaltenköpfe reichen bis zum Rand der Liste.",
+ "Lined-up controls": "Ausgerichtete Bedienelemente",
+ "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.": "Optionskarten, die Maustasten von Klickzaubern, die Verkaufskarte im Auktionshaus, der Ledger und die Leiste der Schlachtzugswerkzeuge sind ausgerichtet: Bedienelemente teilen sich eine Kante.",
+ "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.": "{ui:Search}, {ui:Posting} und {ui:Ledger} passen zu den Auktionsreitern des Spiels, mit derselben kleinen Beschriftung, und es leuchtet immer nur ein Reiter.",
+ "Commodity buying": "Handelswaren kaufen",
+ "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.": "Wechselst du zu einem der Auktionsreiter des Spiels, verfällt der Preis, den du gerade bestätigen wolltest, {ui:Confirm} lehnt einen abgelaufenen Preis ab, und eine abgebrochene Suche lässt den Chat nicht mehr sagen, es sei nichts gekauft worden, wenn doch.",
+ "Stopped runs": "Gestoppte Runden",
+ "A {ui:Posting run} you stopped no longer counts a late listing.": "Eine {ui:Posting run}, die du gestoppt hast, zählt keine verspätete Auktion mehr.",
+ "Spells waiting for a target": "Zauber, die auf ein Ziel warten",
+ "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.": "Wartet ein Zauber auf sein Ziel (Entzaubern, eine Verzauberung, ein Stein, ein Gift), nutzen Post-Vorlagen, das Verkaufen, der Plunderverkauf und das Schicken einer Taschengruppe zur Bank deine Taschengegenstände nicht mehr, damit der Zauber nicht auf dem falschen Gegenstand landet.",
+ "Swing bars": "Schwungbalken",
+ "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.": "Nach einem Neuladen im Kampf erscheinen die Schwungbalken des Spiels nicht mehr neben Vanguards Schwungtimer.",
+ "Buy tab": "Kaufen-Reiter",
+ "Over a Vanguard auction page, the game's Buy tab takes a click straight away.": "Über einer Vanguard-Auktionsseite nimmt der Kaufen-Reiter des Spiels einen Klick sofort an.",
+ "Smaller fixes": "Kleinere Korrekturen",
+ "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.": "Die Listenköpfe im Fenster für Klickzauber leuchten nicht mehr wie Zeilen auf, und das Ersetzen von Wertgewichtungen aus einem Import, nachdem die Ausrüstungsverbesserungen ausgeschaltet wurden, löst keinen Lua-Fehler mehr aus."
 }
