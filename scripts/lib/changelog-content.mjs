@@ -610,10 +610,25 @@ RELEASE_NOTES["v0.9.15"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.16"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "Three new pages", text: "The auction house has three Vanguard pages, {ui:Search}, {ui:Posting} and {ui:Ledger}, in their own row beside the game's tabs, which stay where they were. Search finds items by name, level and category, pages to the end of a busy category, and shows item level and an item's suffix. The Ledger page shows your sales, purchases and deposits.", from: [941] },
+      { label: "Selling your bags", text: "One press of {ui:Posting run} goes through what your bags can sell and offers each item with its price. You press {ui:Post}, {ui:Skip} or {ui:Not for sale} for each one, and you can bind Post and Skip to keys.", from: [941] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Posting", text: "A whole commodity lot goes up in one press, and identical items go up as one multisell with progress and {ui:Stop}. A receipt line shows the house's cut against the vendor price.", from: [941] },
+      { label: "Buying", text: "Buy with buyout in two presses, {ui:Buy} then {ui:Confirm}, from Search and Deals.", from: [941] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Posts counted", text: "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.", from: [941] },
+      { label: "Price store", text: "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.", from: [941] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.15 is the current release, and the pinned source is its commit.
+// Nothing yet: v0.9.16 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.15",
+  after: "v0.9.16",
   groups: [],
 };
