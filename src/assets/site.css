@@ -527,6 +527,10 @@ table.stack { margin: 0 0 1em; }
 .hero-actions .cf-cta.is-soon { background: color-mix(in oklab, var(--bg) 70%, transparent); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 .hero-actions .button { padding: 11px 20px; font-size: 1.05rem; }
 .hero-meta { margin: 8px 0 0; font-size: var(--fs-sm); color: var(--text); text-shadow: 0 1px 8px var(--bg), 0 0 2px var(--bg); }
+.hero-new { margin: 6px 0 0; font-size: var(--fs-sm); text-shadow: 0 1px 8px var(--bg), 0 0 2px var(--bg); }
+.hero-new .badge { margin-right: 4px; text-transform: none; letter-spacing: 0.02em; background: color-mix(in oklab, var(--bg) 70%, transparent); }
+.hero-new a { color: var(--text); text-decoration-color: color-mix(in oklab, var(--accent) 60%, transparent); }
+.hero-new a:hover, .hero-new a:focus-visible { color: var(--accent); }
 .hero-countdown { margin: 0; font-size: var(--fs-sm); font-weight: 600; color: var(--accent); text-shadow: 0 1px 8px var(--bg), 0 0 2px var(--bg); font-variant-numeric: tabular-nums; }
 
 @media (max-width: 559px) {
@@ -657,3 +661,89 @@ table.stack { margin: 0 0 1em; }
   .shell { display: block; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* The HUD tour on Home: numbered marks over the screenshot (positions from shots-content.mjs), each
+   showing that part's name and line on hover or focus; under 700px the list below it instead. */
+.tour { position: relative; }
+.tour .shot-fig { margin-bottom: 0; }
+.tour-pins { position: absolute; inset: 0; pointer-events: none; }
+.pin { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; display: grid; place-items: center; pointer-events: auto; text-decoration: none; border-radius: 50%; border: 2px solid var(--accent); background: color-mix(in oklab, var(--bg) 82%, transparent); color: var(--accent); font-weight: 700; font-size: var(--fs-sm); box-shadow: 0 2px 10px #000a; }
+.pin::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 1px solid var(--accent); opacity: 0; animation: pin-pulse 2.4s ease-out infinite; pointer-events: none; }
+.pin:hover, .pin:focus-visible { background: var(--accent); color: var(--bg); z-index: 2; }
+@keyframes pin-pulse { 0% { transform: scale(0.8); opacity: 0.7; } 100% { transform: scale(1.5); opacity: 0; } }
+.pin-tip { position: absolute; left: calc(100% + 10px); top: 50%; transform: translateY(-50%); width: max-content; max-width: 280px; padding: 8px 11px; border: 1px solid var(--ui-line); border-radius: var(--r-2); background: linear-gradient(var(--raised), var(--panel)); color: var(--text2); font-weight: 400; font-size: var(--fs-sm); line-height: 1.4; text-align: left; box-shadow: 0 10px 28px -8px #000; opacity: 0; visibility: hidden; transition: opacity var(--dur) var(--ease); }
+.pin-tip.left { left: auto; right: calc(100% + 10px); }
+.pin-tip strong { display: block; color: var(--accent); font-size: var(--fs-md); }
+.pin:hover .pin-tip, .pin:focus-visible .pin-tip { opacity: 1; visibility: visible; }
+.tour-hint { margin: 6px 0 0; }
+.tour-list { margin: var(--sp-2) 0 0; padding-left: 1.4em; font-size: var(--fs-sm); color: var(--text2); }
+.tour-list li { margin: 2px 0; }
+.tour-list a { font-weight: 600; }
+@media (min-width: 700px) { .tour-list { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+@media (max-width: 699px) { .tour-pins, .tour-hint { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pin::after { animation: none; } }
+
+/* The sidebar's colour picker (accentPick in html.mjs, assets/site.js): a summary with the current
+   accent, opening a panel of Vanguard's accents and the class colours. Needs scripts. */
+.accent-pick { display: none; position: relative; margin-top: var(--sp-2); padding: 0 10px; font-size: var(--fs-sm); }
+.js .accent-pick { display: block; }
+.accent-pick > summary { display: inline-flex; align-items: center; gap: 8px; list-style: none; cursor: pointer; color: var(--text2); padding: 4px 0; }
+.accent-pick > summary::-webkit-details-marker { display: none; }
+.accent-pick > summary:hover, .accent-pick[open] > summary { color: var(--text); }
+.acc-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px var(--ui-line); }
+.acc-list { position: absolute; z-index: 30; left: 6px; bottom: calc(100% + 4px); width: 228px; padding: 8px; background: var(--raised); border: 1px solid var(--ui-line); border-radius: var(--r-2); box-shadow: 0 12px 32px -12px #000; }
+.acc-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.acc-row + .acc-row { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--divider); }
+.acc-sw { width: 24px; height: 24px; padding: 2px; border: 1px solid transparent; border-radius: 50%; background: none; cursor: pointer; }
+.acc-sw span { display: block; width: 100%; height: 100%; border-radius: 50%; }
+.acc-sw[aria-pressed="true"] { border-color: var(--text); }
+.acc-sw:hover { border-color: var(--text2); }
+@media (max-width: 899px) { .acc-list { position: static; width: auto; margin-top: 4px; } .acc-sw { width: 34px; height: 34px; } }
+
+/* The game-style tooltip (wireTips in assets/site.js) over a /vg command or a module link marked
+   with data-tip: a dashed brass underline says there is one. */
+.tip { text-decoration-style: dotted; }
+code.tip { cursor: help; border-bottom: 1px dashed color-mix(in oklab, var(--accent) 70%, transparent); }
+code.tip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vg-tip { position: absolute; z-index: 50; max-width: min(340px, calc(100vw - 16px)); padding: 8px 11px; border: 1px solid var(--ui-line); border-radius: var(--r-2); background: linear-gradient(var(--raised), var(--panel)); box-shadow: 0 12px 30px -10px #000; font-size: var(--fs-sm); line-height: 1.4; color: var(--text2); pointer-events: none; }
+.vg-tip strong { display: block; color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-weight: 600; }
+.vg-tip span { display: block; }
+
+/* The Home role picker (rolePicker in pages-main.mjs, wireRoles in assets/site.js). */
+.role-tabs { display: none; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--sp-3); }
+.js .role-tabs { display: flex; }
+.role-tab { font: inherit; font-weight: 600; cursor: pointer; padding: 6px 14px; min-height: 36px; border-radius: 999px; border: 1px solid var(--ui-line); background: var(--raised); color: var(--text2); }
+.role-tab:hover { color: var(--text); border-color: var(--accent); }
+.role-tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.role-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: var(--sp-3) var(--sp-5); align-items: start; }
+.role-panel + .role-panel { margin-top: var(--sp-4); }
+.js .role-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.role-name { grid-column: 1 / -1; margin: 0; }
+.role-mods { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); color: var(--text2); }
+.role-mods li { padding: 6px 0; border-bottom: 1px solid var(--divider); }
+.role-mods li:last-child { border-bottom: 0; }
+.role-mods a { display: block; font-weight: 600; font-size: var(--fs-md); }
+.role-panel .shot-fig { margin: 0; }
+@media (max-width: 719px) { .role-panel { grid-template-columns: minmax(0, 1fr); } .role-panel .shot-fig { max-width: 420px; } }
+
+/* The Screenshots flip-book (lookFlip in pages-more.mjs, wireFlip in assets/site.js): without
+   scripts only the first look shows; the grid below has them all. Narrow enough that the picture
+   and its buttons fit one screen under the header. */
+.flip { max-width: min(460px, calc((100vh - 190px) * 0.73)); margin: 0 auto; }
+.flip-stage { position: relative; aspect-ratio: 790 / 1090; border: 1px solid var(--divider); border-radius: var(--r-2); overflow: hidden; background: var(--panel); }
+.flip-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity 0.4s var(--ease); }
+.flip-stage img:first-child, .flip-stage img.on { opacity: 1; }
+.js .flip-stage img:first-child:not(.on) { opacity: 0; }
+.flip-bar { display: none; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--sp-2); margin-top: var(--sp-2); }
+.js .flip-bar { display: flex; }
+.flip-name { flex: 1 1 8em; min-width: 0; text-align: center; font-weight: 600; color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .flip-stage img { transition: none; } }
+
+/* Home's before and after (beforeAfter in pages-main.mjs, wireCompare in assets/site.js). */
+.compare { position: relative; --cmp: 50%; border: 1px solid var(--divider); border-radius: var(--r-2); overflow: hidden; }
+.compare img { display: block; width: 100%; height: auto; }
+.cmp-before { position: absolute; inset: 0; width: var(--cmp); overflow: hidden; border-right: 2px solid var(--accent); }
+.cmp-before img { width: auto; height: 100%; max-width: none; }
+.cmp-label { position: absolute; top: 8px; padding: 2px 8px; border-radius: var(--r-1); background: color-mix(in oklab, var(--bg) 80%, transparent); font-size: var(--fs-xs); font-weight: 600; }
+.cmp-label.l { left: 8px; } .cmp-label.r { right: 8px; }
+.cmp-range { position: absolute; left: 0; right: 0; bottom: 8px; width: calc(100% - 16px); margin: 0 8px; accent-color: var(--accent); }

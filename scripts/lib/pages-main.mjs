@@ -1,12 +1,14 @@
 // Home, Install & Update, Getting started, Features, Commands and Settings.
 // Generated parts come from the model (the addon's Lua, TOC, README and the
 // release metadata); the prose around them only restates what those sources say.
-import { shotByFile, readyShots } from "./shots-content.mjs";
+import { shotByFile, readyShots, COMPARE } from "./shots-content.mjs";
 import { supportAsk, esc, md, slug, badge, nextBadge, reloadBadge, avail, shotFigure, ornament, heroFrame, pageHero, storeCtas, CURSEFORGE_URL, WAGO_URL, disclosure, glance, nextOnly, NEXT_BADGE } from "./html.mjs";
 import { crestImg } from "./brand.mjs";
 import { AREAS } from "./model.mjs";
 import { MORE, longerRows, readmeSays } from "./features-content.mjs";
 import { EN, withoutReloadWords } from "./i18n-site.mjs";
+import { RELEASE_NOTES } from "./changelog-content.mjs";
+import { ROLES } from "./roles-content.mjs";
 import { splitHelp, showSlots } from "./extract.mjs";
 
 // "September 27, 2026" in New York time, in the page's language.
@@ -118,12 +120,73 @@ function highlightCard(m, version, loc) {
 </a></li>`;
 }
 
-// The layout at a glance: a real screenshot of the HUD, with its caption (what is in it).
-function layoutShot(loc) {
+// The tour's marks on a shot: its pins whose module the current release has, each with that
+// module's name and line in the page's language and the link to its card on its area page.
+function tourPins(shot, model, loc) {
+  const mods = (shot.pins || []).map(([key, x, y]) => [model.modules.find((m) => m.key === key && m.inRel), x, y]);
+  return mods.filter(([m]) => m && m.desc).map(([m, x, y]) => ({ x, y, href: `${areaPath(m.area)}#${m.id}`, name: esc(loc.addon(m.name)), desc: esc(loc.addon(m.desc)) }));
+}
+
+// A shot with the HUD tour on it: a numbered mark over each part, which shows that part's name
+// and line when pointed at or focused and opens its feature card when clicked. The same parts
+// are listed under the picture, where a phone shows them instead of the marks' tips.
+function shotTour(shot, model, loc) {
+  const pins = shot.retake ? [] : tourPins(shot, model, loc);
+  const fig = shotFigure(shot, { caption: false, loc, sizes: "wide" });
+  if (!pins.length) return fig;
+  const mark = (p, i) => `<a class="pin" href="${p.href}" style="left:${p.x}%;top:${p.y}%" aria-label="${p.name}"><span class="pin-n" aria-hidden="true">${i + 1}</span><span class="pin-tip${p.x > 60 ? " left" : ""}" aria-hidden="true"><strong>${p.name}</strong> ${p.desc}</span></a>`;
+  const item = (p) => `<li><a class="mod-link" href="${p.href}">${p.name}</a> ${p.desc}</li>`;
+  return `<div class="tour">${fig}<div class="tour-pins">${pins.map(mark).join("")}</div></div>
+<p class="small tour-hint">${loc.p("Point at a number to see that part of the screen; click it for its feature.")}</p>
+<ol class="tour-list">${pins.map(item).join("")}</ol>`;
+}
+
+// The layout at a glance: a real screenshot of the HUD with the tour on it, and its caption.
+function layoutShot(model, loc) {
   const shot = shotByFile("01-hud-overview");
   const more = readyShots().length ? loc.p(`${shot.caption} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(shot.caption);
-  return `${shotFigure(shot, { caption: false, loc, sizes: "wide" })}
+  return `${shotTour(shot, model, loc)}
 <p class="small">${more}</p>`;
+}
+
+// The game's own interface and Vanguard side by side in one frame (assets/site.js): a divider the
+// reader drags (or moves with the arrow keys) across the same scene. "" until both captures exist.
+function beforeAfter(loc) {
+  const [before, after] = COMPARE ? [shotByFile(COMPARE.before), shotByFile(COMPARE.after)] : [];
+  if (!before || !after || before.retake || after.retake) return "";
+  const img = (x, cls) => `<img class="${cls}" src="/assets/shots/${esc(x.file)}.webp" width="${x.w}" height="${x.h}" alt="${esc(loc.p(x.alt))}" loading="lazy">`;
+  return `<div class="compare" data-compare>${img(after, "cmp-after")}<div class="cmp-before">${img(before, "")}</div><span class="cmp-label l">${loc.p("The game's own interface")}</span><span class="cmp-label r">${loc.p("With Vanguard")}</span>
+<input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="${esc(loc.p("Drag to compare"))}"></div>
+<p class="small">${esc(loc.p(after.caption))}</p>`;
+}
+
+// The role picker: a button per role (assets/site.js shows one role's panel at a time) and a panel
+// per role with its modules, each the addon's name and line linked to its card, and its picture.
+// Without scripts every panel shows, one under the other.
+function rolePicker(model, loc) {
+  const roles = ROLES.map((r) => ({ ...r, mods: r.modules.map((k) => model.modules.find((m) => m.key === k && m.inRel && m.desc)).filter(Boolean) })).filter((r) => r.mods.length);
+  if (!roles.length) return "";
+  const tab = (r, i) => `<button type="button" class="role-tab" data-role="${r.id}" aria-pressed="${i ? "false" : "true"}" aria-controls="role-${r.id}">${loc.p(r.name)}</button>`;
+  const item = (m) => `<li><a class="mod-link" href="${areaPath(m.area)}#${m.id}">${esc(loc.addon(m.name))}</a> ${esc(loc.addon(m.desc))}</li>`;
+  const panel = (r) => {
+    const shot = shotByFile(r.shot);
+    const pic = shot && !shot.retake && !shot.next ? shotFigure(shot, { caption: false, loc }) : "";
+    return `<section class="role-panel" id="role-${r.id}" aria-label="${esc(loc.p(r.name))}"><h3 class="role-name">${loc.p(r.name)}</h3><ul class="role-mods">${r.mods.map(item).join("")}</ul>${pic}</section>`;
+  };
+  return `<p>${loc.p("The modules that matter most for how you play, in the addon's own words.")}</p>
+<div class="roles" data-roles><div class="role-tabs" role="group" aria-label="${esc(loc.p("Your role"))}">${roles.map(tab).join("")}</div>
+${roles.map(panel).join("\n")}</div>`;
+}
+
+// What's new in the current release, as a line under the hero: the labels of its first few
+// changelog lines (their own words on the Changelog), linked to its notes there. "" for a
+// release whose notes have no labels.
+function heroNew(model, loc) {
+  const own = RELEASE_NOTES[model.release.tag];
+  const labels = (own?.groups || []).flatMap((g) => g.items.map((i) => i.label)).filter(Boolean).slice(0, 3);
+  if (!labels.length) return "";
+  const link = `<a href="/changelog/#rel-${esc(model.release.tag)}">${labels.map((l) => esc(loc.p(l))).join(" · ")}</a>`;
+  return `<p class="hero-new"><span class="badge rel">${loc.p("New in v{version}", { version: esc(model.version) })}</span> ${link}</p>`;
 }
 
 // The hero's decorative layers: sky, glow, rune ring, ridges, embers and frame.
@@ -199,13 +262,18 @@ ${heroArt()}
   <p class="hero-tagline">${esc(localTagline(model, loc))}</p>
   <div class="hero-actions">${storeCtas({ size: "lg", loc })}<a class="button ghost" href="/features/">${loc.p("See the features")}</a></div>
   <p class="hero-meta">${heroFacts(model, n, loc)}</p>
+  ${heroNew(model, loc)}
   ${launchCountdown(site, loc)}
 </div>
 </section>
 
 ${homeTiles(loc)}
 
-${disclosure({ id: "mock-h", title: loc.p("The layout at a glance"), open: "always", body: layoutShot(loc) })}
+${disclosure({ id: "mock-h", title: loc.p("The layout at a glance"), open: "always", body: layoutShot(model, loc) })}
+
+${beforeAfter(loc) ? disclosure({ id: "compare-h", title: loc.p("Before and after"), open: "always", body: beforeAfter(loc) }) : ""}
+
+${rolePicker(model, loc) ? disclosure({ id: "roles-h", title: loc.p("Pick your role"), open: "always", body: rolePicker(model, loc) }) : ""}
 
 <div class="notice info early"><p>${loc.p(`<strong>Vanguard is new and made by one person.</strong> If something looks wrong, type <code>/vg feedback</code> in the game and it writes the report for you, or use the <a href="/feedback/">Feedback page</a>. The <a href="/help/#known-issues">known issues</a> are on Troubleshooting.`)}</p></div>
 
@@ -751,7 +819,7 @@ function featureSource(m, more, loc) {
 
 const FEATURE_SHOTS = {
   UnitFrames: ["01-hud-overview"], Bags: ["10-bags"], MenuStrip: ["11-bag-menu-bar"], Windows: ["12-game-windows"],
-  Merchant: ["14-merchant"], QuestDialog: ["15-quest-dialog"], QuestLog: ["16-quest-log"], QuestTracker: ["17-quest-tracker"],
+  Merchant: ["14-merchant"], AuctionHelper: ["13-auction-house"], QuestDialog: ["15-quest-dialog"], QuestLog: ["16-quest-log"], QuestTracker: ["17-quest-tracker"],
   Errands: ["18-trainer-train-all", "37-flight-timer"], RaidFrames: ["21-raid-preview-25"], PartyExtras: ["20-party-preview"],
   ClickCast: ["22-click-casting"], Nameplates: ["32d-nameplates-enemies", "32e-nameplates-cast"], Meter: ["35-vanguard-meter-dps"],
   CooldownGaps: ["36-cooldown-gaps"],
@@ -1248,4 +1316,42 @@ ${settingsAside(read, loc)}
 ${model.pages.map((p) => pageSection(p, model, used, loc)).join("\n")}
 </div>`,
   };
+}
+
+// ------------------------------------------------------------------ Tooltips
+
+// Pages that spell out every command or module beside its name (Commands, and Features with its
+// area pages, by prefix in withTips) and Feedback, whose steps and template are copied as typed,
+// get no tooltips.
+const NO_TIPS = new Set(["/commands/", "/feedback/"]);
+
+// What a tooltip says for each `/vg` word and each module card the release has, in the page's
+// language: the first help line that starts with that word and the module's line, both the addon's
+// own words. A word with no line of its own (lock, beside unlock's line) gets no tooltip.
+function tipTexts(model, loc) {
+  const commands = new Map();
+  for (const l of model.commands.entries.filter((x) => x.inRel && x.relLines?.length).flatMap((x) => x.relLines)) {
+    const word = /^([a-z]+)/i.exec(l.syntax || "")?.[1]?.toLowerCase();
+    const text = word && !commands.has(word) && ownHelp(l, loc);
+    if (text) commands.set(word, text);
+  }
+  const modules = new Map(model.modules.filter((m) => m.inRel && m.desc).map((m) => [m.id, loc.addon(m.desc)]));
+  return { commands, modules };
+}
+
+// A page with its `/vg` commands and module links marked for the game-style tooltip (assets/site.js):
+// a plain <code>/vg word …</code> and a plain link to a module's card carry the addon's line for it
+// in data-tip. The first code for each word can take focus, so a keyboard reaches each tooltip once
+// without a tab stop on every repeat. Only a link whose href is its first and only attribute is
+// marked: the tour and the role picker, which print the line beside the link, put class first.
+// Attributes only: the words stay as they were.
+export function withTips(page, model, loc) {
+  if (NO_TIPS.has(page.path) || page.path.startsWith("/features/")) return page;
+  const { commands, modules } = tipTexts(model, loc);
+  const focusable = new Set();
+  const codeTip = (word, text) => `<code class="tip"${focusable.has(word) ? "" : (focusable.add(word), ' tabindex="0"')} data-tip="${esc(commands.get(word))}">${text}</code>`;
+  const body = page.body
+    .replace(/<code>(\/vg ([a-z]+)[^<]*)<\/code>/gi, (all, text, word) => (commands.has(word.toLowerCase()) ? codeTip(word.toLowerCase(), text) : all))
+    .replace(/<a href="(\/features\/(?:[a-z-]+\/)?#([a-z0-9-]+))">/g, (all, href, id) => (modules.has(id) ? `<a href="${href}" class="tip" data-tip="${esc(modules.get(id))}">` : all));
+  return { ...page, body };
 }

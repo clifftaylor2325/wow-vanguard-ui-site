@@ -3,6 +3,9 @@
 // blurred where a real player's name or the game's own help line was in frame. `next` marks a
 // shot of something only the next release has, which hides with the rest of the next
 // release until the reader switches it on. Captions describe only what is in the picture.
+// `pins` places the HUD tour's numbered marks on a shot: [module key, x %, y %] from its top left,
+// over the module it names (Home shows them; test/showcase.test.mjs checks each key is a module). A
+// retaken shot needs its pins placed again.
 // `retake` marks a shot whose file no longer matches Vanguard (Cliff retakes them at WoW
 // Forever's launch): it shows as a placeholder with its caption until the new file lands
 // in src/assets/shots/ and the mark comes off.
@@ -18,7 +21,8 @@ export const SHOT_GROUPS = [
         "h": 900,
         "alt": "Vanguard in the game",
         "caption": "Your frame and your target's either side of the crest under your character, the action bars, the quest tracker and the info strip under the minimap, the meter, and the bag and menu bar in the corner.",
-        "next": false
+        "next": false,
+        "pins": [["UnitFrames", 40.5, 69.4], ["ActionBars", 50, 84], ["Minimap", 95.5, 6.5], ["InfoStrip", 95, 16.5], ["QuestTracker", 93, 32], ["Meter", 80, 93], ["Chat", 12, 90], ["MenuStrip", 93, 95]]
       },
       {
         "file": "01b-hud-standards",
@@ -26,6 +30,22 @@ export const SHOT_GROUPS = [
         "h": 900,
         "alt": "The {ui:Standards} layout",
         "caption": "The {ui:Standards} layout: your frame and your target's stand as tall banners either side of your character.",
+        "next": false
+      },
+      {
+        "file": "01c-without-vanguard",
+        "w": 1600,
+        "h": 900,
+        "alt": "The game's own interface in a busy auction house",
+        "caption": "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.",
+        "next": false
+      },
+      {
+        "file": "01d-with-vanguard",
+        "w": 1600,
+        "h": 900,
+        "alt": "The same spot with Vanguard",
+        "caption": "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.",
         "next": false
       },
       {
@@ -39,16 +59,16 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "03-options-general",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The options window",
         "caption": "The options window (/vg): General, with a live preview at the top and the page list on the left.",
         "next": false
       },
       {
         "file": "04-options-modules",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The Modules page",
         "caption": "The Modules page: every part is a module you can switch off, and an off module costs nothing.",
         "next": false
@@ -78,8 +98,8 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "07a-profile-picker",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The profile picker in the options header, with the backups Vanguard keeps beside each profile",
         "caption": "The profile picker in the options header, with the backups Vanguard keeps beside each profile.",
         "next": false
@@ -93,64 +113,64 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "08-theme-slate-brass",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Slate and brass, the default",
         "caption": "Slate and brass, the default.",
         "next": false
       },
       {
         "file": "08a-theme-contrast",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:High contrast}",
         "caption": "{ui:High contrast}: opaque panels and white text.",
         "next": false
       },
       {
         "file": "08b-theme-vellum",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Vellum and ink}",
         "caption": "{ui:Vellum and ink}: a warm dark with cream text.",
         "next": false
       },
       {
         "file": "08c-theme-classic",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Classic look}",
         "caption": "{ui:Classic look}: dark leather and bronze.",
         "next": false
       },
       {
         "file": "08d-theme-midnight",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Midnight}",
         "caption": "{ui:Midnight}.",
         "next": false
       },
       {
         "file": "08e-theme-obsidian",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Obsidian}",
         "caption": "{ui:Obsidian}.",
         "next": false
       },
       {
         "file": "08f-theme-moss",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Moss}",
         "caption": "{ui:Moss}.",
         "next": false
       },
       {
         "file": "08g-theme-ember",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Ash and ember}",
         "caption": "{ui:Ash and ember}.",
         "next": false
@@ -164,8 +184,8 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "10-bags",
-        "w": 690,
-        "h": 730,
+        "w": 584,
+        "h": 662,
         "alt": "The combined backpack, in sections with a Sort button and a search box",
         "caption": "The combined backpack, in sections with a Sort button and a search box.",
         "next": false
@@ -180,8 +200,8 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "12-game-windows",
-        "w": 665,
-        "h": 535,
+        "w": 654,
+        "h": 506,
         "alt": "The character pane in Vanguard's look",
         "caption": "The character pane in Vanguard's look, with your stats beside the model.",
         "next": false
@@ -199,6 +219,14 @@ export const SHOT_GROUPS = [
         "h": 505,
         "alt": "A merchant's window",
         "caption": "A merchant's window.",
+        "next": false
+      },
+      {
+        "file": "13-auction-house",
+        "w": 828,
+        "h": 597,
+        "alt": "The auction house's Search page",
+        "caption": "The auction house's Search page: your lists, a search for silk, and the price stored for each item.",
         "next": false
       },
       {
@@ -261,40 +289,40 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "21-raid-preview-25",
-        "w": 560,
-        "h": 270,
+        "w": 529,
+        "h": 244,
         "alt": "A raid of 25, with roles, a dead and an offline tile",
         "caption": "A raid of 25, with roles, a dead and an offline tile (/vg preview 25).",
         "next": false
       },
       {
         "file": "21b-raid-preview-40",
-        "w": 445,
-        "h": 335,
+        "w": 416,
+        "h": 305,
         "alt": "A raid of 40 drawn smaller so it fits",
         "caption": "A raid of 40 drawn smaller so it fits (/vg preview 40).",
         "next": false
       },
       {
         "file": "21c-raid-preview-10",
-        "w": 295,
-        "h": 335,
+        "w": 267,
+        "h": 302,
         "alt": "A raid of 10",
         "caption": "A raid of 10 (/vg preview 10).",
         "next": false
       },
       {
         "file": "22-click-casting",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Click casting",
         "caption": "Click casting: the keys that cast a spell on the frame you hover.",
         "next": false
       },
       {
         "file": "22b-click-casting-try-it",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Click casting's Try it tile",
         "caption": "Click casting's Try it tile: hover it and press a key or click to see what would happen, without casting.",
         "next": false
@@ -356,3 +384,36 @@ export function shotByFile(file) {
 export function readyShots() {
   return SHOT_GROUPS.flatMap((g) => g.shots).filter((s) => !s.retake);
 }
+
+// The link-preview picture of each page (what Discord, X or a forum shows under a pasted link):
+// one of the shots above under the crest, made by `npm run cards` into src/assets/cards/<file>.jpg.
+// A page without one shares the crest picture (assets/og-image.png). "themes" is four looks in one.
+export const CARDS = {
+  "/": "01-hud-overview",
+  "/install/": "01b-hud-standards",
+  "/start/": "05-unlock-mode",
+  "/features/": "01b-hud-standards",
+  "/screenshots/": "themes",
+  "/commands/": "03-options-general",
+  "/settings/": "04-options-modules",
+  "/profiles/": "07a-profile-picker",
+  "/changelog/": "01-hud-overview",
+  "/features/unit-frames/": "01b-hud-standards",
+  "/features/raid-and-group/": "21-raid-preview-25",
+  "/features/action-bars/": "01-hud-overview",
+  "/features/map-and-hud/": "01-hud-overview",
+  "/features/items-and-money/": "10-bags",
+  "/features/quests/": "16-quest-log",
+  "/features/comfort-and-more/": "12-game-windows",
+};
+
+// The four looks on the "themes" card, left to right, top to bottom.
+export const THEME_CARD = ["08-theme-slate-brass", "08c-theme-classic", "08b-theme-vellum", "08g-theme-ember"];
+
+// The Screenshots page's flip-book: the options window in each look, in the order the addon lists them.
+export const LOOK_SHOTS = ["08-theme-slate-brass", "08a-theme-contrast", "08b-theme-vellum", "08c-theme-classic", "08d-theme-midnight", "08e-theme-obsidian", "08f-theme-moss", "08g-theme-ember"];
+
+// Home's before and after: one scene with the game's own interface (Vanguard switched off at character
+// select) and with Vanguard, the same character on the same spot. Both files are listed in SHOT_GROUPS;
+// null when they are missing.
+export const COMPARE = { before: "01c-without-vanguard", after: "01d-with-vanguard" };

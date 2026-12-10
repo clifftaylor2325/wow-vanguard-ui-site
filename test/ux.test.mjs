@@ -7,7 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadConfig } from "../scripts/lib/config.mjs";
-import { SHOT_GROUPS } from "../scripts/lib/shots-content.mjs";
+import { SHOT_GROUPS, COMPARE } from "../scripts/lib/shots-content.mjs";
 import { SMALL_SHOT_W } from "../scripts/lib/html.mjs";
 import { publishedLocales } from "../scripts/lib/i18n-site.mjs";
 
@@ -50,10 +50,12 @@ test("each srcset on the site names files that ship", () => {
 test("Home, Install, Getting started and Screenshots keep their sections open on a phone; reference pages fold", () => {
   const stay = (p) => (html(p).match(/<details[^>]*data-stay-open/g) || []).length;
   for (const d of LANG_DIRS) {
-    assert.ok(html(d).includes('id="mock-h"') && stay(d) === 1, `/${d}: the default layout's screenshot`);
+    const home = html(d);
+    assert.ok(home.includes('id="mock-h"') && home.includes('id="roles-h"'), `/${d}: the default layout's screenshot and the role picker`);
+    assert.equal(stay(d), COMPARE ? 3 : 2, `/${d}: Home's open sections`);
     assert.equal(stay(`${d}install`), 2, `/${d}install: the two ways to install`);
     assert.ok(stay(`${d}start`) >= 4, `/${d}start: the steps`);
-    assert.equal(stay(`${d}screenshots`), SHOT_GROUPS.length, `/${d}screenshots: every group`);
+    assert.equal(stay(`${d}screenshots`), SHOT_GROUPS.length + 1, `/${d}screenshots: the look flip-book and every group`);
     for (const p of ["commands", "settings", "help", "features", "changelog", "credits"]) assert.equal(stay(`${d}${p}`), 0, `/${d}${p}`);
   }
 });

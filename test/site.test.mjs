@@ -23,7 +23,7 @@ import * as EXTRACT from "../scripts/lib/extract.mjs";
 const { extractAddon, extractPages, specReader } = EXTRACT;
 import { buildModel, AREAS } from "../scripts/lib/model.mjs";
 import { repoTextFiles, scanFiles } from "../scripts/lib/encoding.mjs";
-import { SHOT_GROUPS, shotByFile, readyShots } from "../scripts/lib/shots-content.mjs";
+import { SHOT_GROUPS, shotByFile, readyShots, CARDS } from "../scripts/lib/shots-content.mjs";
 
 const cfg = loadConfig();
 if (!fs.existsSync(path.join(cfg.sourcePath, ".git"))) {
@@ -413,7 +413,7 @@ test("a screenshot waiting on a retake is a placeholder with its caption, linkin
   }
 });
 
-test("every page carries its canonical URL and the Open Graph card, with the crest's image shipped", () => {
+test("every page carries its canonical URL and the Open Graph card, with its card or the crest's image shipped", () => {
   const dirs = ["", "install", "start", "features", "commands", "settings", "profiles", "help", "feedback", "changelog", "credits", "support", "screenshots"];
   const base = cfg.siteUrl.replace(/\/+$/, "");
   for (const d of dirs) {
@@ -422,7 +422,8 @@ test("every page carries its canonical URL and the Open Graph card, with the cre
     assert.ok(html.includes(`<link rel="canonical" href="${url}">`), `/${d} has no canonical link`);
     assert.ok(html.includes(`<meta property="og:url" content="${url}">`), `/${d} has no og:url`);
     assert.ok(/<meta property="og:title" content="[^"]+">/.test(html) && /<meta property="og:description" content="[^"]+">/.test(html), `/${d} lacks og:title or og:description`);
-    assert.ok(html.includes(`<meta property="og:image" content="${base}/assets/og-image.png">`), `/${d} has no og:image`);
+    const card = CARDS[`/${d ? d + "/" : ""}`];
+    assert.ok(html.includes(`<meta property="og:image" content="${base}${card ? `/assets/cards/${card}.jpg` : "/assets/og-image.png"}">`), `/${d} has no og:image`);
     assert.ok(html.includes('<meta name="twitter:card" content="summary_large_image">'), `/${d} has no twitter:card`);
     assert.ok(html.includes('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">'), `/${d} has no apple-touch-icon`);
     assert.ok(html.includes('<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">'), `/${d} has no PNG favicon`);
