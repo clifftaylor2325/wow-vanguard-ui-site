@@ -164,19 +164,9 @@ async function checkReleaseAnchor(page, base, failures) {
   report(failures, `/changelog/#${id} opens the earlier releases around it`, shown === true);
 }
 
-// A Features search for another addon's name opens the Other addons table with that row (H46-39-305), and the
-// counter still counts module cards only: the table's rows carry no data-count.
+// A Features search that matches nothing says so.
 async function checkOtherAddonsSearch(page, base, failures) {
   await page.goto(base + "/features/", { waitUntil: "load" });
-  const r = await searchFor(page, "bagnon");
-  const seen = await page.evaluate(() => {
-    const section = document.getElementById("other-addons").closest("details");
-    const rows = [...section.querySelectorAll(".overlaps tbody tr")].filter((tr) => !tr.hidden && /bagnon/i.test(tr.textContent));
-    const cards = [...document.querySelectorAll("#mod-list [data-count]")].filter((el) => !el.hidden).length;
-    return { open: section.open && !section.hidden, rows: rows.length, cards };
-  });
-  const counted = r.count.startsWith(`${seen.cards} `);
-  report(failures, `/features/ "bagnon": Other addons ${seen.open ? "open" : "closed"}, ${seen.rows} row(s); counter "${r.count}" (${seen.cards} cards shown); no-match message ${r.empty ? "shown" : "hidden"}`, seen.open && seen.rows > 0 && counted && r.empty === null);
   const none = await searchFor(page, "zzqqxx");
   report(failures, `/features/ "zzqqxx": no-match message ${none.empty ? "shown" : "hidden"}`, none.empty !== null);
 }

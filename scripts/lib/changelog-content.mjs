@@ -537,10 +537,132 @@ RELEASE_NOTES["v0.9.9"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v0.9.10"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "Heraldic banners", text: "Under the {ui:Standards} layout the big banners get a heraldic dress, with a brass crossbar, tassels and a shaded header band, the level and name sit centred on a name plate over the banner, and the in-combat mark is a badge in every layout.", from: [914] },
+      { label: "Bug log", text: "The Feedback page's {ui:Bug log} card keeps the errors Vanguard catches after you log out, each with where you were and how the UI stood; {ui:Note a bug} adds your own words and a screenshot, and {ui:Open the bug log} lists the newest entries.", from: [907] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Bars and bags", text: "A mouse click on a Vanguard bar acts when you let go, so dragging a button to another slot never uses it, and the bag keeps its sections in a fight instead of falling back to one grid.", from: [904, 913] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Fights and raids", text: "A moved window, the talking head and the Cooldown Manager rows keep Vanguard's spots in a fight, and raid tiles keep their icons and layout when the raid grows past 10 or 25.", from: [908, 909] },
+      { label: "Keys, setup and profiles", text: "Key setup's {ui:Apply} shows a spell learned while it was open, setup keeps its backups until it ends, so {ui:Undo setup} puts back the profile from before setup, and reset questions act on the profile they asked about.", from: [909, 913] },
+      { label: "Town, quests and chat", text: "{ui:Max} at a merchant buys what its line says, an auction list keeps its search running while an opened item is on the game's Buy tab, a quest talk in a fight shows in one window, and chat tab {ui:Rename} acts only on its own tab.", from: [909, 912] },
+      { label: "Frames, plates and tools", text: "Hidden power shows the percent or missing amount you picked, a names-only plate takes a class colour that arrives late, and on Retail {ui:Decline group invites from strangers} declines them again.", from: [913] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.11"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Heraldic frames", text: "Under {ui:Centered} and {ui:The keep}, your frame and your target's wear a heraldic dress, with the level and name on one centred plate and a brass crossbar along the top, and the keep's wall gets merlons, a tower at each end and brass studs.", from: [916] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Chat beside the wall", text: "Under {ui:The keep} the chat stays in its bottom-left corner when it clears the wall, and moves up over the wall's left end only when it would reach it.", from: [916] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.12"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Smoother windows", text: "Game windows and Vanguard's own read as one window each: one edge per window, wells that meet on a single line, and money and cost lines on the window's panel instead of in boxes of their own.", from: [919, 921] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Selling at auction", text: "Posting the last stack of an item no longer raises an icon error, and the card keeps the item's icon.", from: [920] },
+      { label: "HUD", text: "The {ui:Calm HUD} raises no error over a mouse value the game holds secret, and the keep's gatehouse follows your cast bar's spell icon.", from: [918, 921] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.13"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "A softer, rounder look", text: "Corners are rounded by default, more on windows than on cards and controls, and {ui:Square} is still under Look; edges inside windows are soft, progress bars in windows are slim meters, and buttons and dropdowns stand a step above their card. The HUD keeps its own square shapes.", from: [925, 926, 927, 928] },
+      { label: "Options tabs", text: "Options pages keep their tabs on one row, the rest under {ui:More}, Look is in groups, and a setting's hint shows when you point at its ?.", from: [926, 927, 928] },
+      { label: "Windows", text: "The bank is in one piece, the HUD's bottom row reads as one surface with the chat panel, and on Retail the dungeon finder's ready popup and the talent loadout dialogs take the Vanguard look. In a vehicle, bar 1 holds the vehicle's abilities and the game's vehicle bar stays hidden.", from: [924, 925] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Profiles", text: "A reload in a fight keeps the profile's Edit Mode layout, a layout brought by a Layout string or {ui:Copy here} is used at the next reload, and your own profile string from before 0.9.13 still matches the profile it came from.", from: [923, 928] },
+      { label: "Keys and the keep", text: "Key setup gives a button past the bar's button count its own reason, and the keep measures the bag and menu bar where they stand after a drag.", from: [923] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.14"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "One-click setup", text: "Setup's Layout step has {ui:Use recommended for my role}: after backing up your profile it applies the layout marked for your role, your screen's preset and every step's recommended switches, then shows what changed with {ui:Undo setup}.", from: [932] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Options as cards", text: "Options pages are cards in one scrolling column, the page list is in two groups (combat, then the world), and {ui:Reset this page} is in the footer. A setting that needs a switch above it sits one step in and is greyed while that switch is off, a greyed button says why, and a slider's value can be typed.", from: [931] },
+      { label: "Inputs and buttons", text: "Edit boxes, check boxes and radios show their edge at rest, {ui:High contrast} gets stronger edges and states, buttons the game set flush against each other keep a small gap, and raised tiles you click lose their bevel.", from: [930] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "World map waypoints", text: "A waypoint another map addon sets with a Ctrl-click on the world map no longer raises a Lua error.", from: [935] },
+      { label: "Unlock popover", text: "The unlock popover's lists open over the popover, so their choices show and can be picked at any text size.", from: [934] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.15"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Raid tiles", text: "Raid tiles take the {ui:HUD look}: {ui:Shield} cuts their two left corners, {ui:Rimmed} rounds them, and a class-coloured strip runs down each health bar. Missing health has room for four digits, {ui:Dead} and {ui:Offline} show as a whole word, and your target wears an accent ring outside its tile.", from: [938, 943] },
+      { label: "Bag cards", text: "The combined bag is a set of cards you fold by their title. New loot waits on the {ui:Fresh loot} card until you put it away, a meter shows the free slots, and {ui:Gained ribbon beside the bag} lists a burst of new loot.", from: [937] },
+      { label: "Spellbook tabs", text: "The spellbook's school tabs are rounded squares with their icons cut to match.", from: [939, 943] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Talent search", text: "On WoW Forever with the gamepad interface on, the talents page's search box and its options arrow stay in place, with no error each time the window opens.", from: [943] },
+      { label: "Greyed options", text: "A greyed option says why it is greyed.", from: [943] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.16"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "Three new pages", text: "The auction house has three Vanguard pages, {ui:Search}, {ui:Posting} and {ui:Ledger}, in their own row beside the game's tabs, which stay where they were. Search finds items by name, level and category, pages to the end of a busy category, and shows item level and an item's suffix. The Ledger page shows your sales, purchases and deposits.", from: [941] },
+      { label: "Selling your bags", text: "One press of {ui:Posting run} goes through what your bags can sell and offers each item with its price. You press {ui:Post}, {ui:Skip} or {ui:Not for sale} for each one, and you can bind Post and Skip to keys.", from: [941] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Posting", text: "A whole commodity lot goes up in one press, and identical items go up as one multisell with progress and {ui:Stop}. A receipt line shows the house's cut against the vendor price.", from: [941] },
+      { label: "Buying", text: "Buy with buyout in two presses, {ui:Buy} then {ui:Confirm}, from Search and Deals.", from: [941] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Posts counted", text: "A post counts only when the game says it was listed. A refused post keeps its stack on the card and shows the game's reason.", from: [941] },
+      { label: "Price store", text: "A full price store never drops the prices of items on your lists, on {ui:Keep stocked} or in your bags. {ui:Clear prices...} is a button on the Town page of the options.", from: [941] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.17"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Pouch and keyring cards", text: "On WoW Forever, the herb pouch and the keyring are cards in the combined bag, under Consumables, folded by their title. No separate window covers the cards any more.", from: [946] },
+      { label: "Auction tabs", text: "{ui:Search}, {ui:Posting} and {ui:Ledger} are boxed tabs as tall as the game's own, the Ledger's totals line sits under its last row, and the auction options start with the helper's own switch.", from: [946] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Big raids", text: "With {ui:HUD layout} set to {ui:Standards}, a 25 or 40 player raid's grid stands above your player banner instead of on top of it, and {ui:Dead} and {ui:Offline} are centred in their tile.", from: [949] },
+      { label: "Auctions page", text: "The game's Auctions page lines up: its Auctions and Bids tabs sit over their list, the Cancel Auction button is level with the lists, and the column headers reach the list's edge.", from: [948] },
+    ] },
+] };
+
+RELEASE_NOTES["v0.9.18"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Lined-up controls", text: "Options cards, click casting's hover keys, the auction Sell card, the Ledger and the raid tools bar line up: controls share one edge.", from: [952] },
+      { label: "Auction tabs", text: "{ui:Search}, {ui:Posting} and {ui:Ledger} match the game's own auction tabs, with the same small caption, and only one tab is lit at a time.", from: [954] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Commodity buying", text: "Going to one of the game's own auction tabs gives up the price you were about to confirm, {ui:Confirm} refuses a price that has run out, and a dropped search no longer makes chat say nothing was bought when it was.", from: [953] },
+      { label: "Stopped runs", text: "A {ui:Posting run} you stopped no longer counts a late listing.", from: [953] },
+      { label: "Spells waiting for a target", text: "With a spell waiting for its target (Disenchant, an enchant, a stone, a poison), mail presets, selling, the junk sale and sending a bag group to the bank no longer use your bag items, so the spell can't land on the wrong item.", from: [953] },
+      { label: "Swing bars", text: "After a reload in a fight, the game's own swing bars no longer show beside Vanguard's swing timer.", from: [953] },
+      { label: "Buy tab", text: "Over a Vanguard auction page, the game's Buy tab takes a click straight away.", from: [954] },
+      { label: "Smaller fixes", text: "The click casting window's list headers no longer light up like rows, and replacing stat weights from an import after switching gear upgrades off no longer raises a Lua error.", from: [953] },
+    ] },
+] };
+
+RELEASE_NOTES["v1.0.0"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Scroll bars", text: "Every scroll bar is a slim recessed track with round ends and a soft edge, the thumb a rounded bar inside it, and the guild window's member list and chat bars sit inside their lists.", from: [957] },
+      { label: "Less garbage in cities", text: "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.", from: [959, 960, 961] },
+      { label: "Memory report", text: "/vg mem names the Vanguard handlers that made the most garbage over its minute.", from: [959] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.9 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.0.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.9",
+  after: "v1.0.0",
   groups: [],
 };

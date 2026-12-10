@@ -1,6 +1,6 @@
 {
   "addonRepo": "clifftaylor2325/wow-vanguard-ui",
-  "sourceRef": "0fef8e5fe82d806b35f782bb44c685863ece8e86",
+  "sourceRef": "265398271e32871662ab43d022ac677600c973a9",
   "release": "latest",
   "sourcePath": ".cache/wow-vanguard-ui",
   "cacheDir": ".cache",
@@ -8,5 +8,17 @@
   "siteUrl": "https://vanguardui.com",
   "locales": ["de", "fr", "es", "es-mx", "it", "pt-br", "ru", "ko", "zh-cn", "zh-tw"],
   "launch": "2026-11-04T23:00:00Z",
-  "notice": ""
+  "notice": {
+    "en": "Vanguard 1.0 is out: update from CurseForge or Wago.",
+    "de": "Vanguard 1.0 ist da: Aktualisiere über CurseForge oder Wago.",
+    "fr": "Vanguard 1.0 est sorti : mettez à jour depuis CurseForge ou Wago.",
+    "es": "Vanguard 1.0 ya está aquí: actualiza desde CurseForge o Wago.",
+    "es-mx": "Vanguard 1.0 ya está aquí: actualiza desde CurseForge o Wago.",
+    "it": "Vanguard 1.0 è uscito: aggiorna da CurseForge o Wago.",
+    "pt-br": "Vanguard 1.0 chegou: atualize pelo CurseForge ou Wago.",
+    "ru": "Вышла Vanguard 1.0: обновитесь через CurseForge или Wago.",
+    "ko": "Vanguard 1.0이 나왔습니다: CurseForge나 Wago에서 업데이트하세요.",
+    "zh-cn": "Vanguard 1.0 已发布：请通过 CurseForge 或 Wago 更新。",
+    "zh-tw": "Vanguard 1.0 已發布：請透過 CurseForge 或 Wago 更新。"
+  }
 }

@@ -239,7 +239,6 @@ a.tile strong { display: block; color: var(--accent); font-size: 1.1rem; margin-
 .fb-faq p { margin: 0 0 4px; }
 .fb-faq ul { margin: 0; padding-left: 1.2em; }
 .fb-faq li { padding: 2px 0; }
-table.overlaps th[scope="row"] code { white-space: nowrap; }
 .notice strong:first-child { color: var(--text); }
 .notice::before { content: ""; position: absolute; left: 16px; right: 16px; top: -1px; height: 1px; background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--accent) 60%, transparent), transparent); }
 .notice.early { margin: 0 0 var(--sp-3); font-size: var(--fs-sm); padding: 8px 12px; }

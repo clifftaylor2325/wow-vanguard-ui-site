@@ -118,11 +118,11 @@ function highlightCard(m, version, loc) {
 </a></li>`;
 }
 
-// The layout at a glance: a real screenshot of the default layout, with what is in it.
+// The layout at a glance: a real screenshot of the HUD, with its caption (what is in it).
 function layoutShot(loc) {
-  const layout = "The default layout in the game: player and target frames either side of your character, your cast bar between them, the action bars underneath, the quest tracker and an info strip under the square minimap, and the bag and menu bar in the corner.";
-  const more = readyShots().length ? loc.p(`${layout} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(layout);
-  return `${shotFigure(shotByFile("01-hud-overview"), { caption: false, loc, sizes: "wide" })}
+  const shot = shotByFile("01-hud-overview");
+  const more = readyShots().length ? loc.p(`${shot.caption} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(shot.caption);
+  return `${shotFigure(shot, { caption: false, loc, sizes: "wide" })}
 <p class="small">${more}</p>`;
 }
 
@@ -363,14 +363,27 @@ function wizardIntro(setup, inRel, w, loc) {
 <p>${loc.p("It never opens during a fight. If you're in combat it says “{combat}” and waits. If a fight starts while it's open, it gets out of the way and comes back on the same step when the fight is over.", { combat: A(setup.combat) })}</p>`;
 }
 
+// Whether the wizard opens on Keep my current layout and Keep my current sizes, the first time too (a release
+// before that picked your role's layout and your screen's preset on a first run).
+function opensOnKeep(S) {
+  return /state\.layout, state\.screen[^=\n]*= "keep", "keep"/.test(S);
+}
+
+// The words the wizard puts after the layout for your role ("your role"), from the whole Locales key so a translation is found.
+function yourRoleWord(S, loc) {
+  says(S, "Core/Setup.lua", "{layout}  ·  your role");
+  return esc(loc.addon("{layout}  ·  your role").split("·").pop().trim());
+}
+
 // Step 1: the layout question and the layouts table.
 function wizardLayoutStep(setup, w, loc) {
   const { A, lab } = w;
   const layoutName = (key) => A(setup.layouts.find((l) => l.key === key)?.text || "");
   // Keep my current layout (moves nothing), picked when setup runs again; null before it came in.
   const keepLayout = setup.layouts.some((l) => l.key === "keep") ? layoutName("keep") : null;
-  const picked = keepLayout
-    ? loc.p("The first time, <strong>{healing}</strong> is picked if you're a healer (by your specialization, or else your group role) and <strong>{damage}</strong> otherwise; when you run it again, <strong>{keep}</strong> is picked, so clicking through moves nothing.", { healing: layoutName("healing"), damage: layoutName("damage"), keep: keepLayout })
+  const oldPick = () => loc.p("The first time, <strong>{healing}</strong> is picked if you're a healer (by your specialization, or else your group role) and <strong>{damage}</strong> otherwise; when you run it again, <strong>{keep}</strong> is picked, so clicking through moves nothing.", { healing: layoutName("healing"), damage: layoutName("damage"), keep: keepLayout });
+  const picked = keepLayout && !opensOnKeep(w.S) ? oldPick() : keepLayout
+    ? loc.p("It opens on <strong>{keep}</strong>, the first time too, so clicking through moves nothing. The layout for your role is marked “{mark}”: <strong>{healing}</strong> for a healer, <strong>{tank}</strong> for a tank (by your specialization, or else your group role) and <strong>{damage}</strong> for anyone else.", { keep: keepLayout, mark: yourRoleWord(w.S, loc), healing: layoutName("healing"), tank: layoutName("tank"), damage: layoutName("damage") })
     : loc.p("<strong>{layout}</strong> is picked when the window opens.", { layout: layoutName(setup.layouts[0].key) });
   const head = [loc.p("Layout"), loc.p("What it does")];
   return `<h3 id="setup-layout">${loc.p("Step 1 · {name}", { name: A(setup.steps[0]) })}</h3>
@@ -390,6 +403,15 @@ function yourScreenWord(setup, loc) {
   return esc(loc.addon(setup.yourScreen).split("·").pop().trim());
 }
 
+// The Fit my screen row, offered on a screen narrower than the layout is made for; "" when the source has no Fit.
+function fitRow(S, w, loc, row) {
+  if (!saysIf(S, "Core/Setup.lua", "Fit my screen")) return "";
+  const canvas = num(S, "Core/Setup.lua", /S\.MIN_CANVAS_W = (\d+)/);
+  const min = Math.round(Number(num(S, "Core/Setup.lua", /S\.UI_SCALE = \{ min = ([\d.]+)/)) * 100);
+  const text = loc.p("Offered only on a screen narrower than the layout is made for ({canvas} UI units wide at your UI scale now), such as a 16:10, 4:3 or 5:4 screen: sets the game's UI scale that makes it {canvas} units wide (never under {min}%) and keeps every size as it is. On such a screen, a preset's UI scale is never higher than that one.", { canvas: esc(canvas), min });
+  return `${row(w.lab(S, "Core/Setup.lua", "Fit my screen"), text)}\n`;
+}
+
 // Step 2: the screen question and the presets table.
 function wizardScreenStep(setup, w, loc) {
   const { A, lab } = w;
@@ -400,19 +422,17 @@ function wizardScreenStep(setup, w, loc) {
   const pixel = w.say(w.O, "Core/Options.lua", "Pixel-perfect scale");
   const scr = (key) => A(setup.screens.find((p) => p.key === key)?.text || "");
   const screenRow = (p) => `${A(p.text)} (${p.w} x ${p.h})`;
-  const keepLayout = setup.layouts.some((l) => l.key === "keep");
   const keepHint = namedText(setup.named.keep, { owner: loc.addon(setup.named.owner || "") }, setup.keepHint, loc);
   const head = [loc.p("Choice"), loc.p("What it sets")];
   const row = (choice, sets, fresh = false) => `<tr${fresh ? ' data-avail="next"' : ""}><td data-label="${head[0]}"><strong>${choice}</strong>${fresh ? ` ${nextBadge(loc)}` : ""}</td><td data-label="${head[1]}">${sets}</td></tr>`;
-  const presets = loc.p("The wizard picks the preset for your screen when it opens and marks it “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) });
-  const small = keepLayout
-    ? loc.p("On a screen under {below} pixels tall, <strong>{keep}</strong> is picked, and so it is whenever you run setup again.", { below: esc(setup.keepBelow), keep: A(setup.keepText) })
-    : loc.p("On a screen under {below} pixels tall, <strong>{keep}</strong> is picked.", { below: esc(setup.keepBelow), keep: A(setup.keepText) });
+  const presets = loc.p("It opens on <strong>{keep}</strong>, the first time too, and marks the preset for your screen “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { keep: A(setup.keepText), yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) });
+  const small = loc.p("A screen under {below} pixels tall gets no mark.", { below: esc(setup.keepBelow) });
+  const oldPicks = opensOnKeep(S) ? null : `${loc.p("The wizard picks the preset for your screen when it opens and marks it “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) })} ${loc.p("On a screen under {below} pixels tall, <strong>{keep}</strong> is picked, and so it is whenever you run setup again.", { below: esc(setup.keepBelow), keep: A(setup.keepText) })}`;
   return `<h3 id="setup-screen">${loc.p("Step 2 · {name}", { name: A(setup.steps[1]) })}</h3>
-<p>${loc.p("It asks: “{question}”", { question: A(setup.questions[1] || "") })} ${presets} ${small} ${loc.p("Your choice takes effect when you click <strong>{next}</strong>.", { next: lab(S, "Core/Setup.lua", "Next") })}</p>
+<p>${loc.p("It asks: “{question}”", { question: A(setup.questions[1] || "") })} ${oldPicks || `${presets} ${small}`} ${loc.p("Your choice takes effect when you click <strong>{next}</strong>.", { next: lab(S, "Core/Setup.lua", "Next") })}</p>
 <div class="table-wrap"><table class="stack"><thead><tr><th scope="col">${head[0]}</th><th scope="col">${head[1]}</th></tr></thead><tbody>
 ${setup.screens.map((p) => row(screenRow(p), esc(namedText(setup.named.hint, p.values, p.hint, loc)), p.nextOnly)).join("\n")}
-${setup.pixelText ? `${row(A(setup.pixelText), loc.p("Leaves the game's UI scale alone and turns on <strong>{pixel}</strong> under {general} → {look} instead.", { pixel, ...pageNames(loc) }))}\n` : ""}${row(A(setup.keepText), esc(keepHint))}
+${setup.pixelText ? `${row(A(setup.pixelText), loc.p("Leaves the game's UI scale alone and turns on <strong>{pixel}</strong> under {general} → {look} instead.", { pixel, ...pageNames(loc) }))}\n` : ""}${fitRow(S, w, loc, row)}${row(A(setup.keepText), esc(keepHint))}
 </tbody></table></div>
 <p>${loc.p("The UI scale a preset sets is the game's own UI scale (the one in the game's graphics settings). It changes once you're out of combat, and choosing a preset turns off <strong>{pixel}</strong> under <strong>{general} → {look}</strong>.", { pixel, ...pageNames(loc) })} ${A(setup.reloadTile)}</p>`;
 }
@@ -507,11 +527,18 @@ function wizardProfileStep(setup, w, loc) {
 <p>${loc.p("Once setup is finished on your account, each new character gets it too, with one more step first. It asks: “{question}” and offers two choices:", { question: A(setup.profileQuestion) })}</p>
 <ul>
   <li><strong>${loc.quote(loc.english ? `${says(S, "Core/Setup.lua", "Share profile ")}<em>name</em>${says(S, "Core/Setup.lua", " with your other characters")}` : shareText)}</strong>: ${w.s("Changes here change them too.")}</li>
-  <li><strong>${loc.quote(loc.english ? `${own}<em>character</em>` : ownText)}</strong>: ${loc.english ? `a profile named after the character. It ${says(S, "Core/Setup.lua", "Starts as a copy of ").toLowerCase()}the shared one${says(S, "Core/Setup.lua", "; changes here stay on this character.")}` : `${loc.p("a profile named after the character.")} ${copy}`} ${loc.p("It then starts on your role's layout, and <strong>{back}</strong> doesn't return to this step.", { back: lab(S, "Core/Setup.lua", "Back") })}</li>
+  <li><strong>${loc.quote(loc.english ? `${own}<em>character</em>` : ownText)}</strong>: ${loc.english ? `a profile named after the character. It ${says(S, "Core/Setup.lua", "Starts as a copy of ").toLowerCase()}the shared one${says(S, "Core/Setup.lua", "; changes here stay on this character.")}` : `${loc.p("a profile named after the character.")} ${copy}`} ${loc.p("Once it's made, <strong>{back}</strong> doesn't return to this step.", { back: lab(S, "Core/Setup.lua", "Back") })}</li>
 </ul>
 <p>${loc.p("Characters that played before this step came in aren't asked.")}</p>
 
 `;
+}
+
+// The question after the first Done, which suggests keeping a profile string outside the game; "" when the source has none.
+function exportAsk(S, w, loc) {
+  const ask = (S.match(/S\.EXPORT_ASK = "([^"]+)"/) || [])[1];
+  if (!ask) return "";
+  return `<p>${loc.p("When you finish setup for the first time with <strong>{done}</strong>, it asks: “{ask}” <strong>{export}</strong> shows your whole profile as a string to copy.", { done: w.lab(S, "Core/Setup.lua", "Done"), ask: w.A(ask), export: w.lab(S, "Core/Setup.lua", "Export") })}</p>\n`;
 }
 
 // Finishing: what Done and Skip do, and the reload question.
@@ -531,7 +558,7 @@ function wizardFinish(setup, w, loc) {
     : `<p>${loc.p("<strong>{done}</strong>, the window's close button and <kbd>Escape</kbd> all end the wizard and lock your frames again. It doesn't come back by itself; type <code>/vg setup</code> to run it again.", { done })}</p>`;
   return `<h3 id="setup-finish">${loc.p("Finishing")}</h3>
 ${ends}
-<p>${loc.p("If setup changed something that needs a reload, it then asks, with <strong>{reload}</strong> and <strong>{later}</strong> buttons:", { reload: lab(w.D, "Core/Dialog.lua", "Reload"), later: lab(w.D, "Core/Dialog.lua", "Later") })}</p>
+${exportAsk(S, w, loc)}<p>${loc.p("Then, if the run changed something that shows only after a reload, it offers one, with <strong>{reload}</strong> and <strong>{later}</strong> buttons, and says why, for example:", { reload: lab(w.D, "Core/Dialog.lua", "Reload"), later: lab(w.D, "Core/Dialog.lua", "Later") })}</p>
 <ul>
   <li>${loc.quote(reloadAsk(setup.reloadModule))} ${loc.p("(for example after <strong>{healing}</strong> turned the raid frames on)", { healing })}</li>
   <li>${loc.quote(reloadAsk(setup.reloadTile))}</li>
@@ -598,22 +625,24 @@ function startOptions(model, read, loc) {
   <li>${loc.p("Left-click Vanguard on the game's addons button by the minimap. Right-click it instead to turn move mode on or off.")}</li>
   ${gameMenu ? `<li data-avail="next">${escapeMenu} ${nextBadge(loc)}</li>` : `<li>${escapeMenu}</li>`}
 </ol>
-<p>${loc.p("The options window has a page for each area. To find a setting, type in <strong>{search}</strong> at the top: pages that don't match fade, and <kbd>Enter</kbd> opens the first match. Some changes need a reload; the window then says “{notice}” and shows a <strong>{reload}</strong> button.", { search: lab(OW, "Core/OptionsWindow.lua", "Search settings"), notice: esc(loc.addon("Some changes need a reload")), reload: lab(OW, "Core/OptionsWindow.lua", "Reload now") })}${oldReload ? ` ${loc.p(`In v{version}, type <code>/reload</code> in chat instead: that release's button asks the game to reload directly, and WoW Forever blocks that for addons (see <a href="/help/#reload">Troubleshooting</a>).`, { version: esc(model.version) })}` : ""} ${loc.p(`Every page and setting is listed on <a href="/settings/">Settings</a>.`)}</p>`;
+<p>${loc.p("The options window has a page for each area. To find a setting, type in <strong>{search}</strong> at the top: the settings that match are listed under it, each with its page. Click one, or press <kbd>Enter</kbd> for the first, to open its page with the setting marked; type “{changed}” to list every setting you've changed from its default. Some changes need a reload; the window then says “{notice}” and shows a <strong>{reload}</strong> button.", { search: lab(OW, "Core/OptionsWindow.lua", "Search settings"), changed: lab(read.next("Core/OptionsSearch.lua"), "Core/OptionsSearch.lua", "changed"), notice: esc(loc.addon("Some changes need a reload")), reload: lab(OW, "Core/OptionsWindow.lua", "Reload now") })}${oldReload ? ` ${loc.p(`In v{version}, type <code>/reload</code> in chat instead: that release's button asks the game to reload directly, and WoW Forever blocks that for addons (see <a href="/help/#reload">Troubleshooting</a>).`, { version: esc(model.version) })}` : ""} ${loc.p(`Every page and setting is listed on <a href="/settings/">Settings</a>.`)}</p>`;
 }
 
 // Moving frames: unlock, drag or nudge, anchors, lock; the grid and snapping.
 function startMove(model, read, loc) {
-  const { rel, next } = model;
   const O = read.next("Core/Options.lua");
-  const popoverNext = /scale and opacity/.test(JSON.stringify(next.pages)) && !/scale and opacity/.test(JSON.stringify(rel.pages));
+  const P = read.next("Core/MoverPopover.lua");
+  const bar = read.next("Core/UnlockBar.lua");
   label(O, "Core/Options.lua", "Move frames");
+  for (const name of ["Anchor to", "Scale %", "Opacity %", "Match width", "Match height"]) label(P, "Core/MoverPopover.lua", name);
+  const lab = (name) => (label(bar, "Core/UnlockBar.lua", name), esc(loc.addon(name)));
   return `<ol class="steps">
   <li>${loc.p("Type <code>/vg unlock</code> (or <code>/vg move</code>), or click <strong>{button}</strong> under <strong>{general} → {layout}</strong>. Every Vanguard frame gets a drag handle.", { button: esc(loc.addon("Move frames")), ...pageNames(loc) })}</li>
   <li>${loc.p("Drag a handle to move that frame. Or click a handle, then use the arrow keys to nudge it (hold <kbd>Shift</kbd> to move 10 px).")}</li>
-  <li>${loc.p("Right-click a handle for its exact anchor and offsets")}${popoverNext ? nextOnly(`${loc.p("; the next release adds its scale (50% to 200%) and opacity (10% to 100%) there too")} ${nextBadge(loc)}`) : ""}.</li>
-  <li>${loc.p("Type <code>/vg lock</code> when you're done.")}</li>
+  <li>${loc.p("Right-click a handle for its exact anchor and offsets, the frame it's anchored to, its scale and opacity, and whether it matches another frame's width or height.")}</li>
+  <li>${loc.p("When you're done, click <strong>{save}</strong> on the bar at the top of the screen, or type <code>/vg lock</code>. <strong>{exit}</strong> puts every frame back where it was when you unlocked.", { save: lab("Save and lock"), exit: lab("Exit without saving") })}</li>
 </ol>
-<p>${loc.p("While you're moving frames, <code>/vg grid [size|on|off]</code> shows a grid (8 to 256 px) and <code>/vg snap on|off</code> makes frames snap to each other. <code>/vg frames</code> lists the frames you can move, and <code>/vg reset &lt;frame|all&gt;</code> puts one frame (or all of them) back. You can't unlock frames during combat.")}</p>`;
+<p>${loc.p("While you're moving frames, a grid shows behind them (<code>/vg grid [size|on|off]</code>, 8 to 256 px) and a dragged frame snaps to nearby frame edges and the middle of the screen (<code>/vg snap on|off</code>). <code>/vg frames</code> lists the frames you can move, and <code>/vg reset &lt;frame|all&gt;</code> puts one frame (or all of them) back. You can't unlock frames during combat.")}</p>`;
 }
 
 // The accent swatches, and keeping the game's version of a part.
@@ -623,7 +652,7 @@ function startAccentModules(model, read, loc) {
   const O = read.next("Core/Options.lua");
   const offLine = "A module that's off builds nothing and costs nothing.";
   says(O, "Core/Options.lua", offLine);
-  const accent = `<p>${loc.p("Click a swatch under <strong>/vg → {general} → {look}</strong>, or type <code>/vg accent &lt;name&gt;</code> with one of these names (or any color as six hex digits, like <code>ffcc00</code>). <code>/vg accent reset</code> puts the default back.", pageNames(loc))}</p>
+  const accent = `<p>${loc.p("Click a swatch under <strong>/vg → {general} → {look}</strong>, or type <code>/vg accent &lt;name&gt;</code> with one of these names (or any color as six hex digits, like <code>ffcc00</code>). <code>/vg accent class</code> makes the accent follow your class color, and <code>/vg accent reset</code> puts the default back.", pageNames(loc))}</p>
 <ul class="swatches">${presets.map(([k, hex], i) => `<li class="swatch"><i style="background:${esc(hex)}"></i><span><strong>${esc(k)}</strong>${i === 0 ? ` ${loc.p("(default)")}` : ""} <span class="small">${esc(hex)}</span></span></li>`).join("")}</ul>`;
   const modules = `<p>${loc.p(`Every part of Vanguard is a module you can turn off under <strong>/vg → {modules}</strong> (or type <code>/vg disable &lt;module&gt;</code>, then <code>/reload</code>). The options say: “{line}” The list is on <a href="/features/">Features</a>.`, { modules: esc(loc.addon("Modules")), line: esc(loc.addon(offLine)) })}</p>`;
   return { accent, modules };
@@ -802,7 +831,7 @@ function featuresIntro(model, loc) {
 // The search box over the module cards (site.js, the same one as Commands and Settings).
 // It reads each card's whole text, the folded More included, and opens the areas with a match.
 function featureSearchBox(model, loc) {
-  return `<div class="search" data-target="#mod-list" data-items=".mod, .overlaps tbody tr" data-groups=".area" data-noun="modules" data-noun-one="module">
+  return `<div class="search" data-target="#mod-list" data-items=".mod" data-groups=".area" data-noun="modules" data-noun-one="module">
   <label for="mod-q" class="search-label visually-hidden">${loc.t("feat.search")}</label>
   <input id="mod-q" type="search" placeholder="${esc(loc.text("feat.placeholder"))}" autocomplete="off">
   ${model.same ? "" : `<div class="filters"><label class="switch"><input type="checkbox" data-filter="next" checked> <span>${loc.t("nextSwitch")}</span></label></div>`}
@@ -810,30 +839,13 @@ function featureSearchBox(model, loc) {
 </div>`;
 }
 
-// One row of the other-addons table: the addon's folder name, what it and Vanguard both do, the
-// module whose part Vanguard offers to turn off, and the card's notes (a part only, a reload).
-function overlapRow(o, model, loc) {
-  const mm = model.modules.find((m) => m.key === o.module);
-  const mod = mm ? `<a href="/features/#${esc(mm.id)}">${esc(loc.addon(mm.name))}</a>` : esc(o.module);
-  const notes = [o.part ? loc.p("Only this part of the module") : "", o.reload ? reloadBadge(loc) : "", o.also ? esc(loc.addon(o.also)) : "", o.inRel ? "" : nextBadge(loc)].filter(Boolean).join(" ");
-  const cell = (label, html) => `<td data-label="${esc(label)}">${html}</td>`;
-  return `<tr${o.inRel ? "" : ' data-avail="next"'}><th scope="row"><code>${esc(o.addon)}</code></th>${cell(loc.p("What both do"), esc(loc.addon(o.what)))}${cell(loc.p("Vanguard module"), mod)}${cell(loc.p("Notes"), notes)}</tr>`;
-}
-
-// The other addons Vanguard notices at login (Modules/Coexist.lua), by module and then name: what
-// the Coexist module says it does, then the table. "" when the addon has no such list.
+// The other addons Vanguard notices at login (Modules/Coexist.lua): what the Coexist module says it does, and what
+// happens then. The addons themselves are not named: the site names no other addon (Cliff, 2026-12-03).
 function otherAddons(model, loc) {
   const info = model.modules.find((m) => m.key === "Coexist");
   if (!info || !model.overlaps.length) return "";
-  const byModule = (o) => loc.addon(model.modules.find((m) => m.key === o.module)?.name || o.module);
-  const rows = [...model.overlaps].sort((a, b) => byModule(a).localeCompare(byModule(b)) || a.addon.localeCompare(b.addon));
-  const head = [loc.p("Addon"), loc.p("What both do"), loc.p("Vanguard module"), loc.p("Notes")].map((h) => `<th scope="col">${h}</th>`).join("");
-  const n = rows.filter((o) => o.inRel).length;
-  return disclosure({ id: "other-addons", title: esc(loc.addon(info.name)), meta: loc.pn({ one: "{n} addon", other: "{n} addons" }, n), cls: "area", body: `<p>${esc(loc.addon(info.desc))}</p>
-<p>${loc.p("When one of these is loaded, Vanguard says so once in chat, and its card under <strong>/vg → {modules}</strong> offers to turn Vanguard's part off or keep both. Nothing changes until you choose.", { modules: esc(loc.addon("Modules")) })}</p>
-<div class="table-wrap"><table class="stack overlaps"><thead><tr>${head}</tr></thead><tbody>
-${rows.map((o) => overlapRow(o, model, loc)).join("\n")}
-</tbody></table></div>
+  return disclosure({ id: "other-addons", title: esc(loc.addon(info.name)), cls: "area", body: `<p>${esc(loc.addon(info.desc))}</p>
+<p>${loc.p("When it finds one, Vanguard says so once in chat, and <strong>/vg → {modules}</strong> offers to turn Vanguard's part off or keep both. Nothing changes until you choose.", { modules: esc(loc.addon("Modules")) })}</p>
 ${sourceNote(loc, ["Modules/Coexist.lua (CX.OVERLAPS)"])}` });
 }
 

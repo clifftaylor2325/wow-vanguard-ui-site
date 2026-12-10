@@ -299,7 +299,7 @@ ${disclosure({ id: "share", title: loc.p("Move a profile to another account or P
 ${disclosure({ id: "edit-mode", title: loc.p("The game's Edit Mode layout"), meta: `${nb(news.editNew)}`, next: news.editNew, body: profileEditMode(w, loc) })}
 ${disclosure({ id: "click-casting", title: loc.p("Click-casting bindings"), meta: `${nb(news.shareNew)}`, body: profileClickCasting(w, loc) })}
 ${disclosure({ id: "spec", title: loc.p("Profiles by specialization"), body: profileSpec(w, news, loc) })}
-${disclosure({ id: "account-wide", title: loc.p("Shared by every character on your account"), meta: `${nb(news.vendorNew)}`, next: news.vendorNew, body: `<p>${loc.p("These aren't part of any profile, and every character on your account shares them: vendor memory (which merchants sell what) and auction house prices.")}</p>` })}
+${disclosure({ id: "account-wide", title: loc.p("Shared by every character on your account"), meta: `${nb(news.vendorNew)}`, next: news.vendorNew, body: `<p>${loc.p("These aren't part of any profile, and every character on your account shares them: vendor memory (which merchants sell what), what trainers teach, auction house prices and shopping lists, your characters' bags, bank and money (for <code>/vg alts</code>), the quests they turned in, and the bug log.")}</p>` })}
 </div>`,
   };
 }
@@ -644,17 +644,17 @@ ${items.map((i) => `<li>${loc.p(i)}</li>`).join("\n")}
 </ul>` });
 }
 
-// The two templates a player can copy when the form can't be used.
-function feedbackTemplates(v, relErrors, loc) {
-  const errorsLine = relErrors ? loc.p("/vg errors (paste every line):") : loc.p(`/vg errors (paste every line; on {version}, paste any "failed to load" line from chat instead):`, { version: v });
+// The two templates a player can copy when the form can't be used: the bug one asks for /vg report's block,
+// or for /vg status and /vg errors in a release before /vg report.
+function feedbackTemplates(v, relKeys, loc) {
+  const errorsLine = relKeys.has("errors") ? loc.p("/vg errors (paste every line):") : loc.p(`/vg errors (paste every line; on {version}, paste any "failed to load" line from chat instead):`, { version: v });
+  const pasted = relKeys.has("report") ? loc.p("/vg report (paste the whole block):") : `${loc.p("/vg status (paste every line):")}\n\n${errorsLine}`;
   const bug = `${loc.p("Vanguard bug report")}
 ${loc.p("What I did:")}
 ${loc.p("What I expected:")}
 ${loc.p("What happened instead:")}
 
-${loc.p("/vg status (paste every line):")}
-
-${errorsLine}
+${pasted}
 
 ${loc.p("Screen resolution and UI scale (if you know them):")}`;
   const feature = `${loc.p("Vanguard feature request")}
@@ -672,25 +672,40 @@ function statusLines(slash) {
   return n;
 }
 
-// The bug half of "Get your report ready": the steps and the template.
-function readyBug(model, read, templates, loc) {
+// The steps that collect what the game says, in a release before /vg report: /vg status's lines, then the errors.
+function statusSteps(model, read, loc) {
   const v = model.version;
   const NEXT = nextBadge(loc);
   const relStatusLines = statusLines(read.rel("Core/Slash.lua"));
   const nextStatusLines = statusLines(read.next("Core/Slash.lua"));
-  const relErrors = model.commands.relKeys.has("errors");
   const failLine = grab(read.rel("Core/Modules.lua"), /string\.format\("(module %s failed to load: %s)"/);
-  const errorsStep = relErrors
+  const errorsStep = model.commands.relKeys.has("errors")
     ? loc.p("<strong>Type <code>/vg errors</code></strong> and copy all of it.")
     : `${loc.p("<strong>Copy any error lines</strong>. v{version} has no <code>/vg errors</code> yet; if chat showed {line}, copy that whole line.", { version: esc(v), line: failLine ? loc.quote(esc(failLine.replace(/%s/g, "…"))) : loc.p("an error") })}${nextOnly(` ${NEXT} ${loc.p("<code>/vg errors</code> lists the errors Vanguard caught this session, with stacks and counts, ready for a bug report.")}`)}`;
+  return `<li>${loc.p("<strong>Type <code>/vg status</code></strong> and copy all of its lines. In v{version} it prints {n} lines, starting with the version, profile and module count.", { version: esc(v), n: relStatusLines })}${nextStatusLines > relStatusLines ? nextOnly(` ${NEXT} ${loc.p("prints {n}, adding the client, what it has, and your UI scale and text size.", { n: nextStatusLines })}`) : ""}</li>
+  <li>${errorsStep}</li>`;
+}
+
+// The step that collects what the game says: /vg report's one block (what /vg status and /vg errors say), and
+// /vg feedback, which asks the form's questions in the game.
+function reportStep(read, loc) {
+  const slash = read.rel("Core/Slash.lua");
+  says(slash, "Core/Slash.lua", "what /vg status and /vg errors say");
+  says(slash, "Core/Slash.lua", "Vanguard report: Ctrl+C");
+  return `<li>${loc.p("<strong>Type <code>/vg report</code></strong>. It opens one block with what <code>/vg status</code> and <code>/vg errors</code> say, already selected: press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, and keep all of it.")}</li>`;
+}
+
+// The bug half of "Get your report ready": the steps and the template.
+function readyBug(model, read, templates, loc) {
+  const hasReport = model.commands.relKeys.has("report");
+  const feedback = model.commands.relKeys.has("feedback") ? ` ${loc.p("Or type <code>/vg feedback</code> in the game: it asks the same questions and writes one block to paste.")}` : "";
   return `<section class="card" aria-labelledby="bug">
 <h3 id="bug">${loc.p("Report a bug")}</h3>
 <ol class="steps">
   <li>${loc.p("<strong>Write down what you did</strong>, what you expected, and what happened instead.")}</li>
-  <li>${loc.p("<strong>Type <code>/vg status</code></strong> and copy all of its lines. In v{version} it prints {n} lines, starting with the version, profile and module count.", { version: esc(v), n: relStatusLines })}${nextStatusLines > relStatusLines ? nextOnly(` ${NEXT} ${loc.p("prints {n}, adding the client, what it has, and your UI scale and text size.", { n: nextStatusLines })}`) : ""}</li>
-  <li>${errorsStep}</li>
+  ${hasReport ? reportStep(read, loc) : statusSteps(model, read, loc)}
 </ol>
-<p class="small">${loc.p("Can't copy text from chat? Type out the lines that matter, or describe them.")}${model.commands.nextKeys.has("copy") && !model.commands.relKeys.has("copy") ? nextOnly(` ${loc.p("In the next release, <code>/vg copy</code> opens the recent chat as plain text, ready to copy.")}`) : ""}</p>
+<p class="small">${hasReport ? loc.p("Can't copy it? Type out the lines that matter, or describe them.") : loc.p("Can't copy text from chat? Type out the lines that matter, or describe them.")}${feedback}${model.commands.nextKeys.has("copy") && !model.commands.relKeys.has("copy") ? nextOnly(` ${loc.p("In the next release, <code>/vg copy</code> opens the recent chat as plain text, ready to copy.")}`) : ""}</p>
 <h4 id="bug-template-h">${loc.p("Bug report template")}</h4>
 <pre class="template" id="bug-template">${esc(templates.bug)}</pre>
 <button class="copy" type="button" data-copy-from="#bug-template" aria-describedby="bug-template-h">${loc.p("Copy template")}</button>
@@ -719,7 +734,7 @@ function readyFeature(model, templates, loc) {
 }
 
 export function feedbackPage(model, read, loc = EN) {
-  const templates = feedbackTemplates(model.version, model.commands.relKeys.has("errors"), loc);
+  const templates = feedbackTemplates(model.version, model.commands.relKeys, loc);
   return {
     path: "/feedback/",
     title: "Feedback",
@@ -740,7 +755,7 @@ ${disclosure({ id: "get-ready", title: loc.p("Get your report ready"), meta: loc
 ${readyBug(model, read, templates, loc)}
 ${readyFeature(model, templates, loc)}
 </div>
-${sourceNote(loc, ["Core/Slash.lua (status, errors)", "Core/Modules.lua", "docs/SMOKE-TEST.md (Report block)", "README.md"])}` })}`,
+${sourceNote(loc, ["Core/Slash.lua (report, feedback, status, errors)", "Core/Modules.lua", "docs/SMOKE-TEST.md (Report block)", "README.md"])}` })}`,
   };
 }
 
@@ -1025,6 +1040,6 @@ export function screenshotsPage(model, loc = EN) {
     body: `${pageHero(loc.t("title./screenshots/"), lead)}
 ${glance([count, ...(model && !model.same ? [loc.p("Shots of things only the next release has hide with the rest of it")] : []), ...(n ? [loc.p(`The same pictures sit beside their module on <a href="/features/">Features</a>`)] : [])])}
 <div class="dis-grid">${SHOT_GROUPS.map((g) => shotGroup(g, loc)).join("\n")}</div>
-${n ? `<p class="small">${loc.p("Taken in WoW Forever with the default Slate and brass look. Names of other players are blurred or cropped out.")}</p>` : ""}`,
+${n ? `<p class="small">${loc.p("Taken in WoW Forever, in the Slate and brass look unless the caption names another. Names of other players are blurred or cropped out.")}</p>` : ""}`,
   };
 }

@@ -4,7 +4,7 @@ Read this before touching anything. README.md has the full detail on how the sit
 
 ## What this is
 
-- The player website for Vanguard (vanguardui.com), the UI addon for WoW Forever. Author Clifton Taylor.
+- The player website for Vanguard (vanguardui.com), the UI addon for WoW Forever. Author Cliff Hearthvale (Cliff's in-game name, used in all public text and in this repo; never his real name).
 - It is a static site: plain HTML and CSS, plus a little vanilla JS (search, copy buttons, mobile menu). Built to `dist/` by Node scripts.
 - **The site is generated from the addon's own Lua.** Commands, modules, settings, colours and release facts come from the addon at build time. Never hand-edit those facts on the site. If one is wrong, fix the addon or the generator in `scripts/`.
 - The addon is `clifftaylor2325/wow-vanguard-ui`. The build clones it through `gh`. It is public now; a read-only token (`ADDON_READ_TOKEN`) is needed only if it goes private.
@@ -78,6 +78,7 @@ Anything only in `sourceRef` is tagged "Next release" and hidden until the reade
 - Run `npm run check` before you say a change is done. Run `npm run shots` too if you changed layout, the menu, search or the feedback form.
 - Read the affected generator and its test in `test/` before changing it.
 - Branch and open a PR. Don't commit to `main` directly.
+- Approval follows risk (Cliff, 2026-12-09; the addon's CLAUDE.md, Risk and approval, has the whole rule). Low risk (prose, layout, styles, screenshots, tests) merges once `npm run check` and one `/code-review` of the finished diff are clean. High risk waits for Cliff's card: the feedback Function and its Turnstile, rate caps and sanitizing, the deploy and feedback-setup workflows, secrets, and attribution. Ask again only when a PR's intent or scope grows, and fix a red `main` before anything else.
 - Don't commit `dist/`, `.cache/`, `shots/`, `.dev.vars` or `node_modules/`.
 - Don't add a doc file unless the user asks.
 
