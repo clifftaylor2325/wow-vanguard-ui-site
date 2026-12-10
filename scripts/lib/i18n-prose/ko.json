@@ -1440,5 +1440,19 @@
  "{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.": "{ui:Restock} 버튼은 부족한 것, 즉 직업 재료와 {ui:Keep stocked} 아이템으로 쇼핑 목록을 채우고, {ui:Buy next} 버튼을 누를 때마다 다음 아이템의 가장 싼 경매를 제시하며, 구매는 여전히 두 번 눌러야 합니다.",
  "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "모서리는 기본으로 크기에 따라 둥글게 됩니다. 창은 8픽셀, 카드·메뉴·툴팁은 6픽셀, 컨트롤은 4픽셀이며, {ui:Corners} 설정의 {ui:Square} 옵션으로 패널을 다시 각지게 할 수 있습니다.",
  "Point at a number to see that part of the screen; click it for its feature.": "번호를 가리키면 화면의 그 부분을 볼 수 있고, 클릭하면 해당 기능으로 이동합니다.",
- "New in v{version}": "v{version}의 새 기능"
+ "New in v{version}": "v{version}의 새 기능",
+ "Pick your role": "역할 고르기",
+ "Your role": "내 역할",
+ "The modules that matter most for how you play, in the addon's own words.": "플레이 방식에 가장 중요한 모듈을 애드온의 표현 그대로 보여 줍니다.",
+ "Healer": "치유 전담",
+ "Tank": "방어 전담",
+ "Damage": "공격 전담",
+ "Levelling": "레벨업",
+ "Raid lead": "공격대장",
+ "Gold maker": "골드 벌이",
+ "Flip through the looks": "스타일 넘겨 보기",
+ "Play": "재생",
+ "Pause": "일시 정지",
+ "Previous look": "이전 스타일",
+ "Next look": "다음 스타일"
 }

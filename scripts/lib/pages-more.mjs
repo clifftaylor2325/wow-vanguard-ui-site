@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { root } from "./config.mjs";
-import { SHOT_GROUPS, readyShots } from "./shots-content.mjs";
+import { SHOT_GROUPS, readyShots, LOOK_SHOTS, shotByFile } from "./shots-content.mjs";
 import { shotFigure, esc, md, badge, pageHero, disclosure, glance, nextOnly, NEXT_BADGE, nextBadge, reloadBadge, supportOn, supportAsk, followLine, CURSEFORGE_URL, WAGO_URL, DISCORD_URL, X_URL, X_HANDLE } from "./html.mjs";
 import { src, sourceNote, dateET, says, saysIf, label, localTagline } from "./pages-main.mjs";
 import { FACTS, SECTIONS, ENGLISH_HELP } from "./help-content.mjs";
@@ -1026,6 +1026,17 @@ function shotGroup(g, loc) {
   return disclosure({ id: g.id, title: esc(loc.p(g.title)), meta: loc.pn({ one: "{n} shot", other: "{n} shots" }, g.shots.length), next, open: "always", cls: "area", body: `<p>${esc(loc.p(g.intro))}</p>\n<div class="shots-grid">${g.shots.map((x) => shotFigure(x, { loc, sizes: "grid" })).join("\n")}</div>` });
 }
 
+// The looks as a flip-book (assets/site.js): the same window in each look, one at a time, turning by
+// itself (not with Reduce motion) or with the buttons. Without scripts the looks are in the grid below.
+function lookFlip(loc) {
+  const shots = LOOK_SHOTS.map(shotByFile).filter((x) => x && !x.retake && !x.next);
+  if (shots.length < 2) return "";
+  const img = (x, i) => `<img src="/assets/shots/${esc(x.file)}-800w.webp" width="800" height="${Math.round((x.h * 800) / x.w)}" alt="${esc(loc.p(x.alt))}" data-name="${esc(loc.p(x.alt))}"${i ? ' loading="lazy"' : ""}>`;
+  const btn = (cls, label, text) => `<button type="button" class="button ghost ${cls}" aria-label="${esc(label)}">${text}</button>`;
+  return disclosure({ id: "looks-flip", title: loc.p("Flip through the looks"), open: "always", body: `<div class="flip" data-flip data-play="${esc(loc.p("Play"))}" data-pause="${esc(loc.p("Pause"))}"><div class="flip-stage">${shots.map(img).join("")}</div>
+<div class="flip-bar">${btn("flip-prev", loc.p("Previous look"), "‹")}<output class="flip-name" aria-live="polite"></output>${btn("flip-next", loc.p("Next look"), "›")}${btn("flip-play", loc.p("Pause"), loc.p("Pause"))}</div></div>` });
+}
+
 // The Screenshots page: real in-game captures, grouped by what they show.
 export function screenshotsPage(model, loc = EN) {
   const n = readyShots().length;
@@ -1039,6 +1050,7 @@ export function screenshotsPage(model, loc = EN) {
     translated: true,
     body: `${pageHero(loc.t("title./screenshots/"), lead)}
 ${glance([count, ...(model && !model.same ? [loc.p("Shots of things only the next release has hide with the rest of it")] : []), ...(n ? [loc.p(`The same pictures sit beside their module on <a href="/features/">Features</a>`)] : [])])}
+${lookFlip(loc)}
 <div class="dis-grid">${SHOT_GROUPS.map((g) => shotGroup(g, loc)).join("\n")}</div>
 ${n ? `<p class="small">${loc.p("Taken in WoW Forever, in the Slate and brass look unless the caption names another. Names of other players are blurred or cropped out.")}</p>` : ""}`,
   };

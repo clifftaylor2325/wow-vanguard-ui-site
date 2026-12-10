@@ -1452,5 +1452,19 @@
  "{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.": "{ui:Restock} llena una lista de compras con lo que te falta, los componentes de tu clase y tus objetos de {ui:Keep stocked}, y cada pulsación de {ui:Buy next} ofrece la subasta más barata del siguiente, que se sigue comprando con dos pulsaciones.",
  "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "Las esquinas son redondeadas por defecto, según el tamaño: 8 píxeles en las ventanas, 6 en tarjetas, menús y descripciones, 4 en los controles; {ui:Square} en {ui:Corners} vuelve a cuadrar los paneles.",
  "Point at a number to see that part of the screen; click it for its feature.": "Señala un número para ver esa parte de la pantalla; haz clic para ver su función.",
- "New in v{version}": "Novedades de la v{version}"
+ "New in v{version}": "Novedades de la v{version}",
+ "Pick your role": "Elige tu rol",
+ "Your role": "Tu rol",
+ "The modules that matter most for how you play, in the addon's own words.": "Los módulos que más importan para tu forma de jugar, con las palabras del propio addon.",
+ "Healer": "Sanador",
+ "Tank": "Tanque",
+ "Damage": "Daño",
+ "Levelling": "Subir de nivel",
+ "Raid lead": "Líder de banda",
+ "Gold maker": "Hacer oro",
+ "Flip through the looks": "Pasa por los aspectos",
+ "Play": "Reproducir",
+ "Pause": "Pausa",
+ "Previous look": "Aspecto anterior",
+ "Next look": "Aspecto siguiente"
 }

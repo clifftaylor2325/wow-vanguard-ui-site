@@ -497,6 +497,115 @@
     });
   }
 
+  // The Home role picker: one role's panel at a time, picked with its button (the first to start).
+  // Without scripts every panel shows.
+  function wireRoles() {
+    var box = document.querySelector("[data-roles]");
+    if (!box) return;
+    var tabs = box.querySelectorAll(".role-tab");
+    var pick = function (tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-pressed", on ? "true" : "false");
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+    };
+    tabs.forEach(function (t) { t.addEventListener("click", function () { pick(t); }); });
+    pick(tabs[0]);
+  }
+
+  // The Screenshots flip-book: one look at a time, turning every two seconds until the reader
+  // takes a button (or never, with Reduce motion on), named under the picture.
+  function wireFlip() {
+    var box = document.querySelector("[data-flip]");
+    if (!box) return;
+    var imgs = box.querySelectorAll(".flip-stage img");
+    var name = box.querySelector(".flip-name");
+    var play = box.querySelector(".flip-play");
+    var at = 0, timer = null;
+    var show = function (i) {
+      at = (i + imgs.length) % imgs.length;
+      imgs.forEach(function (im, j) { im.classList.toggle("on", j === at); });
+      name.textContent = imgs[at].getAttribute("data-name");
+    };
+    // While it plays, the name is not announced on every turn; a reader's own button press is.
+    var run = function (on) {
+      clearInterval(timer);
+      timer = on ? setInterval(function () { show(at + 1); }, 2000) : null;
+      name.setAttribute("aria-live", on ? "off" : "polite");
+      var word = box.getAttribute(on ? "data-pause" : "data-play");
+      play.textContent = word;
+      play.setAttribute("aria-label", word);
+    };
+    box.querySelector(".flip-prev").addEventListener("click", function () { run(false); show(at - 1); });
+    box.querySelector(".flip-next").addEventListener("click", function () { run(false); show(at + 1); });
+    play.addEventListener("click", function () { run(!timer); });
+    // A hidden tab stops the turning; it does not start again by itself.
+    document.addEventListener("visibilitychange", function () { if (document.hidden && timer) run(false); });
+    show(0);
+    run(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+
+  // Home's before and after: the range moves the divider between the two captures.
+  function wireCompare() {
+    document.querySelectorAll("[data-compare]").forEach(function (box) {
+      var range = box.querySelector(".cmp-range");
+      var set = function () { box.style.setProperty("--cmp", range.value + "%"); };
+      range.addEventListener("input", set);
+      set();
+    });
+  }
+
+  // The game-style tooltip: a /vg command or a module link marked with data-tip (withTips in
+  // pages-main.mjs) shows its name and the addon's line for it while pointed at or focused, in one
+  // shared box placed under it (above it near the bottom of the window). Escape hides it.
+  function wireTips() {
+    var marked = document.querySelectorAll("[data-tip]");
+    if (!marked.length) return;
+    var box = document.createElement("div");
+    box.className = "vg-tip";
+    box.id = "vg-tip";
+    box.setAttribute("role", "tooltip");
+    box.hidden = true;
+    document.body.appendChild(box);
+    var shownFor = null;
+    var hide = function () {
+      if (shownFor) shownFor.removeAttribute("aria-describedby");
+      shownFor = null;
+      box.hidden = true;
+    };
+    var show = function (el) {
+      var head = document.createElement("strong");
+      head.textContent = el.textContent.trim();
+      var line = document.createElement("span");
+      line.textContent = el.getAttribute("data-tip");
+      box.replaceChildren(head, line);
+      box.hidden = false;
+      var r = el.getBoundingClientRect();
+      var w = box.offsetWidth, h = box.offsetHeight;
+      var left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left));
+      var top = r.bottom + 8 + h > window.innerHeight ? r.top - h - 8 : r.bottom + 8;
+      box.style.left = left + window.scrollX + "px";
+      box.style.top = Math.max(8, top) + window.scrollY + "px";
+      el.setAttribute("aria-describedby", "vg-tip");
+      shownFor = el;
+    };
+    marked.forEach(function (el) {
+      el.addEventListener("mouseenter", function () { show(el); });
+      el.addEventListener("focus", function () { show(el); });
+      // Leaving with the pointer gives the tooltip back to whatever tipped element has focus.
+      el.addEventListener("mouseleave", function () {
+        var f = document.activeElement;
+        if (f === el) return;
+        if (f && f.hasAttribute("data-tip")) show(f); else hide();
+      });
+      el.addEventListener("blur", hide);
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && shownFor) hide(); });
+    window.addEventListener("scroll", hide, { passive: true });
+  }
+
   // An amount of time in the page's language ("7 days"), from the browser's own unit names.
   function unitText(lang, n, unit) {
     try { return new Intl.NumberFormat(lang, { style: "unit", unit: unit, unitDisplay: "long" }).format(n); } catch (e) { return n + " " + unit + (n === 1 ? "" : "s"); }
@@ -636,6 +745,10 @@
   wireLang();
   wireLangMenu();
   wireAccent();
+  wireTips();
+  wireRoles();
+  wireFlip();
+  wireCompare();
   wirePref();
   document.querySelectorAll(".search[data-target]").forEach(wireSearch);
   wireGroups();

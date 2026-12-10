@@ -385,3 +385,11 @@ export const CARDS = {
 
 // The four looks on the "themes" card, left to right, top to bottom.
 export const THEME_CARD = ["08-theme-slate-brass", "08c-theme-classic", "08b-theme-vellum", "08g-theme-ember"];
+
+// The Screenshots page's flip-book: the options window in each look, in the order the addon lists them.
+export const LOOK_SHOTS = ["08-theme-slate-brass", "08a-theme-contrast", "08b-theme-vellum", "08c-theme-classic", "08d-theme-midnight", "08e-theme-obsidian", "08f-theme-moss", "08g-theme-ember"];
+
+// Home's before and after: one scene with the game's own interface (Vanguard switched off at character
+// select) and with Vanguard, the same character on the same spot. Both files are listed in SHOT_GROUPS;
+// null until they are captured.
+export const COMPARE = null;

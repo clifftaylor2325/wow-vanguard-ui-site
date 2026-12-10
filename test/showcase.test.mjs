@@ -6,11 +6,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadConfig } from "../scripts/lib/config.mjs";
-import { CARDS, THEME_CARD, shotByFile } from "../scripts/lib/shots-content.mjs";
+import { CARDS, THEME_CARD, LOOK_SHOTS, shotByFile } from "../scripts/lib/shots-content.mjs";
 import { CLASS_COLORS, readableAccent } from "../scripts/lib/html.mjs";
 import { publishedLocales, EN } from "../scripts/lib/i18n-site.mjs";
 import { AREAS } from "../scripts/lib/model.mjs";
 import { RELEASE_NOTES } from "../scripts/lib/changelog-content.mjs";
+import { ROLES } from "../scripts/lib/roles-content.mjs";
 
 const cfg = loadConfig();
 const dist = cfg.outDir;
@@ -102,4 +103,48 @@ test("every card is a 1200 × 630 JPEG from a current shot, and none is left ove
     for (const shot of name === "themes" ? THEME_CARD : [name]) assert.ok(shotByFile(shot) && !shotByFile(shot).retake && !shotByFile(shot).next, `${shot} is a current shot of the release`);
   }
   for (const f of fs.readdirSync(CARD_DIR)) assert.ok(names.has(f.replace(/\.jpg$/, "")), `${f} belongs to no page`);
+});
+
+test("the role picker lists each role's released modules with their own lines, in every language", () => {
+  for (const dir of LANG_DIRS) {
+    const page = html(dir);
+    const box = page.match(/<div class="roles" data-roles>[\s\S]*?<\/section><\/div>/)?.[0] || "";
+    for (const r of ROLES) {
+      const mods = r.modules.filter((k) => data.modules.some((m) => m.key === k && m.inRelease && m.description));
+      if (!mods.length) continue;
+      const panel = box.match(new RegExp(`<section class="role-panel" id="role-${r.id}"[\\s\\S]*?</section>`))?.[0] || "";
+      assert.equal((panel.match(/<li>/g) || []).length, mods.length, `/${dir} ${r.id}: one line per released module`);
+      assert.ok(box.includes(`data-role="${r.id}"`), `/${dir} ${r.id} has its button`);
+    }
+  }
+  for (const r of ROLES) for (const k of r.modules) assert.ok(AREAS.some(([, keys]) => keys.includes(k)), `${r.id}: ${k} is a module`);
+});
+
+test("commands and module links outside Commands and Features carry the addon's line as a tooltip", () => {
+  const help = html("help/");
+  const tips = [...help.matchAll(/<code class="tip" tabindex="0" data-tip="([^"]+)">\/vg (\w+)/g)];
+  assert.ok(tips.length > 5, "Troubleshooting's commands have tooltips");
+  for (const [, tip, word] of tips) {
+    const cmd = data.commands.find((c) => c.inRelease && c.keys.includes(word));
+    assert.ok(cmd, `/vg ${word} is a released command`);
+  }
+  for (const p of ["commands/", "features/", "features/unit-frames/"]) assert.ok(!html(p).includes("data-tip="), `/${p} has no tooltips`);
+  assert.ok(html("de/help/").includes('class="tip" tabindex="0" data-tip="'), "the German page has them too");
+});
+
+test("Screenshots flips through each ready look shot, with its own caption as the name, in every language", () => {
+  const ready = LOOK_SHOTS.map(shotByFile).filter((x) => x && !x.retake && !x.next);
+  for (const d of LANG_DIRS) {
+    const page = html(`${d}screenshots`);
+    const flip = page.match(/<div class="flip" data-flip[\s\S]*?<div class="flip-bar">([\s\S]*?)<\/div><\/div>/);
+    if (ready.length < 2) {
+      assert.equal(flip, null, `/${d}screenshots: no flip-book with fewer than two looks`);
+      continue;
+    }
+    assert.ok(flip, `/${d}screenshots: the flip-book`);
+    const files = [...flip[0].matchAll(/<img src="\/assets\/shots\/([^"]+)-800w\.webp"[^>]*data-name="[^"]+"/g)].map((m) => m[1]);
+    assert.deepEqual(files, ready.map((x) => x.file), `/${d}screenshots: one image per ready look, in order`);
+    for (const f of files) assert.ok(fs.existsSync(path.join(dist, "assets/shots", `${f}-800w.webp`)), `${f}-800w.webp ships`);
+    for (const cls of ["flip-prev", "flip-next", "flip-play"]) assert.match(flip[1], new RegExp(`class="button ghost ${cls}" aria-label="[^"]+"`), `/${d}screenshots: ${cls}`);
+  }
 });

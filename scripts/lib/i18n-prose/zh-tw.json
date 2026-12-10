@@ -1440,5 +1440,19 @@
  "{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.": "「{ui:Restock}」把你缺少的東西填入購物清單，包括你職業的施法材料和「{ui:Keep stocked}」物品；每按一次「{ui:Buy next}」就會提供下一件物品最便宜的拍賣，購買仍需按兩次。",
  "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "邊角預設依大小變圓：視窗 8 像素，卡片、選單和提示 6 像素，控制項 4 像素；「{ui:Corners}」下的「{ui:Square}」可讓面板恢復方角。",
  "Point at a number to see that part of the screen; click it for its feature.": "指向數字可查看螢幕上的對應部分；點擊可開啟其功能介紹。",
- "New in v{version}": "v{version} 新內容"
+ "New in v{version}": "v{version} 新內容",
+ "Pick your role": "選擇你的職責",
+ "Your role": "你的職責",
+ "The modules that matter most for how you play, in the addon's own words.": "對你的玩法最重要的模組，用插件自己的說法介紹。",
+ "Healer": "治療",
+ "Tank": "坦克",
+ "Damage": "傷害輸出",
+ "Levelling": "升級",
+ "Raid lead": "團隊隊長",
+ "Gold maker": "賺金",
+ "Flip through the looks": "翻看各種外觀",
+ "Play": "播放",
+ "Pause": "暫停",
+ "Previous look": "上一個外觀",
+ "Next look": "下一個外觀"
 }

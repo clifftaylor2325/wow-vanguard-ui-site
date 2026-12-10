@@ -15,7 +15,7 @@ import { extractAddon, specReader } from "./lib/extract.mjs";
 import { buildModel } from "./lib/model.mjs";
 import { layout, pageHero, NAV } from "./lib/html.mjs";
 import { FONTS, WOFF2_DIR } from "./lib/fonts.mjs";
-import { homePage, installPage, startPage, featuresPage, areaPages, commandsPage, settingsPage } from "./lib/pages-main.mjs";
+import { homePage, installPage, startPage, featuresPage, areaPages, commandsPage, settingsPage, withTips } from "./lib/pages-main.mjs";
 import { profilesPage, helpPage, feedbackPage, changelogPage, changelogFeed, creditsPage, supportPage, screenshotsPage } from "./lib/pages-more.mjs";
 import { longerGaps } from "./lib/features-content.mjs";
 import { faviconSvg } from "./lib/brand.mjs";
@@ -257,7 +257,7 @@ function main() {
       homePage(model, loc, site), installPage(model, loc), startPage(model, read, loc), featuresPage(model, loc), screenshotsPage(model, loc), commandsPage(model, loc), settingsPage(model, read, loc),
       profilesPage(model, read, loc), helpPage(model, read, loc), feedbackPage(model, read, loc), changelogPage(model, loc), creditsPage(model, site, loc), supportPage(loc),
       ...areaPages(model, loc),
-    ];
+    ].map((p) => withTips(p, model, loc));
     const index = [];
     for (const p of pages) {
       const html = layout({ ...p, site, loc, alts: alternates(locales, p.path, base) });
