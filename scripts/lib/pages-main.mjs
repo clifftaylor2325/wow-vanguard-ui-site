@@ -7,6 +7,7 @@ import { crestImg } from "./brand.mjs";
 import { AREAS } from "./model.mjs";
 import { MORE, longerRows, readmeSays } from "./features-content.mjs";
 import { EN, withoutReloadWords } from "./i18n-site.mjs";
+import { RELEASE_NOTES } from "./changelog-content.mjs";
 import { splitHelp, showSlots } from "./extract.mjs";
 
 // "September 27, 2026" in New York time, in the page's language.
@@ -118,12 +119,44 @@ function highlightCard(m, version, loc) {
 </a></li>`;
 }
 
-// The layout at a glance: a real screenshot of the HUD, with its caption (what is in it).
-function layoutShot(loc) {
+// The tour's marks on a shot: its pins whose module the current release has, each with that
+// module's name and line in the page's language and the link to its card on its area page.
+function tourPins(shot, model, loc) {
+  const mods = (shot.pins || []).map(([key, x, y]) => [model.modules.find((m) => m.key === key && m.inRel), x, y]);
+  return mods.filter(([m]) => m && m.desc).map(([m, x, y]) => ({ x, y, href: `${areaPath(m.area)}#${m.id}`, name: esc(loc.addon(m.name)), desc: esc(loc.addon(m.desc)) }));
+}
+
+// A shot with the HUD tour on it: a numbered mark over each part, which shows that part's name
+// and line when pointed at or focused and opens its feature card when clicked. The same parts
+// are listed under the picture, where a phone shows them instead of the marks' tips.
+function shotTour(shot, model, loc) {
+  const pins = shot.retake ? [] : tourPins(shot, model, loc);
+  const fig = shotFigure(shot, { caption: false, loc, sizes: "wide" });
+  if (!pins.length) return fig;
+  const mark = (p, i) => `<a class="pin" href="${p.href}" style="left:${p.x}%;top:${p.y}%" aria-label="${p.name}"><span class="pin-n" aria-hidden="true">${i + 1}</span><span class="pin-tip${p.x > 60 ? " left" : ""}" aria-hidden="true"><strong>${p.name}</strong> ${p.desc}</span></a>`;
+  const item = (p) => `<li><a href="${p.href}">${p.name}</a> ${p.desc}</li>`;
+  return `<div class="tour">${fig}<div class="tour-pins">${pins.map(mark).join("")}</div></div>
+<p class="small tour-hint">${loc.p("Point at a number to see that part of the screen; click it for its feature.")}</p>
+<ol class="tour-list">${pins.map(item).join("")}</ol>`;
+}
+
+// The layout at a glance: a real screenshot of the HUD with the tour on it, and its caption.
+function layoutShot(model, loc) {
   const shot = shotByFile("01-hud-overview");
   const more = readyShots().length ? loc.p(`${shot.caption} More pictures are on <a href="/screenshots/">Screenshots</a>.`) : loc.p(shot.caption);
-  return `${shotFigure(shot, { caption: false, loc, sizes: "wide" })}
+  return `${shotTour(shot, model, loc)}
 <p class="small">${more}</p>`;
+}
+
+// What's new in the current release, as a line under the hero: the labels of its first few
+// changelog lines (their own words on the Changelog), linked to its notes there. "" for a
+// release whose notes have no labels.
+function heroNew(model, loc) {
+  const own = RELEASE_NOTES[model.release.tag];
+  const labels = (own?.groups || []).flatMap((g) => g.items.map((i) => i.label)).filter(Boolean).slice(0, 3);
+  if (!labels.length) return "";
+  const link = `<a href="/changelog/#rel-${esc(model.release.tag)}">${labels.map((l) => esc(loc.p(l))).join(" · ")}</a>`;
+  return `<p class="hero-new"><span class="badge rel">${loc.p("New in v{version}", { version: esc(model.version) })}</span> ${link}</p>`;
 }
 
 // The hero's decorative layers: sky, glow, rune ring, ridges, embers and frame.
@@ -199,13 +232,14 @@ ${heroArt()}
   <p class="hero-tagline">${esc(localTagline(model, loc))}</p>
   <div class="hero-actions">${storeCtas({ size: "lg", loc })}<a class="button ghost" href="/features/">${loc.p("See the features")}</a></div>
   <p class="hero-meta">${heroFacts(model, n, loc)}</p>
+  ${heroNew(model, loc)}
   ${launchCountdown(site, loc)}
 </div>
 </section>
 
 ${homeTiles(loc)}
 
-${disclosure({ id: "mock-h", title: loc.p("The layout at a glance"), open: "always", body: layoutShot(loc) })}
+${disclosure({ id: "mock-h", title: loc.p("The layout at a glance"), open: "always", body: layoutShot(model, loc) })}
 
 <div class="notice info early"><p>${loc.p(`<strong>Vanguard is new and made by one person.</strong> If something looks wrong, type <code>/vg feedback</code> in the game and it writes the report for you, or use the <a href="/feedback/">Feedback page</a>. The <a href="/help/#known-issues">known issues</a> are on Troubleshooting.`)}</p></div>
 

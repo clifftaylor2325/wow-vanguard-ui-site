@@ -1438,5 +1438,7 @@
  "A meter on the money line fills as your bags do, and its tooltip says what came into your bags this session and what it sells for.": "金钱一行上的进度条随背包的填满而增长，其提示会说明本次登录进入背包的物品以及卖给商人的价格。",
  "A moment after a burst of loot, a ribbon beside the bag lists what came in, never in a fight; {ui:Gained ribbon beside the bag} turns it off.": "一批拾取结束片刻后，背包旁的缎带会列出拾取到的物品，战斗中不会出现；“{ui:Gained ribbon beside the bag}”可将其关闭。",
  "{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.": "“{ui:Restock}”把你缺少的东西填入购物清单，包括你职业的施法材料和“{ui:Keep stocked}”物品；每按一次“{ui:Buy next}”就会给出下一件物品最便宜的拍卖，购买仍需按两次。",
- "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "边角默认按大小变圆：窗口 8 像素，卡片、菜单和提示 6 像素，控件 4 像素；“{ui:Corners}”下的“{ui:Square}”可让面板恢复方角。"
+ "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "边角默认按大小变圆：窗口 8 像素，卡片、菜单和提示 6 像素，控件 4 像素；“{ui:Corners}”下的“{ui:Square}”可让面板恢复方角。",
+ "Point at a number to see that part of the screen; click it for its feature.": "指向数字可查看屏幕上的对应部分；点击可打开其功能介绍。",
+ "New in v{version}": "v{version} 新内容"
 }

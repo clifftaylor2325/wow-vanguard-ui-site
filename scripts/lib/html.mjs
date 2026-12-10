@@ -2,6 +2,7 @@
 
 import { crestImg } from "./brand.mjs";
 import { EN, scriptStrings, localiseLinks } from "./i18n-site.mjs";
+import { CARDS } from "./shots-content.mjs";
 
 // Escapes text for HTML.
 export function esc(s) {
@@ -248,9 +249,50 @@ export function langMenu(alts, loc) {
 <ul class="lang-menu-list">${langLinks(alts, loc)}</ul></details>`;
 }
 
-// The sidebar's foot: the next-release switch and the language switcher, whichever apply.
+// The game's class colours (RAID_CLASS_COLORS, which `/vg accent class` takes), for the classes
+// WoW Forever has, in the game's order. The site offers them as accents beside Vanguard's own.
+export const CLASS_COLORS = [
+  ["WARRIOR", "#c69b6d"], ["PALADIN", "#f48cba"], ["HUNTER", "#aad372"], ["ROGUE", "#fff468"], ["PRIEST", "#ffffff"],
+  ["SHAMAN", "#0070dd"], ["MAGE", "#3fc7eb"], ["WARLOCK", "#8788ee"], ["DRUID", "#ff7c0a"],
+];
+
+// A colour's relative luminance (WCAG), from "#rrggbb".
+function luminance(hex) {
+  const lin = (c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+  const [r, g, b] = [1, 3, 5].map((i) => lin(parseInt(hex.slice(i, i + 2), 16) / 255));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+// The accent as the site uses it on `bg` (the lightest surface it is drawn on as text): the colour
+// itself, or, where it is too dark for text there (Shaman blue), the first mix toward white that
+// reads at 4.5:1, as the addon floors its accent text.
+export function readableAccent(hex, bg) {
+  const ratio = (h) => (Math.max(luminance(h), luminance(bg)) + 0.05) / (Math.min(luminance(h), luminance(bg)) + 0.05);
+  const mix = (t) => `#${[1, 3, 5].map((i) => { const c = parseInt(hex.slice(i, i + 2), 16); return Math.round(c + (255 - c) * t).toString(16).padStart(2, "0"); }).join("")}`;
+  for (let t = 0; t <= 1; t += 0.02) if (ratio(mix(t)) >= 4.5) return mix(t);
+  return "#ffffff";
+}
+
+// The sidebar's colour picker (assets/site.js): the release's accent presets (Core/Theme.lua) and the
+// class colours as swatches that recolour the site, as `/vg accent` does in the game, remembered
+// on this browser. It needs scripts, so without them it isn't shown. A preset the site has no
+// name for yet is named by its key ("frost" -> "Frost") until its string is added.
+export function accentPick(site, loc) {
+  const presets = site.accents || [];
+  if (!presets.length) return "";
+  const surface = site.theme.raised || site.theme.bg;
+  const sw = (hex, name, own) => `<button type="button" class="acc-sw" data-accent="${esc(readableAccent(hex, surface))}" aria-pressed="${own === 0 ? "true" : "false"}" title="${esc(name)}" aria-label="${esc(name)}"><span style="background:${esc(hex)}"></span></button>`;
+  const presetName = (k) => (`accent.${k}` in loc.strings ? loc.text(`accent.${k}`) : `${k[0].toUpperCase()}${k.slice(1)}`);
+  const own = presets.map(([k, hex], i) => sw(hex, presetName(k), i));
+  const classes = CLASS_COLORS.map(([k, hex]) => sw(hex, loc.text(`class.${k}`)));
+  return `<details class="accent-pick" data-accent-pick><summary><span class="acc-dot" aria-hidden="true"></span>${loc.t("accent.label")}</summary>
+<div class="acc-list" role="group" aria-label="${esc(loc.text("accent.label"))}"><div class="acc-row">${own.join("")}</div><div class="acc-row">${classes.join("")}</div></div></details>`;
+}
+
+// The sidebar's foot: the next-release switch, the language switcher and the colour picker,
+// whichever apply.
 function navFoot(site, alts, loc) {
-  return `${site.hasNext ? nextSwitch(loc) : ""}${langSwitch(alts, loc)}`;
+  return `${site.hasNext ? nextSwitch(loc) : ""}${langSwitch(alts, loc)}${accentPick(site, loc)}`;
 }
 
 // A <link rel="alternate" hreflang> for every published language of the page,
@@ -265,11 +307,14 @@ export function hreflangTags(alts) {
 const OG_LOCALES = { en: "en_US", de: "de_DE", fr: "fr_FR", es: "es_ES", "es-MX": "es_MX", it: "it_IT", "pt-BR": "pt_BR", ru: "ru_RU", ko: "ko_KR", "zh-CN": "zh_CN", "zh-TW": "zh_TW" };
 
 // The page's canonical URL and the Open Graph and Twitter card tags, so a link pasted in Discord,
-// Reddit or a forum unfurls with the crest. Only real pages get them (the 404 page has no URL of
-// its own); every page shares the one Open Graph image.
-export function socialTags({ path, title, description, imageAlt, lang = "en", site }) {
+// Reddit or a forum unfurls with a picture. Only real pages get them (the 404 page has no URL of
+// its own). A page with a `card` (CARDS in shots-content.mjs) shows that screenshot under the
+// crest; the others share the crest picture.
+export function socialTags({ path, title, description, imageAlt, lang = "en", site, card = null }) {
   if (!site.url || path === "/404") return "";
   const url = `${site.url}${path}`;
+  const image = card ? `/assets/cards/${card.file}.jpg` : "/assets/og-image.png";
+  if (card) imageAlt = card.alt;
   return [
     `<link rel="canonical" href="${esc(url)}">`,
     `<meta property="og:type" content="website">`,
@@ -278,7 +323,7 @@ export function socialTags({ path, title, description, imageAlt, lang = "en", si
     `<meta property="og:title" content="${esc(title)}">`,
     `<meta property="og:description" content="${esc(description)}">`,
     `<meta property="og:url" content="${esc(url)}">`,
-    `<meta property="og:image" content="${esc(site.url)}/assets/og-image.png">`,
+    `<meta property="og:image" content="${esc(site.url)}${image}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
     `<meta property="og:image:alt" content="${esc(imageAlt)}">`,
@@ -409,13 +454,13 @@ export function layout({ path, title, description, body, site, scripts = [], loc
 <meta name="description" content="${esc(description)}">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="${esc(site.theme.bg)}">
-${socialTags({ path: path === "/404" ? path : loc.href(path), title: fullTitle, description, imageAlt: loc.text("social.imageAlt"), lang: loc.lang, site })}${hreflangTags(alts)}<link rel="icon" href="${esc(asset("/assets/favicon.svg"))}" type="image/svg+xml">
+${socialTags({ path: path === "/404" ? path : loc.href(path), title: fullTitle, description, imageAlt: loc.text("social.imageAlt"), lang: loc.lang, site, card: CARDS[path] ? { file: CARDS[path], alt: loc.text("social.cardAlt") } : null })}${hreflangTags(alts)}<link rel="icon" href="${esc(asset("/assets/favicon.svg"))}" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 ${path === "/" && loc.english && site.url ? homeJsonLd(site, description) : ""}${feedLink(loc)}<link rel="preload" href="/fonts/FiraSansCondensed-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${esc(asset("/assets/theme.css"))}">
 <link rel="stylesheet" href="${esc(asset("/assets/site.css"))}">
-<script>(function (d) { d.className += " js"; try { if (localStorage.getItem("vg-show-next") === "1") d.className += " show-next"; } catch (e) {} })(document.documentElement);</script>
+<script>(function (d) { d.className += " js"; try { if (localStorage.getItem("vg-show-next") === "1") d.className += " show-next"; var a = localStorage.getItem("vg-accent"); if (/^#[0-9a-f]{6}$/i.test(a || "")) d.style.setProperty("--accent", a); } catch (e) {} })(document.documentElement);</script>
 </head>
 <body class="has-sidebar">
 <a class="skip" href="#main">${loc.t("skip")}</a>

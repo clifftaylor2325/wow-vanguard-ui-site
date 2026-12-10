@@ -3,6 +3,9 @@
 // blurred where a real player's name or the game's own help line was in frame. `next` marks a
 // shot of something only the next release has, which hides with the rest of the next
 // release until the reader switches it on. Captions describe only what is in the picture.
+// `pins` places the HUD tour's numbered marks on a shot: [module key, x %, y %] from its top left,
+// over the module it names (Home shows them; test/showcase.test.mjs checks each key is a module). A
+// retaken shot needs its pins placed again.
 // `retake` marks a shot whose file no longer matches Vanguard (Cliff retakes them at WoW
 // Forever's launch): it shows as a placeholder with its caption until the new file lands
 // in src/assets/shots/ and the mark comes off.
@@ -18,7 +21,8 @@ export const SHOT_GROUPS = [
         "h": 900,
         "alt": "Vanguard in the game",
         "caption": "Your frame and your target's either side of the crest under your character, the action bars, the quest tracker and the info strip under the minimap, the meter, and the bag and menu bar in the corner.",
-        "next": false
+        "next": false,
+        "pins": [["UnitFrames", 40.5, 69.4], ["ActionBars", 50, 84], ["Minimap", 95.5, 6.5], ["InfoStrip", 95, 16.5], ["QuestTracker", 93, 32], ["Meter", 80, 93], ["Chat", 12, 90], ["MenuStrip", 93, 95]]
       },
       {
         "file": "01b-hud-standards",
@@ -356,3 +360,28 @@ export function shotByFile(file) {
 export function readyShots() {
   return SHOT_GROUPS.flatMap((g) => g.shots).filter((s) => !s.retake);
 }
+
+// The link-preview picture of each page (what Discord, X or a forum shows under a pasted link):
+// one of the shots above under the crest, made by `npm run cards` into src/assets/cards/<file>.jpg.
+// A page without one shares the crest picture (assets/og-image.png). "themes" is four looks in one.
+export const CARDS = {
+  "/": "01-hud-overview",
+  "/install/": "01b-hud-standards",
+  "/start/": "05-unlock-mode",
+  "/features/": "01b-hud-standards",
+  "/screenshots/": "themes",
+  "/commands/": "03-options-general",
+  "/settings/": "04-options-modules",
+  "/profiles/": "07a-profile-picker",
+  "/changelog/": "01-hud-overview",
+  "/features/unit-frames/": "01b-hud-standards",
+  "/features/raid-and-group/": "21-raid-preview-25",
+  "/features/action-bars/": "01-hud-overview",
+  "/features/map-and-hud/": "01-hud-overview",
+  "/features/items-and-money/": "10-bags",
+  "/features/quests/": "16-quest-log",
+  "/features/comfort-and-more/": "12-game-windows",
+};
+
+// The four looks on the "themes" card, left to right, top to bottom.
+export const THEME_CARD = ["08-theme-slate-brass", "08c-theme-classic", "08b-theme-vellum", "08g-theme-ember"];

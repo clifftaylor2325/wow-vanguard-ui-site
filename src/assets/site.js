@@ -468,6 +468,35 @@
     });
   }
 
+  // The sidebar's colour picker: a swatch sets the site's accent (each swatch carries the colour as
+  // the site can use it for text) and the browser remembers it for every page; Vanguard's own brass,
+  // the first swatch, forgets it. A tap outside the panel or Escape closes it.
+  function wireAccent() {
+    var pick = document.querySelector("details[data-accent-pick]");
+    if (!pick) return;
+    var root = document.documentElement;
+    var swatches = pick.querySelectorAll(".acc-sw");
+    var mark = function (hex) {
+      swatches.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-accent").toLowerCase() === hex ? "true" : "false"); });
+    };
+    var saved = null;
+    try { saved = localStorage.getItem("vg-accent"); } catch (e) {}
+    mark(saved ? saved.toLowerCase() : swatches[0].getAttribute("data-accent").toLowerCase());
+    swatches.forEach(function (b, i) {
+      b.addEventListener("click", function () {
+        var hex = b.getAttribute("data-accent").toLowerCase();
+        try { if (i === 0) localStorage.removeItem("vg-accent"); else localStorage.setItem("vg-accent", hex); } catch (e) {}
+        if (i === 0) root.style.removeProperty("--accent"); else root.style.setProperty("--accent", hex);
+        mark(hex);
+      });
+    });
+    document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+    // Escape inside the picker closes only the picker, not the Menu drawer around it on a phone.
+    pick.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && pick.open) { e.stopPropagation(); pick.open = false; pick.querySelector("summary").focus(); }
+    });
+  }
+
   // An amount of time in the page's language ("7 days"), from the browser's own unit names.
   function unitText(lang, n, unit) {
     try { return new Intl.NumberFormat(lang, { style: "unit", unit: unit, unitDisplay: "long" }).format(n); } catch (e) { return n + " " + unit + (n === 1 ? "" : "s"); }
@@ -606,6 +635,7 @@
   wireNav();
   wireLang();
   wireLangMenu();
+  wireAccent();
   wirePref();
   document.querySelectorAll(".search[data-target]").forEach(wireSearch);
   wireGroups();

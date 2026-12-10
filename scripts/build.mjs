@@ -216,7 +216,7 @@ function main() {
   need(!gaps.length, `the README no longer says what the Features longer text is written from:\n  ${gaps.join("\n  ")}`);
   const theme = themeCss(next.theme);
   const base = cfg.siteUrl.replace(/\/+$/, "");
-  const site = { theme: theme.vars, author: SITE_AUTHOR, version: rel.meta.Version, hasNext: !model.same, url: base, launch: cfg.launch || null, notice: cfg.notice || "", now: Date.now() };
+  const site = { theme: theme.vars, accents: rel.theme.presetOrder.map((k) => [k, rel.theme.presets[k]]), author: SITE_AUTHOR, version: rel.meta.Version, hasNext: !model.same, url: base, launch: cfg.launch || null, notice: cfg.notice || "", now: Date.now() };
   const read = { rel: specReader(relReader), next: specReader(nextReader) };
 
   fs.rmSync(cfg.outDir, { recursive: true, force: true });
@@ -226,6 +226,8 @@ function main() {
   // Home picture, the Open Graph image, the iOS home-screen icon, the PNG favicon fallback, and
   // the large crest for writers who cover Vanguard.
   for (const f of BRAND_FILES) write(`assets/${f}`, fs.readFileSync(path.join(root, "src/assets/brand", f)));
+  // The link-preview pictures (npm run cards), one per page that has one (CARDS).
+  for (const f of fs.readdirSync(path.join(root, "src/assets/cards"))) write(`assets/cards/${f}`, fs.readFileSync(path.join(root, "src/assets/cards", f)));
   // The screenshots (webp, cropped and blurred where a player's name was in frame).
   for (const f of fs.readdirSync(path.join(root, "src/assets/shots"))) write(`assets/shots/${f}`, fs.readFileSync(path.join(root, "src/assets/shots", f)));
   const locales = publishedLocales(cfg.locales);

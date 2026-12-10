@@ -512,8 +512,10 @@ test("the sidebar landmark and the link-preview image description are in the pag
   for (const l of ALL) {
     const h = html(folder(l), "/settings/");
     assert.ok(h.includes(`<nav class="nav sidebar" aria-label="${l.strings["nav.label"]}" id="site-nav">`), `${l.code} nav label`);
-    assert.ok(h.includes(`<meta property="og:image:alt" content="${l.strings["social.imageAlt"].replace(/&/g, "&amp;")}">`), `${l.code} og:image:alt`);
+    assert.ok(h.includes(`<meta property="og:image:alt" content="${l.strings["social.cardAlt"].replace(/&/g, "&amp;")}">`), `${l.code} og:image:alt of a page with a card`);
+    assert.ok(html(folder(l), "/help/").includes(`<meta property="og:image:alt" content="${l.strings["social.imageAlt"].replace(/&/g, "&amp;")}">`), `${l.code} og:image:alt of the crest picture`);
     if (l === ENGLISH) continue;
+    assert.notEqual(l.strings["social.cardAlt"], ENGLISH_STRINGS["social.cardAlt"], `${l.code} card description is translated`);
     assert.notEqual(l.strings["nav.label"], ENGLISH_STRINGS["nav.label"], `${l.code} nav label is translated`);
     assert.notEqual(l.strings["social.imageAlt"], ENGLISH_STRINGS["social.imageAlt"], `${l.code} image description is translated`);
   }
