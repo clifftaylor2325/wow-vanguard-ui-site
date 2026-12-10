@@ -1470,5 +1470,9 @@
  "Less garbage in cities": "城市中的垃圾更少",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "在熱鬧的城市裡，Vanguard 產生、需要遊戲回收的記憶體垃圾大幅減少：調整大小後，聊天停靠列不再每幀重新排列；玩家名條略過任何玩家都用不到的任務標記查詢；冷卻光效、船隻計時器和資訊列向遊戲查詢的次數也更少。",
  "Memory report": "記憶體報告",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem 會列出在它統計的一分鐘內產生最多垃圾的 Vanguard 處理程序。"
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem 會列出在它統計的一分鐘內產生最多垃圾的 Vanguard 處理程序。",
+ "Herb pouch": "草藥袋",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "在 WoW Forever 中，合併背包分區顯示時，無論怎樣開啟背包，草藥袋的卡片都在，關閉背包時草藥袋也一起關閉，不會留下空的草藥袋視窗。",
+ "Herb pouch button": "草藥袋按鈕",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "點擊背包列上的草藥袋會開啟和關閉整個背包，其中包含草藥袋的卡片；戰鬥中該按鈕維持遊戲原樣，戰鬥結束後背包隨之更新。"
 }

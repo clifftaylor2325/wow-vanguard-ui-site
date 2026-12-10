@@ -659,10 +659,17 @@ RELEASE_NOTES["v1.0.0"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.0.1"] = { groups: [
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Herb pouch", text: "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.", from: [963] },
+      { label: "Herb pouch button", text: "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.", from: [963] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.0.0 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.0.1 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.0.0",
+  after: "v1.0.1",
   groups: [],
 };

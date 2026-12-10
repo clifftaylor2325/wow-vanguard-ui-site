@@ -1476,5 +1476,9 @@
  "Less garbage in cities": "Weniger Datenmüll in Städten",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "In einer belebten Stadt erzeugt Vanguard viel weniger Datenmüll, den das Spiel einsammeln muss: Das Chat-Dock ordnet sich nach einer Größenänderung nicht mehr in jedem Frame neu an, Spieler-Namensplaketten überspringen eine Questmarken-Abfrage, die kein Spieler braucht, und Abklingzeit-Leuchten, Schiffstimer und Infoleiste fragen das Spiel seltener.",
  "Memory report": "Speicherbericht",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem nennt die Vanguard-Handler, die in seiner Minute den meisten Datenmüll erzeugt haben."
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem nennt die Vanguard-Handler, die in seiner Minute den meisten Datenmüll erzeugt haben.",
+ "Herb pouch": "Kräuterbeutel",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "In WoW Forever ist die Karte des Kräuterbeutels bei der kombinierten Tasche in Abschnitten da, egal wie du die Tasche öffnest, und wenn du die Tasche schließt, schließt sich auch der Beutel, sodass kein leeres Beutelfenster zurückbleibt.",
+ "Herb pouch button": "Knopf des Kräuterbeutels",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Ein Klick auf den Kräuterbeutel in der Taschenleiste öffnet und schließt die ganze Tasche mit der Karte des Beutels darin; im Kampf bleibt der Knopf der des Spiels, und die Tasche holt nach, wenn der Kampf endet."
 }

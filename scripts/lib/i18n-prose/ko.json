@@ -1470,5 +1470,9 @@
  "Less garbage in cities": "도시의 가비지 감소",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "붐비는 도시에서 Vanguard가 게임이 수거해야 할 가비지를 훨씬 적게 만듭니다: 대화 도크는 크기를 바꾼 뒤 매 프레임마다 다시 배치되지 않고, 플레이어 이름표는 어떤 플레이어에게도 필요 없는 퀘스트 표시 조회를 건너뛰며, 재사용 대기시간 빛, 배 타이머, 정보 표시줄은 게임에 덜 자주 묻습니다.",
  "Memory report": "메모리 보고",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem은 1분 동안 가비지를 가장 많이 만든 Vanguard 처리기를 알려 줍니다."
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem은 1분 동안 가비지를 가장 많이 만든 Vanguard 처리기를 알려 줍니다.",
+ "Herb pouch": "약초 주머니",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "WoW Forever에서 통합 가방을 구역으로 나눠 쓸 때, 가방을 어떻게 열든 약초 주머니 카드가 있고, 가방을 닫으면 주머니도 함께 닫혀 빈 주머니 창이 남지 않습니다.",
+ "Herb pouch button": "약초 주머니 버튼",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "가방 바의 약초 주머니를 클릭하면 주머니 카드가 든 가방 전체가 열리고 닫힙니다. 전투 중에는 버튼이 게임 기본 동작을 따르고, 전투가 끝나면 가방이 맞춰집니다."
 }

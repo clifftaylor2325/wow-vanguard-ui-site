@@ -1482,5 +1482,9 @@
  "Less garbage in cities": "Meno spazzatura in città",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "In una città affollata Vanguard produce molta meno spazzatura di memoria da raccogliere per il gioco: il dock della chat non si ridispone più a ogni fotogramma dopo un ridimensionamento, le barre dei nomi dei giocatori saltano una ricerca del segno missione che a nessun giocatore serve, e il bagliore dei tempi di recupero, il timer delle navi e la striscia informazioni interrogano il gioco meno spesso.",
  "Memory report": "Rapporto memoria",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem indica i gestori di Vanguard che hanno prodotto più spazzatura nel suo minuto."
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem indica i gestori di Vanguard che hanno prodotto più spazzatura nel suo minuto.",
+ "Herb pouch": "Borsa delle erbe",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "Su WoW Forever, con la borsa combinata divisa in sezioni, la scheda della borsa delle erbe c’è in qualunque modo apri la borsa, e chiudendo la borsa si chiude anche quella delle erbe, così non resta aperta nessuna finestra vuota.",
+ "Herb pouch button": "Pulsante della borsa delle erbe",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic sulla borsa delle erbe nella barra delle borse apre e chiude l’intera borsa con la scheda della borsa delle erbe dentro; in combattimento il pulsante resta quello del gioco, e la borsa si aggiorna alla fine del combattimento."
 }

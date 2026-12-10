@@ -1482,5 +1482,9 @@
  "Less garbage in cities": "Menos lixo nas cidades",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "Numa cidade movimentada, o Vanguard gera bem menos lixo de memória para o jogo recolher: o dock do bate-papo não se reorganiza mais a cada quadro depois de um redimensionamento, as placas de nome de jogadores pulam uma busca de marca de missão de que nenhum jogador precisa, e o brilho de recarga, o cronômetro de barcos e a faixa de informações consultam o jogo com menos frequência.",
  "Memory report": "Relatório de memória",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem aponta os manipuladores do Vanguard que geraram mais lixo durante o minuto."
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem aponta os manipuladores do Vanguard que geraram mais lixo durante o minuto.",
+ "Herb pouch": "Bolsa de ervas",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "No WoW Forever, com a bolsa combinada em seções, o cartão da bolsa de ervas aparece de qualquer jeito que você abrir a bolsa, e fechar a bolsa fecha a de ervas também, então nenhuma janela de bolsa vazia fica aberta.",
+ "Herb pouch button": "Botão da bolsa de ervas",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Um clique na bolsa de ervas na barra de bolsas abre e fecha a bolsa inteira com o cartão da bolsa de ervas dentro; em combate o botão continua sendo o do jogo, e a bolsa se atualiza quando o combate termina."
 }
