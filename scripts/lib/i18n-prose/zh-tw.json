@@ -324,7 +324,7 @@
  "Fights are kept even while the strip is off, and it has its own visibility and moves with /vg unlock.": "即使資訊列關閉，戰鬥仍會被保留，它有自己的可見性，並可用 /vg unlock 移動。",
  "A row of bars under the damage meter, one per fight, as tall as its share of your best. Hover it for each fight's length, your DPS and your place in a group; /vg fights prints the same. Fights are forgotten when you log out.": "傷害統計表下方的一列條，每場戰鬥一個，高度為其佔你最佳紀錄的比例。指向它可看到每場戰鬥的長度、你的 DPS 和你在隊伍中的名次；/vg fights 會列印相同的內容。登出時戰鬥紀錄會被清除。",
  "Friends, the dressing room, the flight map, books and letters get the same look, with pages in light text on the dark panel.": "好友、試衣間、飛行地圖、書籍和信件採用相同的外觀，頁面為深色面板上的淺色文字。",
- "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars lose their track and arrows and keep one thin line for a thumb, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "分頁變成平面方塊，選取的凸起，其他的下沉；捲軸去掉軌道和箭頭，只保留一條細線當滑塊；右鍵選單、下拉選單和更多遊戲浮動提示，則與主要浮動提示的平面面板一致。",
+ "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars trade the game's track and arrows for a slim rounded track with a rounded thumb inside it, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "分頁變成平面方塊，選取的凸起，其他的下沉；捲軸去掉遊戲的軌道和箭頭，換成一條兩端圓潤的細軌道，裡面是圓角滑塊；右鍵選單、下拉選單和更多遊戲浮動提示，則與主要浮動提示的平面面板一致。",
  "The character pane shows each worn item's durability on its slot, colored like the info strip's.": "角色面板會在每個穿戴物品的欄位上顯示它的耐久度，顏色與資訊列相同。",
  "Character, merchant, mail, trade, loot and roll windows, the game menu, the ready check, popups, the spellbook, the breath bar and more get a flat Vanguard panel, title and buttons, and so do the windows that load later, like the auction house and professions.": "角色、商人、郵件、交易、拾取和擲骰視窗、遊戲選單、準備確認、彈出視窗、法術書、呼吸條等，都會得到 Vanguard 的平面面板、標題和按鈕，稍後才載入的視窗（如拍賣場和專業技能）也一樣。",
  "Vanguard's text size slider (under General, 70% to 130%) sizes tooltip text too.": "Vanguard 的文字大小滑桿（在「一般」中，70% 到 130%）也會調整浮動提示的文字大小。",
@@ -1438,5 +1438,11 @@
  "A meter on the money line fills as your bags do, and its tooltip says what came into your bags this session and what it sells for.": "金錢一行上的量條隨背包填滿而增長，其提示會說明本次登入進入背包的物品以及賣給商人的價格。",
  "A moment after a burst of loot, a ribbon beside the bag lists what came in, never in a fight; {ui:Gained ribbon beside the bag} turns it off.": "一批拾取結束片刻後，背包旁的緞帶會列出拾取到的物品，戰鬥中不會出現；「{ui:Gained ribbon beside the bag}」可將其關閉。",
  "{ui:Restock} fills a shopping list with what you're short of, your class's reagents and your {ui:Keep stocked} items, and each press of {ui:Buy next} offers the cheapest listing of the next one, still bought in two presses.": "「{ui:Restock}」把你缺少的東西填入購物清單，包括你職業的施法材料和「{ui:Keep stocked}」物品；每按一次「{ui:Buy next}」就會提供下一件物品最便宜的拍賣，購買仍需按兩次。",
- "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "邊角預設依大小變圓：視窗 8 像素，卡片、選單和提示 6 像素，控制項 4 像素；「{ui:Corners}」下的「{ui:Square}」可讓面板恢復方角。"
+ "Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.": "邊角預設依大小變圓：視窗 8 像素，卡片、選單和提示 6 像素，控制項 4 像素；「{ui:Corners}」下的「{ui:Square}」可讓面板恢復方角。",
+ "Scroll bars": "捲軸",
+ "Every scroll bar is a slim recessed track with round ends and a soft edge, the thumb a rounded bar inside it, and the guild window's member list and chat bars sit inside their lists.": "每個捲軸都是兩端圓潤、邊緣柔和的細凹槽軌道，滑塊是其中的圓角條；公會視窗的成員清單和聊天的捲軸現在位於各自的清單內。",
+ "Less garbage in cities": "城市中的垃圾更少",
+ "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "在熱鬧的城市裡，Vanguard 產生、需要遊戲回收的記憶體垃圾大幅減少：調整大小後，聊天停靠列不再每幀重新排列；玩家名條略過任何玩家都用不到的任務標記查詢；冷卻光效、船隻計時器和資訊列向遊戲查詢的次數也更少。",
+ "Memory report": "記憶體報告",
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem 會列出在它統計的一分鐘內產生最多垃圾的 Vanguard 處理程序。"
 }
