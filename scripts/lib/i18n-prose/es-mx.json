@@ -1468,5 +1468,13 @@
  "Previous look": "Aspecto anterior",
  "Next look": "Aspecto siguiente",
  "The auction house's Search page": "La página de búsqueda de la casa de subastas",
- "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "La página de búsqueda de la casa de subastas: tus listas, una búsqueda de seda y el precio guardado de cada objeto."
+ "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "La página de búsqueda de la casa de subastas: tus listas, una búsqueda de seda y el precio guardado de cada objeto.",
+ "Before and after": "Antes y después",
+ "The game's own interface": "La interfaz original del juego",
+ "With Vanguard": "Con Vanguard",
+ "Drag to compare": "Arrastra para comparar",
+ "The game's own interface in a busy auction house": "La interfaz original del juego en una casa de subastas llena",
+ "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.": "El mismo lugar con Vanguard desactivado: la interfaz original del juego. Los nombres de otros jugadores están difuminados.",
+ "The same spot with Vanguard": "El mismo lugar con Vanguard",
+ "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "El mismo lugar en la casa de subastas de Ventormenta, sin Vanguard y con él. Los nombres de otros jugadores están difuminados."
 }

@@ -1456,5 +1456,13 @@
  "Previous look": "이전 스타일",
  "Next look": "다음 스타일",
  "The auction house's Search page": "경매장의 검색 페이지",
- "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "경매장의 검색 페이지: 내 목록, 비단 검색, 아이템마다 저장된 가격."
+ "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "경매장의 검색 페이지: 내 목록, 비단 검색, 아이템마다 저장된 가격.",
+ "Before and after": "전과 후",
+ "The game's own interface": "게임 기본 인터페이스",
+ "With Vanguard": "Vanguard 적용",
+ "Drag to compare": "끌어서 비교",
+ "The game's own interface in a busy auction house": "붐비는 경매장의 게임 기본 인터페이스",
+ "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.": "Vanguard를 끈 같은 자리: 게임 기본 인터페이스. 다른 플레이어의 이름은 흐리게 처리했습니다.",
+ "The same spot with Vanguard": "Vanguard를 켠 같은 자리",
+ "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "스톰윈드 경매장의 같은 자리, Vanguard 없이와 함께. 다른 플레이어의 이름은 흐리게 처리했습니다."
 }

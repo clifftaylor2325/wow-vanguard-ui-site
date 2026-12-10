@@ -1474,5 +1474,13 @@
  "Previous look": "Предыдущий стиль",
  "Next look": "Следующий стиль",
  "The auction house's Search page": "Страница поиска аукциона",
- "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "Страница поиска аукциона: ваши списки, поиск шёлка и сохранённая цена каждого предмета."
+ "The auction house's Search page: your lists, a search for silk, and the price stored for each item.": "Страница поиска аукциона: ваши списки, поиск шёлка и сохранённая цена каждого предмета.",
+ "Before and after": "До и после",
+ "The game's own interface": "Стандартный интерфейс игры",
+ "With Vanguard": "С Vanguard",
+ "Drag to compare": "Перетащите, чтобы сравнить",
+ "The game's own interface in a busy auction house": "Стандартный интерфейс игры в людном аукционе",
+ "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.": "То же место с отключённым Vanguard: стандартный интерфейс игры. Имена других игроков размыты.",
+ "The same spot with Vanguard": "То же место с Vanguard",
+ "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "То же место в аукционе Штормграда, без Vanguard и с ним. Имена других игроков размыты."
 }

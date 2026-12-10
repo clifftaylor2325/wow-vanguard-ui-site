@@ -33,6 +33,22 @@ export const SHOT_GROUPS = [
         "next": false
       },
       {
+        "file": "01c-without-vanguard",
+        "w": 1600,
+        "h": 900,
+        "alt": "The game's own interface in a busy auction house",
+        "caption": "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.",
+        "next": false
+      },
+      {
+        "file": "01d-with-vanguard",
+        "w": 1600,
+        "h": 900,
+        "alt": "The same spot with Vanguard",
+        "caption": "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.",
+        "next": false
+      },
+      {
         "file": "02-setup-wizard",
         "w": 640,
         "h": 525,
@@ -399,5 +415,5 @@ export const LOOK_SHOTS = ["08-theme-slate-brass", "08a-theme-contrast", "08b-th
 
 // Home's before and after: one scene with the game's own interface (Vanguard switched off at character
 // select) and with Vanguard, the same character on the same spot. Both files are listed in SHOT_GROUPS;
-// null until they are captured.
-export const COMPARE = null;
+// null when they are missing.
+export const COMPARE = { before: "01c-without-vanguard", after: "01d-with-vanguard" };
