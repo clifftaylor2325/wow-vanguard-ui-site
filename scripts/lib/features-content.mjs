@@ -334,7 +334,7 @@ export const LONGER = {
   ],
   QuestDialog: [
     R("It sits just above the frames around your character, clear of the cast bars, and can be moved with /vg unlock.", "just above the frames around your character (clear of the cast bars)", "Movable with `/vg unlock`"),
-    R("Long text scrolls with the mouse wheel or a thin scroll thumb once the dialog reaches its greatest height.", "scrolls with the mouse wheel or a thin scroll thumb with soft edges once the dialog reaches its greatest height"),
+    R("Long text scrolls with the mouse wheel or a thin scroll thumb once the dialog reaches its greatest height.", "scrolls with the mouse wheel or a slim scroll thumb in its own track"),
     R("Hiding the whole UI with Alt-Z hides the dialog with it and keeps the conversation open.", "hiding the whole UI with Alt-Z hides the dialog with it and keeps the conversation open"),
     R("Switch it off under /vg → Quests to get the game's windows back.", "switch it off under `/vg` → Quests to get the game's windows back"),
   ],
@@ -406,7 +406,7 @@ export const LONGER = {
   ],
   Windows: [
     R("Friends, the dressing room, the flight map, books and letters get the same look, with pages in light text on the dark panel.", "Friends, the dressing room, the flight map, books and letters (their pages in light text on the dark panel)"),
-    R("Tabs become flat tiles with the selected one raised and the others sunk, scroll bars lose their track and arrows and keep one thin line for a thumb, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.", "becomes a flat dark tile that keeps its text and icon, with the selected one raised and the others sunk", "lose their track and arrows and get one thin line for a thumb, half bright, and full bright under the mouse or while you drag it", "every right-click menu and dropdown", "opens on a flat Vanguard panel with a soft shadow", "The other tooltips (item comparison from chat links, the game's buff and party buff tooltips"),
+    R("Tabs become flat tiles with the selected one raised and the others sunk, scroll bars trade the game's track and arrows for a slim rounded track with a rounded thumb inside it, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.", "becomes a flat dark tile that keeps its text and icon, with the selected one raised and the others sunk", "lose the game's track art and arrows and get a slim recessed track with round ends and a soft edge, with a rounded thumb inside it", "every right-click menu and dropdown", "opens on a flat Vanguard panel with a soft shadow", "The other tooltips (item comparison from chat links, the game's buff and party buff tooltips"),
     R("Corners are rounded by default, by size: 8 pixels on windows, 6 on cards, menus and tooltips, 4 on controls; {ui:Square} under {ui:Corners} squares the panels again.", "Rounded is the default, with the radius by size", "4 pixels on controls, tabs and HUD frames, 6 on cards, wells, menus and tooltips, 8 on windows and dialogs", "Square gives the panels, tabs and HUD frames square corners again"),
     R("The character pane shows each worn item's durability on its slot, colored like the info strip's.", "The character pane shows each worn item's durability on its slot, colored like the info strip's"),
   ],
@@ -421,7 +421,7 @@ export const LONGER = {
   ],
   Nameplates: [
     R("The level is colored by how hard the unit is for you, and your target also gets a 2-pixel accent glow.", "the level (colored by how hard the unit is for you)", "a 2-pixel accent glow"),
-    R("The quest \"!\" shows when the game says so plainly or the unit's tooltip data lists a quest of yours, and a switch turns it off.", "when the game says so plainly, or when the unit's tooltip data from the client lists a quest title or objective of yours (a hidden answer counts as no; a switch turns it off)"),
+    R("The quest \"!\" shows when the game says so plainly or the unit's tooltip data lists a quest of yours, and a switch turns it off.", "when the game says so plainly, or when the unit's tooltip data from the client lists a quest title or objective of yours"),
     R("Players' plates show their big defensives and important buffs, and the buffs you cast on friendly players, right of the bar; the plate under the mouse gets a faint wash, so you can see which one a click will hit.", "Players' plates show their buffs right of the bar: big and external defensives and important buffs (immunities, major cooldowns) on friend and foe", "the buffs you cast on friendly players", "The plate under the mouse gets a faint wash, so you can see which one a click will hit"),
     R("A plate first drawn during a fight uses Vanguard's own icons, and switches to the game's when the fight ends.", "A plate first drawn during a fight uses Vanguard's own icons", "switches to the client's when the fight ends"),
   ],
