@@ -1482,5 +1482,9 @@
  "Less garbage in cities": "Menos basura en las ciudades",
  "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "En una ciudad concurrida, Vanguard genera mucha menos basura de memoria que el juego tenga que recoger: el dock del chat ya no se reacomoda en cada fotograma después de cambiar su tamaño, las placas de nombre de los jugadores se saltan una consulta de marca de misión que ningún jugador necesita, y el brillo de reutilización, el temporizador de barcos y la barra de información le preguntan menos al juego.",
  "Memory report": "Reporte de memoria",
- "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem nombra los controladores de Vanguard que generaron más basura durante su minuto."
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem nombra los controladores de Vanguard que generaron más basura durante su minuto.",
+ "Herb pouch": "Bolsa de hierbas",
+ "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "En WoW Forever, con la bolsa combinada en secciones, la tarjeta de la bolsa de hierbas está ahí abras como abras la bolsa, y al cerrar la bolsa se cierra también la de hierbas, así que no queda ninguna ventana de bolsa vacía abierta.",
+ "Herb pouch button": "Botón de la bolsa de hierbas",
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic en la bolsa de hierbas de la barra de bolsas abre y cierra toda la bolsa con la tarjeta de la bolsa de hierbas adentro; en combate el botón sigue siendo el del juego, y la bolsa se pone al día cuando termina el combate."
 }
