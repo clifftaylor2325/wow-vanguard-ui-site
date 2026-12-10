@@ -142,9 +142,9 @@ test("Screenshots flips through each ready look shot, with its own caption as th
       continue;
     }
     assert.ok(flip, `/${d}screenshots: the flip-book`);
-    const files = [...flip[0].matchAll(/<img src="\/assets\/shots\/([^"]+)-800w\.webp"[^>]*data-name="[^"]+"/g)].map((m) => m[1]);
-    assert.deepEqual(files, ready.map((x) => x.file), `/${d}screenshots: one image per ready look, in order`);
-    for (const f of files) assert.ok(fs.existsSync(path.join(dist, "assets/shots", `${f}-800w.webp`)), `${f}-800w.webp ships`);
+    const files = [...flip[0].matchAll(/<img src="\/assets\/shots\/([^"]+)\.webp"[^>]*data-name="[^"]+"/g)].map((m) => m[1]);
+    assert.deepEqual(files, ready.map((x) => (x.w > 800 ? `${x.file}-800w` : x.file)), `/${d}screenshots: one image per ready look, in order, the small copy when there is one`);
+    for (const f of files) assert.ok(fs.existsSync(path.join(dist, "assets/shots", `${f}.webp`)), `${f}.webp ships`);
     for (const cls of ["flip-prev", "flip-next", "flip-play"]) assert.match(flip[1], new RegExp(`class="button ghost ${cls}" aria-label="[^"]+"`), `/${d}screenshots: ${cls}`);
   }
 });

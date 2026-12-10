@@ -10,5 +10,5 @@ export const ROLES = [
   { id: "damage", name: "Damage", shot: "01b-hud-standards", modules: ["SwingTimer", "CooldownGaps", "Meter", "ComboPoints", "PowerTicks"] },
   { id: "levelling", name: "Levelling", shot: "17-quest-tracker", modules: ["QuestArrow", "QuestAuto", "QuestGuide", "SpellRanks", "Upgrades"] },
   { id: "raid-lead", name: "Raid lead", shot: "21-raid-preview-25", modules: ["RaidTools", "InstancePrep", "Rolls", "OfficerLoot"] },
-  { id: "gold", name: "Gold maker", shot: "14-merchant", modules: ["AuctionHelper", "CraftQueue", "VendorMemory", "MailTools", "Merchant"] },
+  { id: "gold", name: "Gold maker", shot: "13-auction-house", modules: ["AuctionHelper", "CraftQueue", "VendorMemory", "MailTools", "Merchant"] },
 ];

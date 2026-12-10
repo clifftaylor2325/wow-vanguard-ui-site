@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { root } from "./config.mjs";
 import { SHOT_GROUPS, readyShots, LOOK_SHOTS, shotByFile } from "./shots-content.mjs";
-import { shotFigure, esc, md, badge, pageHero, disclosure, glance, nextOnly, NEXT_BADGE, nextBadge, reloadBadge, supportOn, supportAsk, followLine, CURSEFORGE_URL, WAGO_URL, DISCORD_URL, X_URL, X_HANDLE } from "./html.mjs";
+import { SMALL_SHOT_W, shotFigure, esc, md, badge, pageHero, disclosure, glance, nextOnly, NEXT_BADGE, nextBadge, reloadBadge, supportOn, supportAsk, followLine, CURSEFORGE_URL, WAGO_URL, DISCORD_URL, X_URL, X_HANDLE } from "./html.mjs";
 import { src, sourceNote, dateET, says, saysIf, label, localTagline } from "./pages-main.mjs";
 import { FACTS, SECTIONS, ENGLISH_HELP } from "./help-content.mjs";
 import { EN } from "./i18n-site.mjs";
@@ -1031,7 +1031,8 @@ function shotGroup(g, loc) {
 function lookFlip(loc) {
   const shots = LOOK_SHOTS.map(shotByFile).filter((x) => x && !x.retake && !x.next);
   if (shots.length < 2) return "";
-  const img = (x, i) => `<img src="/assets/shots/${esc(x.file)}-800w.webp" width="800" height="${Math.round((x.h * 800) / x.w)}" alt="${esc(loc.p(x.alt))}" data-name="${esc(loc.p(x.alt))}"${i ? ' loading="lazy"' : ""}>`;
+  const small = (x) => (x.w > SMALL_SHOT_W ? { src: `${x.file}-${SMALL_SHOT_W}w`, w: SMALL_SHOT_W } : { src: x.file, w: x.w });
+  const img = (x, i) => `<img src="/assets/shots/${esc(small(x).src)}.webp" width="${small(x).w}" height="${Math.round((x.h * small(x).w) / x.w)}" alt="${esc(loc.p(x.alt))}" data-name="${esc(loc.p(x.alt))}"${i ? ' loading="lazy"' : ""}>`;
   const btn = (cls, label, text) => `<button type="button" class="button ghost ${cls}" aria-label="${esc(label)}">${text}</button>`;
   return disclosure({ id: "looks-flip", title: loc.p("Flip through the looks"), open: "always", body: `<div class="flip" data-flip data-play="${esc(loc.p("Play"))}" data-pause="${esc(loc.p("Pause"))}"><div class="flip-stage">${shots.map(img).join("")}</div>
 <div class="flip-bar">${btn("flip-prev", loc.p("Previous look"), "‹")}<output class="flip-name" aria-live="polite"></output>${btn("flip-next", loc.p("Next look"), "›")}${btn("flip-play", loc.p("Pause"), loc.p("Pause"))}</div></div>` });

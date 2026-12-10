@@ -43,16 +43,16 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "03-options-general",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The options window",
         "caption": "The options window (/vg): General, with a live preview at the top and the page list on the left.",
         "next": false
       },
       {
         "file": "04-options-modules",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The Modules page",
         "caption": "The Modules page: every part is a module you can switch off, and an off module costs nothing.",
         "next": false
@@ -82,8 +82,8 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "07a-profile-picker",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "The profile picker in the options header, with the backups Vanguard keeps beside each profile",
         "caption": "The profile picker in the options header, with the backups Vanguard keeps beside each profile.",
         "next": false
@@ -97,64 +97,64 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "08-theme-slate-brass",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Slate and brass, the default",
         "caption": "Slate and brass, the default.",
         "next": false
       },
       {
         "file": "08a-theme-contrast",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:High contrast}",
         "caption": "{ui:High contrast}: opaque panels and white text.",
         "next": false
       },
       {
         "file": "08b-theme-vellum",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Vellum and ink}",
         "caption": "{ui:Vellum and ink}: a warm dark with cream text.",
         "next": false
       },
       {
         "file": "08c-theme-classic",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Classic look}",
         "caption": "{ui:Classic look}: dark leather and bronze.",
         "next": false
       },
       {
         "file": "08d-theme-midnight",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Midnight}",
         "caption": "{ui:Midnight}.",
         "next": false
       },
       {
         "file": "08e-theme-obsidian",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Obsidian}",
         "caption": "{ui:Obsidian}.",
         "next": false
       },
       {
         "file": "08f-theme-moss",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Moss}",
         "caption": "{ui:Moss}.",
         "next": false
       },
       {
         "file": "08g-theme-ember",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "{ui:Ash and ember}",
         "caption": "{ui:Ash and ember}.",
         "next": false
@@ -168,8 +168,8 @@ export const SHOT_GROUPS = [
     "shots": [
       {
         "file": "10-bags",
-        "w": 690,
-        "h": 730,
+        "w": 584,
+        "h": 662,
         "alt": "The combined backpack, in sections with a Sort button and a search box",
         "caption": "The combined backpack, in sections with a Sort button and a search box.",
         "next": false
@@ -184,8 +184,8 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "12-game-windows",
-        "w": 665,
-        "h": 535,
+        "w": 654,
+        "h": 506,
         "alt": "The character pane in Vanguard's look",
         "caption": "The character pane in Vanguard's look, with your stats beside the model.",
         "next": false
@@ -203,6 +203,14 @@ export const SHOT_GROUPS = [
         "h": 505,
         "alt": "A merchant's window",
         "caption": "A merchant's window.",
+        "next": false
+      },
+      {
+        "file": "13-auction-house",
+        "w": 828,
+        "h": 597,
+        "alt": "The auction house's Search page",
+        "caption": "The auction house's Search page: your lists, a search for silk, and the price stored for each item.",
         "next": false
       },
       {
@@ -265,40 +273,40 @@ export const SHOT_GROUPS = [
       },
       {
         "file": "21-raid-preview-25",
-        "w": 560,
-        "h": 270,
+        "w": 529,
+        "h": 244,
         "alt": "A raid of 25, with roles, a dead and an offline tile",
         "caption": "A raid of 25, with roles, a dead and an offline tile (/vg preview 25).",
         "next": false
       },
       {
         "file": "21b-raid-preview-40",
-        "w": 445,
-        "h": 335,
+        "w": 416,
+        "h": 305,
         "alt": "A raid of 40 drawn smaller so it fits",
         "caption": "A raid of 40 drawn smaller so it fits (/vg preview 40).",
         "next": false
       },
       {
         "file": "21c-raid-preview-10",
-        "w": 295,
-        "h": 335,
+        "w": 267,
+        "h": 302,
         "alt": "A raid of 10",
         "caption": "A raid of 10 (/vg preview 10).",
         "next": false
       },
       {
         "file": "22-click-casting",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Click casting",
         "caption": "Click casting: the keys that cast a spell on the frame you hover.",
         "next": false
       },
       {
         "file": "22b-click-casting-try-it",
-        "w": 812,
-        "h": 1111,
+        "w": 790,
+        "h": 1090,
         "alt": "Click casting's Try it tile",
         "caption": "Click casting's Try it tile: hover it and press a key or click to see what would happen, without casting.",
         "next": false

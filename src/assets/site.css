@@ -730,7 +730,7 @@ code.tip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; 
    scripts only the first look shows; the grid below has them all. Narrow enough that the picture
    and its buttons fit one screen under the header. */
 .flip { max-width: min(460px, calc((100vh - 190px) * 0.73)); margin: 0 auto; }
-.flip-stage { position: relative; aspect-ratio: 800 / 1095; border: 1px solid var(--divider); border-radius: var(--r-2); overflow: hidden; background: var(--panel); }
+.flip-stage { position: relative; aspect-ratio: 790 / 1090; border: 1px solid var(--divider); border-radius: var(--r-2); overflow: hidden; background: var(--panel); }
 .flip-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity 0.4s var(--ease); }
 .flip-stage img:first-child, .flip-stage img.on { opacity: 1; }
 .js .flip-stage img:first-child:not(.on) { opacity: 0; }
