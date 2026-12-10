@@ -651,10 +651,18 @@ RELEASE_NOTES["v0.9.18"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.0.0"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Scroll bars", text: "Every scroll bar is a slim recessed track with round ends and a soft edge, the thumb a rounded bar inside it, and the guild window's member list and chat bars sit inside their lists.", from: [957] },
+      { label: "Less garbage in cities", text: "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.", from: [959, 960, 961] },
+      { label: "Memory report", text: "/vg mem names the Vanguard handlers that made the most garbage over its minute.", from: [959] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v0.9.18 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.0.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v0.9.18",
+  after: "v1.0.0",
   groups: [],
 };

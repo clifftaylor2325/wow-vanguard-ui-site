@@ -23,7 +23,7 @@
     "cards": "node scripts/cards.mjs"
   },
   "devDependencies": {
-    "playwright-core": "1.64",
+    "playwright-core": "1.65",
     "wawoff2": "2.0.1"
   }
 }

@@ -324,7 +324,7 @@
  "Fights are kept even while the strip is off, and it has its own visibility and moves with /vg unlock.": "띠가 꺼져 있어도 전투는 기록되며, 띠에는 자체 표시 조건이 있고 /vg unlock으로 옮길 수 있습니다.",
  "A row of bars under the damage meter, one per fight, as tall as its share of your best. Hover it for each fight's length, your DPS and your place in a group; /vg fights prints the same. Fights are forgotten when you log out.": "피해 미터기 아래에 전투마다 하나씩 막대가 줄지어 있으며, 막대 높이는 내 최고 기록 대비 비율입니다. 마우스를 올리면 각 전투의 길이, 내 DPS, 파티 내 순위가 보이며 /vg fights도 같은 내용을 출력합니다. 전투 기록은 로그아웃하면 사라집니다.",
  "Friends, the dressing room, the flight map, books and letters get the same look, with pages in light text on the dark panel.": "친구, 탈의실, 비행 지도, 책과 편지에도 같은 스타일이 적용되며, 페이지는 어두운 패널 위의 밝은 글씨입니다.",
- "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars lose their track and arrows and keep one thin line for a thumb, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "탭은 선택된 것이 올라오고 나머지는 가라앉은 평평한 타일이 되고, 스크롤 막대는 트랙과 화살표를 잃고 손잡이용 가는 선 하나만 남으며, 우클릭 메뉴, 드롭다운, 더 많은 게임 툴팁이 기본 툴팁의 평평한 패널과 같아집니다.",
+ "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars trade the game's track and arrows for a slim rounded track with a rounded thumb inside it, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "탭은 선택된 것이 올라오고 나머지는 가라앉은 평평한 타일이 되고, 스크롤 막대는 게임의 트랙과 화살표 대신 둥근 손잡이가 든 가늘고 둥근 트랙이 되며, 우클릭 메뉴, 드롭다운, 더 많은 게임 툴팁이 기본 툴팁의 평평한 패널과 같아집니다.",
  "The character pane shows each worn item's durability on its slot, colored like the info strip's.": "캐릭터 창은 착용한 각 아이템의 내구도를 그 칸에 정보 띠와 같은 색으로 표시합니다.",
  "Character, merchant, mail, trade, loot and roll windows, the game menu, the ready check, popups, the spellbook, the breath bar and more get a flat Vanguard panel, title and buttons, and so do the windows that load later, like the auction house and professions.": "캐릭터, 상인, 우편, 거래, 전리품, 주사위 창, 게임 메뉴, 전투 준비 확인, 팝업, 주문서, 호흡 막대 등이 평평한 Vanguard 패널, 제목, 버튼을 갖게 되며, 경매장과 전문 기술처럼 나중에 불러와지는 창도 마찬가지입니다.",
  "Vanguard's text size slider (under General, 70% to 130%) sizes tooltip text too.": "Vanguard의 글자 크기 슬라이더(일반에서 70%~130%)는 툴팁 글자 크기도 조절합니다.",
@@ -1464,5 +1464,11 @@
  "The game's own interface in a busy auction house": "붐비는 경매장의 게임 기본 인터페이스",
  "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.": "Vanguard를 끈 같은 자리: 게임 기본 인터페이스. 다른 플레이어의 이름은 흐리게 처리했습니다.",
  "The same spot with Vanguard": "Vanguard를 켠 같은 자리",
- "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "스톰윈드 경매장의 같은 자리, Vanguard 없이와 함께. 다른 플레이어의 이름은 흐리게 처리했습니다."
+ "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "스톰윈드 경매장의 같은 자리, Vanguard 없이와 함께. 다른 플레이어의 이름은 흐리게 처리했습니다.",
+ "Scroll bars": "스크롤 막대",
+ "Every scroll bar is a slim recessed track with round ends and a soft edge, the thumb a rounded bar inside it, and the guild window's member list and chat bars sit inside their lists.": "모든 스크롤 막대가 양 끝이 둥글고 가장자리가 부드러운 가늘고 오목한 트랙이 되고, 손잡이는 그 안의 둥근 막대가 되며, 길드 창의 구성원 목록과 대화 막대는 이제 각 목록 안에 들어갑니다.",
+ "Less garbage in cities": "도시의 가비지 감소",
+ "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "붐비는 도시에서 Vanguard가 게임이 수거해야 할 가비지를 훨씬 적게 만듭니다: 대화 도크는 크기를 바꾼 뒤 매 프레임마다 다시 배치되지 않고, 플레이어 이름표는 어떤 플레이어에게도 필요 없는 퀘스트 표시 조회를 건너뛰며, 재사용 대기시간 빛, 배 타이머, 정보 표시줄은 게임에 덜 자주 묻습니다.",
+ "Memory report": "메모리 보고",
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem은 1분 동안 가비지를 가장 많이 만든 Vanguard 처리기를 알려 줍니다."
 }

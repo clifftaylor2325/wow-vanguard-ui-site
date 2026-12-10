@@ -324,7 +324,7 @@
  "Fights are kept even while the strip is off, and it has its own visibility and moves with /vg unlock.": "即使信息条关闭，战斗也会被记录，它有自己的可见性，并可用 /vg unlock 移动。",
  "A row of bars under the damage meter, one per fight, as tall as its share of your best. Hover it for each fight's length, your DPS and your place in a group; /vg fights prints the same. Fights are forgotten when you log out.": "伤害统计下方的一排条，每场战斗一个，高度与它相对于你最佳战斗的比例成正比。悬停可查看每场战斗的时长、你的 DPS 和你在队伍中的名次；/vg fights 会输出同样的内容。登出后战斗记录会被清除。",
  "Friends, the dressing room, the flight map, books and letters get the same look, with pages in light text on the dark panel.": "好友、试衣间、飞行地图、书籍和信件采用相同的外观，页面为深色面板上的浅色文字。",
- "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars lose their track and arrows and keep one thin line for a thumb, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "标签页变成平面方块，选中的凸起、其余的下沉；滚动条去掉轨道和箭头，只保留一条细线作为滑块；右键菜单、下拉菜单和更多游戏鼠标提示与主鼠标提示的平面面板保持一致。",
+ "Tabs become flat tiles with the selected one raised and the others sunk, scroll bars trade the game's track and arrows for a slim rounded track with a rounded thumb inside it, and right-click menus, dropdowns and more of the game's tooltips match the main tooltip's flat panel.": "标签页变成平面方块，选中的凸起、其余的下沉；滚动条去掉游戏的轨道和箭头，换成一条两端圆润的细轨道，里面是圆角滑块；右键菜单、下拉菜单和更多游戏鼠标提示与主鼠标提示的平面面板保持一致。",
  "The character pane shows each worn item's durability on its slot, colored like the info strip's.": "角色面板会在每件已穿戴物品的槽位上显示它的耐久度，颜色与信息条相同。",
  "Character, merchant, mail, trade, loot and roll windows, the game menu, the ready check, popups, the spellbook, the breath bar and more get a flat Vanguard panel, title and buttons, and so do the windows that load later, like the auction house and professions.": "角色、商人、邮件、交易、拾取和掷骰窗口，游戏菜单，就位确认，弹出窗口，法术书，呼吸条等，都会采用 Vanguard 的平面面板、标题和按钮，稍后才加载的窗口，如拍卖行和专业技能窗口，也一样。",
  "Vanguard's text size slider (under General, 70% to 130%) sizes tooltip text too.": "Vanguard 的文字大小滑块（在“常规”下，70% 到 130%）也会调整鼠标提示的文字大小。",
@@ -1464,5 +1464,11 @@
  "The game's own interface in a busy auction house": "拥挤的拍卖行里的游戏自带界面",
  "The same spot with Vanguard switched off: the game's own interface. Other players' names are blurred.": "同一位置关闭 Vanguard：游戏自带界面。其他玩家的名字已模糊处理。",
  "The same spot with Vanguard": "同一位置使用 Vanguard",
- "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "暴风城拍卖行的同一位置，不用 Vanguard 与使用 Vanguard。其他玩家的名字已模糊处理。"
+ "The same spot in the Stormwind auction house, without Vanguard and with it. Other players' names are blurred.": "暴风城拍卖行的同一位置，不用 Vanguard 与使用 Vanguard。其他玩家的名字已模糊处理。",
+ "Scroll bars": "滚动条",
+ "Every scroll bar is a slim recessed track with round ends and a soft edge, the thumb a rounded bar inside it, and the guild window's member list and chat bars sit inside their lists.": "每个滚动条都是两端圆润、边缘柔和的细凹槽轨道，滑块是其中的圆角条；公会窗口的成员列表和聊天的滚动条现在位于各自的列表内。",
+ "Less garbage in cities": "城市中的垃圾更少",
+ "In a busy city Vanguard makes far less garbage for the game to collect: the chat dock no longer lays itself out again on every frame after a resize, player nameplates skip a quest-mark lookup no player needs, and the cooldown glow, boat timer and info strip ask the game less often.": "在热闹的城市里，Vanguard 产生的需要游戏回收的内存垃圾大大减少：调整大小后，聊天停靠栏不再每帧重新排布；玩家姓名板跳过任何玩家都用不到的任务标记查询；冷却光效、船只计时器和信息条向游戏查询的次数也更少。",
+ "Memory report": "内存报告",
+ "/vg mem names the Vanguard handlers that made the most garbage over its minute.": "/vg mem 会列出在它统计的一分钟内产生垃圾最多的 Vanguard 处理程序。"
 }
