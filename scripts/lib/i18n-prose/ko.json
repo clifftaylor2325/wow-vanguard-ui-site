@@ -1474,5 +1474,15 @@
  "Herb pouch": "약초 주머니",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "WoW Forever에서 통합 가방을 구역으로 나눠 쓸 때, 가방을 어떻게 열든 약초 주머니 카드가 있고, 가방을 닫으면 주머니도 함께 닫혀 빈 주머니 창이 남지 않습니다.",
  "Herb pouch button": "약초 주머니 버튼",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "가방 바의 약초 주머니를 클릭하면 주머니 카드가 든 가방 전체가 열리고 닫힙니다. 전투 중에는 버튼이 게임 기본 동작을 따르고, 전투가 끝나면 가방이 맞춰집니다."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "가방 바의 약초 주머니를 클릭하면 주머니 카드가 든 가방 전체가 열리고 닫힙니다. 전투 중에는 버튼이 게임 기본 동작을 따르고, 전투가 끝나면 가방이 맞춰집니다.",
+ "Common problems": "자주 겪는 문제",
+ "What's this?": "이게 뭐죠?",
+ "Recent changes": "최근 변경",
+ "Raid ready list": "공격대 준비 목록",
+ "Groups that fit you": "나에게 맞는 파티",
+ "{ui:General} has a {ui:Common problems} tab: fifteen everyday problems, each pointing to the setting that fixes it. A click opens the right page with that setting marked, /vg fix opens the tab, and setup's last step points to it.": "{ui:General}에 {ui:Common problems} 탭이 생겼습니다. 흔히 겪는 문제 열다섯 가지와 각 문제를 해결하는 설정을 알려 줍니다. 클릭하면 그 설정이 표시된 페이지가 열리고, /vg fix로 탭을 열 수 있으며, 설정 마법사의 마지막 단계에서도 이 탭을 안내합니다.",
+ "Point at any part of the screen to see what it is and which part of Vanguard draws it; a click opens its settings, a right-click unlocks the frames, and Escape or a fight ends it. Start it under {ui:General} → {ui:Layout}, with /vg what, or with a key you bind.": "화면의 아무 부분이나 가리키면 그것이 무엇이고 Vanguard의 어느 부분이 그리는지 보여 줍니다. 클릭하면 그 설정이 열리고, 우클릭하면 프레임 잠금이 풀리며, Esc를 누르거나 전투가 시작되면 끝납니다. {ui:General} → {ui:Layout}에서, /vg what으로, 또는 지정한 키로 시작하세요.",
+ "The {ui:Profiles} page lists the settings you changed, newest first, each with {ui:Undo}, and {ui:Back to here} returns the profile to an earlier point. /vg changes lists them too.": "{ui:Profiles} 페이지에 내가 바꾼 설정이 최신순으로 나열되고 각각 {ui:Undo}가 있으며, {ui:Back to here}로 프로필을 이전 시점으로 되돌릴 수 있습니다. /vg changes도 목록을 보여 줍니다.",
+ "In a raid the {ui:Instance prep} card also lists a missing flask or elixir and a missing food buff, shows your fire resistance in Molten Core and Onyxia's Lair, and names a missing Onyxia Scale Cloak at Blackwing Lair. {ui:Raid list in a raid} switches it off.": "공격대에서는 {ui:Instance prep} 카드가 빠진 영약이나 비약, 빠진 음식 버프도 알려 주고, 화산 심장부와 오닉시아의 둥지에서는 화염 저항력을 보여 주며, 검은날개 둥지에서는 빠진 오닉시아 비늘 망토를 알려 줍니다. {ui:Raid list in a raid}으로 끌 수 있습니다.",
+ "On WoW Forever the group board puts the posts that fit your level and role at the top, the dungeons you hold quests for first, with an accent bar and a tooltip that says why. {ui:Chime when a post fits you}, off at first, plays a sound and shows a toast for each new post that fits.": "WoW Forever에서는 파티 게시판이 내 레벨과 역할에 맞는 글을 맨 위에 올리고, 퀘스트가 있는 던전을 먼저 보여 주며, 강조 막대와 이유를 알려 주는 툴팁을 붙입니다. {ui:Chime when a post fits you}은 처음에는 꺼져 있으며, 켜면 맞는 새 글마다 소리를 내고 알림을 표시합니다."
 }

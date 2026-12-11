@@ -666,10 +666,20 @@ RELEASE_NOTES["v1.0.1"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.1.0"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "Common problems", text: "{ui:General} has a {ui:Common problems} tab: fifteen everyday problems, each pointing to the setting that fixes it. A click opens the right page with that setting marked, /vg fix opens the tab, and setup's last step points to it.", from: [951] },
+      { label: "What's this?", text: "Point at any part of the screen to see what it is and which part of Vanguard draws it; a click opens its settings, a right-click unlocks the frames, and Escape or a fight ends it. Start it under {ui:General} → {ui:Layout}, with /vg what, or with a key you bind.", from: [958] },
+      { label: "Recent changes", text: "The {ui:Profiles} page lists the settings you changed, newest first, each with {ui:Undo}, and {ui:Back to here} returns the profile to an earlier point. /vg changes lists them too.", from: [958] },
+      { label: "Raid ready list", text: "In a raid the {ui:Instance prep} card also lists a missing flask or elixir and a missing food buff, shows your fire resistance in Molten Core and Onyxia's Lair, and names a missing Onyxia Scale Cloak at Blackwing Lair. {ui:Raid list in a raid} switches it off.", from: [951] },
+      { label: "Groups that fit you", text: "On WoW Forever the group board puts the posts that fit your level and role at the top, the dungeons you hold quests for first, with an accent bar and a tooltip that says why. {ui:Chime when a post fits you}, off at first, plays a sound and shows a toast for each new post that fits.", from: [958] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.0.1 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.1.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.0.1",
+  after: "v1.1.0",
   groups: [],
 };

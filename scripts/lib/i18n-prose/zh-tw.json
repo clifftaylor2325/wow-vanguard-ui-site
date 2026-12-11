@@ -1474,5 +1474,15 @@
  "Herb pouch": "草藥袋",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "在 WoW Forever 中，合併背包分區顯示時，無論怎樣開啟背包，草藥袋的卡片都在，關閉背包時草藥袋也一起關閉，不會留下空的草藥袋視窗。",
  "Herb pouch button": "草藥袋按鈕",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "點擊背包列上的草藥袋會開啟和關閉整個背包，其中包含草藥袋的卡片；戰鬥中該按鈕維持遊戲原樣，戰鬥結束後背包隨之更新。"
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "點擊背包列上的草藥袋會開啟和關閉整個背包，其中包含草藥袋的卡片；戰鬥中該按鈕維持遊戲原樣，戰鬥結束後背包隨之更新。",
+ "Common problems": "常見問題",
+ "What's this?": "這是什麼？",
+ "Recent changes": "最近變更",
+ "Raid ready list": "團隊準備清單",
+ "Groups that fit you": "適合你的隊伍",
+ "{ui:General} has a {ui:Common problems} tab: fifteen everyday problems, each pointing to the setting that fixes it. A click opens the right page with that setting marked, /vg fix opens the tab, and setup's last step points to it.": "{ui:General}新增{ui:Common problems}分頁：列出十五個日常問題，每個都指向能解決它的設定。點擊即可開啟對應頁面並標出該設定，/vg fix 可開啟此分頁，設定精靈的最後一步也會指向它。",
+ "Point at any part of the screen to see what it is and which part of Vanguard draws it; a click opens its settings, a right-click unlocks the frames, and Escape or a fight ends it. Start it under {ui:General} → {ui:Layout}, with /vg what, or with a key you bind.": "指向畫面上的任何部分，即可看到它是什麼、由 Vanguard 的哪個部分繪製；點擊開啟它的設定，右鍵點擊解鎖框架，按 Esc 或進入戰鬥即結束。可在{ui:General}→{ui:Layout}中啟動，也可用 /vg what 或你綁定的按鍵。",
+ "The {ui:Profiles} page lists the settings you changed, newest first, each with {ui:Undo}, and {ui:Back to here} returns the profile to an earlier point. /vg changes lists them too.": "{ui:Profiles}頁面依新到舊列出你變更過的設定，每項都有{ui:Undo}，{ui:Back to here}可把設定檔還原到較早的某個時間點。/vg changes 也會列出它們。",
+ "In a raid the {ui:Instance prep} card also lists a missing flask or elixir and a missing food buff, shows your fire resistance in Molten Core and Onyxia's Lair, and names a missing Onyxia Scale Cloak at Blackwing Lair. {ui:Raid list in a raid} switches it off.": "在團隊中，{ui:Instance prep}卡片還會列出缺少的精煉藥劑或藥劑以及缺少的食物增益，在熔火之心和奧妮克希亞的巢穴顯示你的火焰抗性，並在黑翼之巢指出缺少的奧妮克希亞鱗片披風。{ui:Raid list in a raid}可將其關閉。",
+ "On WoW Forever the group board puts the posts that fit your level and role at the top, the dungeons you hold quests for first, with an accent bar and a tooltip that says why. {ui:Chime when a post fits you}, off at first, plays a sound and shows a toast for each new post that fits.": "在 WoW Forever 中，組隊公告板會把適合你等級和職責的貼文放在最上面，你有任務的地城排在最前，並附上強調色條和說明原因的浮動提示。{ui:Chime when a post fits you}預設關閉，開啟後每有一則適合你的新貼文就會播放音效並顯示通知。"
 }
