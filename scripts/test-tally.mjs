@@ -25,12 +25,12 @@ function issuePage(repo, page) {
   return JSON.parse(out.toString());
 }
 
-// Every test-mode issue's body (pull requests left out).
+// Every test-mode issue's body (pull requests left out, and issues a maintainer closed as not planned, such as spam).
 function allBodies(repo) {
   const bodies = [];
   for (let page = 1; ; page++) {
     const issues = issuePage(repo, page);
-    for (const issue of issues) if (!issue.pull_request) bodies.push(String(issue.body ?? ""));
+    for (const issue of issues) if (!issue.pull_request && issue.state_reason !== "not_planned") bodies.push(String(issue.body ?? ""));
     if (issues.length < PAGE) return bodies;
   }
 }

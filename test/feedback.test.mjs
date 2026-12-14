@@ -986,10 +986,17 @@ test("a Test mode block reads as its build, client, steps, problems and self-tes
 test("a Test mode block is read only by its shapes, with every list and text capped", () => {
   const many = Array.from({ length: 300 }, (_, i) => `1.${i}  seen=1  problems=1  why=${"x".repeat(500)}`).join("\n");
   const t = parseTestMode(`${TESTMODE_START}\nBuild <b>evil</b> · x\n${many}\nselftest  views=abc\n7.2  seen=9999999999999`);
-  assert.equal(t.version, "", "a build line of another shape is skipped");
+  assert.equal(t.version, "bevilb", "a version keeps only letters, digits and . @ - _");
   assert.equal(t.steps.length, TESTMODE_CAPS.steps);
   assert.equal(t.steps[0].why.length, TESTMODE_CAPS.text);
   assert.equal(t.selftest.views, 0, "a value that isn't a plain number counts as 0");
+  const quoted = TESTMODE.split("\n").map((l) => `> ${l}`).join("\n");
+  assert.equal(hasTestMode(quoted), true, "a block pasted as a quote");
+  assert.deepEqual(parseTestMode(quoted).steps.map((s) => s.id), ["7.2", "6.6", "9.2", "1.4"]);
+  assert.equal(hasTestMode(`[20:01] ${TESTMODE_START}`), false, "the first line must be on a line of its own");
+  const dev = parseTestMode(`${TESTMODE_START}\nBuild @project-version@ · ${"x".repeat(80)}`);
+  assert.deepEqual([dev.version, dev.client.length], ["@project-version@", 60], "a version that isn't a number and a long client are still read");
+  assert.equal(parseTestMode(`${TESTMODE_START}\nBuild 1.0-->x<b> · c`).version, "1.0--xb", "nothing that could end the issue's marker comment");
 });
 
 test("Test mode results are a third kind: the block is required, and it must be the whole block", () => {

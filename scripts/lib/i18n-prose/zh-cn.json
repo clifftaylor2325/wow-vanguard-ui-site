@@ -1482,5 +1482,6 @@
  "Test mode results for v{version}": "v{version}的测试模式结果",
  "Choose what you would like to send.": "请选择你要发送的内容。",
  "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "请粘贴“复制我的结果”给出的整段文字，从第一行（### Vanguard test mode v1 ###）开始。",
- "The pasted results": "粘贴的结果"
+ "The pasted results": "粘贴的结果",
+ "The reference ({ref} above) is filled in when you send.": "参考编号（上方的{ref}）会在发送时填入。"
 }

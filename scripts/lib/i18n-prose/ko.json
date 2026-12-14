@@ -1482,5 +1482,6 @@
  "Test mode results for v{version}": "v{version} 테스트 모드 결과",
  "Choose what you would like to send.": "보낼 내용을 고르세요.",
  "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "내 결과 복사가 주는 블록 전체를 첫 줄(### Vanguard test mode v1 ###)부터 붙여 넣으세요.",
- "The pasted results": "붙여 넣은 결과"
+ "The pasted results": "붙여 넣은 결과",
+ "The reference ({ref} above) is filled in when you send.": "참조 번호(위의 {ref})는 보낼 때 채워집니다."
 }

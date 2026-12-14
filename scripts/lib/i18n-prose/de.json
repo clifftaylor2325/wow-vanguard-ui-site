@@ -1488,5 +1488,6 @@
  "Test mode results for v{version}": "Testmodus-Ergebnisse für v{version}",
  "Choose what you would like to send.": "Wähle, was du senden möchtest.",
  "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Füge den ganzen Block ein, den „Meine Ergebnisse kopieren“ gibt, ab seiner ersten Zeile (### Vanguard test mode v1 ###).",
- "The pasted results": "Die eingefügten Ergebnisse"
+ "The pasted results": "Die eingefügten Ergebnisse",
+ "The reference ({ref} above) is filled in when you send.": "Die Referenz (oben {ref}) wird beim Senden eingetragen."
 }

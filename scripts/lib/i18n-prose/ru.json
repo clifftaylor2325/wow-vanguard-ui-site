@@ -1500,5 +1500,6 @@
  "Test mode results for v{version}": "Результаты тестового режима для v{version}",
  "Choose what you would like to send.": "Выберите, что вы хотите отправить.",
  "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Вставьте весь блок, который даёт «Скопировать мои результаты», начиная с первой строки (### Vanguard test mode v1 ###).",
- "The pasted results": "Вставленные результаты"
+ "The pasted results": "Вставленные результаты",
+ "The reference ({ref} above) is filled in when you send.": "Номер ({ref} выше) подставляется при отправке."
 }

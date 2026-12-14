@@ -1494,5 +1494,6 @@
  "Test mode results for v{version}": "Resultados do modo de teste da v{version}",
  "Choose what you would like to send.": "Escolha o que você quer enviar.",
  "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Cole o bloco inteiro que Copiar meus resultados dá, a partir da primeira linha (### Vanguard test mode v1 ###).",
- "The pasted results": "Os resultados colados"
+ "The pasted results": "Os resultados colados",
+ "The reference ({ref} above) is filled in when you send.": "A referência ({ref} acima) é preenchida quando você envia."
 }

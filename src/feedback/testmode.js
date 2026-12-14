@@ -9,16 +9,19 @@ export const TESTMODE_START = "### Vanguard test mode v1 ###";
 // The most steps, readings and self-test lines read from one block, and the longest "why" or self-test line kept.
 export const TESTMODE_CAPS = { steps: 200, readings: 20, selftest: 20, text: 200 };
 
-// Whether the text holds a Test mode block.
-export function hasTestMode(text) {
-  return String(text ?? "").includes(TESTMODE_START);
-}
+// A line as the block wrote it: trimmed, without a quote's "> " in front (a block pasted as a forum or Discord quote).
+const plainLine = (line) => line.trim().replace(/^>\s?/, "").trim();
 
-// The block's lines after its first, each trimmed, or null when the text holds no block.
+// The block's lines after its first, or null when the text holds no block.
 function blockLines(text) {
-  const lines = String(text ?? "").replace(/\r\n?/g, "\n").split("\n").map((l) => l.trim());
+  const lines = String(text ?? "").replace(/\r\n?/g, "\n").split("\n").map(plainLine);
   const start = lines.findIndex((l) => l === TESTMODE_START);
   return start < 0 ? null : lines.slice(start + 1);
+}
+
+// Whether the text holds a Test mode block: its first line on a line of its own.
+export function hasTestMode(text) {
+  return blockLines(text) !== null;
 }
 
 // A number field's value, or 0 when it isn't a plain whole number.
@@ -46,7 +49,7 @@ function stepOf(id, tail) {
 // Reads one line into the result: the build line, the steps-seen line, a step, a reading or a self-test line.
 function readLine(out, line) {
   let m;
-  if ((m = line.match(/^Build (\d[\w.-]{0,31}) · (.{1,60})$/))) [out.version, out.client] = [m[1], m[2]];
+  if ((m = line.match(/^Build (\S{1,32}) · (.+)$/))) [out.version, out.client] = [m[1].replace(/[^\w.@-]/g, ""), m[2].slice(0, 60)];
   else if ((m = line.match(/^(\d{1,4}) of (\d{1,4}) watched steps seen on this build\.$/))) [out.seen, out.watched] = [Number(m[1]), Number(m[2])];
   else if ((m = line.match(/^(\d{1,3}(?:\.\d{1,5}){1,3}[a-z]?) {2}(.*)$/)) && out.steps.length < TESTMODE_CAPS.steps) out.steps.push(stepOf(m[1], m[2]));
   else if ((m = line.match(/^reading (city|fight|raid) {2}/)) && out.readings.length < TESTMODE_CAPS.readings) out.readings.push(m[1]);

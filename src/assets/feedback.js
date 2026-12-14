@@ -107,16 +107,17 @@ function fillFrom(box) {
   say(filled, tr("Filled in from what you pasted. Check the fields, then Preview."));
 }
 
-// Test mode's Copy my results block pasted into the paste box or the report box, where the page offers Test mode:
+// Test mode's Copy my results block pasted into the paste box or the report box, where the page shows Test mode (a
+// choice tagged Next release counts only while the reader shows what's coming):
 // the kind becomes Test mode, the block goes in its box and an empty summary names the build. The box it came from
 // is emptied.
 function fillTestMode(box) {
   const radio = form.querySelector("input[name=kind][value=testmode]");
-  if (!radio) return;
+  if (!radio || !radio.getClientRects().length) return;
   radio.checked = true;
   showKind();
   el("results").value = box.value.trim();
-  const version = parseTestMode(box.value).version;
+  const version = parseTestMode(box.value)?.version;
   if (!el("title").value.trim()) el("title").value = version ? tr("Test mode results for v{version}", { version }) : tr("Test mode results");
   box.value = "";
   showErrors({});
@@ -192,7 +193,10 @@ async function onPreview(e) {
   $("#fb-preview-labels").textContent = issue.labels.join(", ");
   $("#fb-preview-body").textContent = issue.body;
   const kept = f.contact ? `${tr("Your contact details are not in the report: they're kept privately for 90 days.")} ` : "";
-  $("#fb-preview-note").textContent = kept + tr("The reference ({ref} above) is filled in when you send. If this matches a bug that's already been reported, your notes are added to that report instead.", { ref: PLACEHOLDER_REF });
+  const note = f.kind === "bug"
+    ? tr("The reference ({ref} above) is filled in when you send. If this matches a bug that's already been reported, your notes are added to that report instead.", { ref: PLACEHOLDER_REF })
+    : tr("The reference ({ref} above) is filled in when you send.", { ref: PLACEHOLDER_REF });
+  $("#fb-preview-note").textContent = kept + note;
   say(sendError, "");
   step("preview");
   await showTurnstile();
