@@ -74,8 +74,9 @@ function pageTitles(ref) {
   const titles = new Set();
   for (const f of files) {
     const lua = show(ref, f);
-    // A table column ({ key, title, ..., width, ... }, the auction tables) isn't a page.
-    for (const m of lua.matchAll(/\{\s*key\s*=\s*[^,]+,\s*title\s*=\s*"([^"]+)"(?![^{}]*\bwidth\s*=)/g)) titles.add(m[1]);
+    // A page carries its rows; a table column ({ key, title, ..., width }, the auction tables) or a notice
+    // ({ key, title, text, link }, Safe try's) has the same first fields and isn't one.
+    for (const m of lua.matchAll(/\{\s*key\s*=\s*[^,]+,\s*title\s*=\s*"([^"]+)"(?=[^{}]*\brows\s*=)/g)) titles.add(m[1]);
     for (const m of lua.matchAll(/AddPage\(\{[\s\S]*?title\s*=\s*"([^"]+)"/g)) titles.add(m[1]);
   }
   return [...titles];

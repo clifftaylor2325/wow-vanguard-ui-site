@@ -472,10 +472,12 @@ function areaOptions(model, loc) {
     return [title, mods];
   });
   const rest = listed.filter((m) => !used.has(m.key));
+  // Looked up even when every module has an area, so its translations stay checked for the next module that lands without one.
+  const otherTitle = loc.p("Other modules");
   if (rest.length) groups.push(["Other modules", rest]);
   const opt = (value, label, english) => `<option value="${esc(value)}" data-en="${esc(english)}">${esc(label)}</option>`;
   return [`<option value="">${loc.p("Choose one")}</option>`,
-    ...groups.filter(([, mods]) => mods.length).map(([title, mods]) => `<optgroup label="${esc(title === "Other modules" ? loc.p(title) : loc.t(`area.${title}`))}">${mods.map((m) => opt(m.key, loc.addon(m.name), m.name)).join("")}</optgroup>`),
+    ...groups.filter(([, mods]) => mods.length).map(([title, mods]) => `<optgroup label="${esc(title === "Other modules" ? otherTitle : loc.t(`area.${title}`))}">${mods.map((m) => opt(m.key, loc.addon(m.name), m.name)).join("")}</optgroup>`),
     `<optgroup label="${esc(loc.p("Something else"))}">${FALLBACK_AREAS.map(([v, l]) => opt(v, loc.p(l), l)).join("")}</optgroup>`].join("\n");
 }
 
