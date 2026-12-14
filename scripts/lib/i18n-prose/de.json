@@ -630,7 +630,6 @@
  "{label} is required.": "Das Feld „{label}“ ist erforderlich.",
  "{label} needs at least {min} characters.": "Das Feld „{label}“ braucht mindestens {min} Zeichen.",
  "{label} can be at most {max} characters (it has {length}).": "Das Feld „{label}“ darf höchstens {max} Zeichen haben (es sind {length}).",
- "Choose Report a bug or Request a feature.": "Wähle „Fehler melden“ oder „Funktion wünschen“.",
  "Paste your report, or tick the box to say you couldn't get one.": "Füge deinen Bericht ein oder setze das Häkchen, wenn du keinen bekommen konntest.",
  "Choose the part of Vanguard it's about.": "Wähle den Teil von Vanguard, um den es geht.",
  "Please tick this to say you understand where the report goes.": "Bitte setze hier ein Häkchen, um zu bestätigen, dass du verstehst, wohin der Bericht geht.",
@@ -1532,5 +1531,15 @@
  "Every setting you change goes on a list, wherever you change it: the options window, a /vg command, setup or an import.": "Jede Einstellung, die du änderst, kommt auf eine Liste, egal wo du sie änderst: im Optionsfenster, mit einem /vg-Befehl, in der Einrichtung oder bei einem Import.",
  "{ui:Undo} puts one setting back, and {ui:Back to here} undoes that line and every change after it; /vg changes lists them all.": "{ui:Undo} setzt eine Einstellung zurück, und {ui:Back to here} macht diese Zeile und jede spätere Änderung rückgängig; /vg changes listet sie alle.",
  "{ui:Take a postcard} takes the UI out of the shot for a moment and lays a slim caption with your name, level, class, zone and the date along the bottom.": "{ui:Take a postcard} nimmt die Oberfläche kurz aus dem Bild und legt eine schmale Bildunterschrift mit deinem Namen, deiner Stufe, Klasse, Zone und dem Datum an den unteren Rand.",
- "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} behält deine Oberfläche, leert aber den Chat, dein Gold und die Namen auf Einheitenrahmen und Schlachtzugskacheln, und alles kehrt sofort zurück, wenn ein Kampf beginnt."
+ "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} behält deine Oberfläche, leert aber den Chat, dein Gold und die Namen auf Einheitenrahmen und Schlachtzugskacheln, und alles kehrt sofort zurück, wenn ein Kampf beginnt.",
+ "Test mode's results go here too.": "Die Ergebnisse des Testmodus gehören auch hierher.",
+ "Send Test mode results": "Testmodus-Ergebnisse senden",
+ "Test mode results": "Testmodus-Ergebnisse",
+ "Paste your Test mode results": "Füge deine Testmodus-Ergebnisse ein",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "Öffne im Spiel die Optionen von Vanguard, gehe zu <strong>{feedback}</strong> → <strong>{tab}</strong>, drücke <strong>{button}</strong> und füge den Block hier ein.",
+ "Test mode results for v{version}": "Testmodus-Ergebnisse für v{version}",
+ "Choose what you would like to send.": "Wähle, was du senden möchtest.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Füge den ganzen Block ein, den „Meine Ergebnisse kopieren“ gibt, ab seiner ersten Zeile (### Vanguard test mode v1 ###).",
+ "The pasted results": "Die eingefügten Ergebnisse",
+ "The reference ({ref} above) is filled in when you send.": "Die Referenz (oben {ref}) wird beim Senden eingetragen."
 }

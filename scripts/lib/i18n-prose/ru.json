@@ -640,7 +640,6 @@
  "{label} is required.": "Поле «{label}» обязательно.",
  "{label} needs at least {min} characters.": "В поле «{label}» должно быть не меньше {min} символов.",
  "{label} can be at most {max} characters (it has {length}).": "В поле «{label}» может быть не больше {max} символов (сейчас {length}).",
- "Choose Report a bug or Request a feature.": "Выберите «Сообщить об ошибке» или «Предложить функцию».",
  "Paste your report, or tick the box to say you couldn't get one.": "Вставьте отчёт или отметьте, что получить его не удалось.",
  "Choose the part of Vanguard it's about.": "Выберите часть Vanguard, о которой идёт речь.",
  "Please tick this to say you understand where the report goes.": "Отметьте это, чтобы подтвердить, что вы понимаете, куда попадает отчёт.",
@@ -1544,5 +1543,15 @@
  "Every setting you change goes on a list, wherever you change it: the options window, a /vg command, setup or an import.": "Каждая изменённая настройка попадает в список, где бы вы её ни меняли: в окне настроек, командой /vg, при начальной настройке или импорте.",
  "{ui:Undo} puts one setting back, and {ui:Back to here} undoes that line and every change after it; /vg changes lists them all.": "{ui:Undo} возвращает одну настройку, а {ui:Back to here} отменяет эту строку и все изменения после неё; /vg changes показывает их все.",
  "{ui:Take a postcard} takes the UI out of the shot for a moment and lays a slim caption with your name, level, class, zone and the date along the bottom.": "{ui:Take a postcard} на миг убирает интерфейс из кадра и кладёт внизу тонкую подпись с вашим именем, уровнем, классом, зоной и датой.",
- "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} оставляет интерфейс, но очищает чат, ваше золото и имена на рамках юнитов и плитках рейда, и всё сразу возвращается, когда начинается бой."
+ "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} оставляет интерфейс, но очищает чат, ваше золото и имена на рамках юнитов и плитках рейда, и всё сразу возвращается, когда начинается бой.",
+ "Test mode's results go here too.": "Результаты тестового режима тоже вставляются сюда.",
+ "Send Test mode results": "Отправить результаты тестового режима",
+ "Test mode results": "Результаты тестового режима",
+ "Paste your Test mode results": "Вставьте результаты тестового режима",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "В игре откройте настройки Vanguard, перейдите в <strong>{feedback}</strong> → <strong>{tab}</strong>, нажмите <strong>{button}</strong> и вставьте блок сюда.",
+ "Test mode results for v{version}": "Результаты тестового режима для v{version}",
+ "Choose what you would like to send.": "Выберите, что вы хотите отправить.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Вставьте весь блок, который даёт «Скопировать мои результаты», начиная с первой строки (### Vanguard test mode v1 ###).",
+ "The pasted results": "Вставленные результаты",
+ "The reference ({ref} above) is filled in when you send.": "Номер ({ref} выше) подставляется при отправке."
 }

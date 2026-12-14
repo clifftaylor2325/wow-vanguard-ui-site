@@ -23,7 +23,7 @@ import { pageMarkdown, llmsTxt } from "./lib/markdown.mjs";
 import { pageEntries } from "./lib/search-index.mjs";
 import { publishedLocales, siteLocale, addonTranslations, alternates, PROSE_USED, proseOf } from "./lib/i18n-site.mjs";
 
-const FEEDBACK_SHARED = ["fields.js", "sanitize.js", "report.js", "body.js", "fill.js"];
+const FEEDBACK_SHARED = ["fields.js", "sanitize.js", "report.js", "body.js", "fill.js", "testmode.js"];
 
 // The brand files shipped under /assets/: the crest picture for the header and Home, the favicons,
 // the share card, and the large crest for the Credits press section (the social preview stays in

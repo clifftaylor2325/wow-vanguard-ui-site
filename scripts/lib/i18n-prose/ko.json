@@ -625,7 +625,6 @@
  "{label} is required.": "{label} 항목은 필수입니다.",
  "{label} needs at least {min} characters.": "{label} 항목은 {min}자 이상이어야 합니다.",
  "{label} can be at most {max} characters (it has {length}).": "{label} 항목은 최대 {max}자까지 쓸 수 있습니다(현재 {length}자).",
- "Choose Report a bug or Request a feature.": "버그 보고 또는 기능 요청을 선택하세요.",
  "Paste your report, or tick the box to say you couldn't get one.": "보고서를 붙여넣거나, 받을 수 없었다면 상자에 체크하세요.",
  "Choose the part of Vanguard it's about.": "관련된 Vanguard 부분을 선택하세요.",
  "Please tick this to say you understand where the report goes.": "보고서가 어디로 가는지 이해했다면 여기에 체크하세요.",
@@ -1526,5 +1525,15 @@
  "Every setting you change goes on a list, wherever you change it: the options window, a /vg command, setup or an import.": "바꾼 설정은 어디서 바꾸든 목록에 들어갑니다: 설정 창, /vg 명령, 설정 도우미, 가져오기.",
  "{ui:Undo} puts one setting back, and {ui:Back to here} undoes that line and every change after it; /vg changes lists them all.": "{ui:Undo}은(는) 설정 하나를 되돌리고, {ui:Back to here}은(는) 그 줄과 그 뒤의 모든 변경을 되돌립니다. /vg changes로 전부 볼 수 있습니다.",
  "{ui:Take a postcard} takes the UI out of the shot for a moment and lays a slim caption with your name, level, class, zone and the date along the bottom.": "{ui:Take a postcard}은(는) 잠시 화면에서 인터페이스를 치우고 아래쪽에 이름, 레벨, 직업, 지역, 날짜가 담긴 얇은 설명을 깝니다.",
- "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot}은(는) 인터페이스는 그대로 두고 대화, 골드, 개체창과 공격대 타일의 이름을 비우며, 전투가 시작되면 모든 것이 바로 돌아옵니다."
+ "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot}은(는) 인터페이스는 그대로 두고 대화, 골드, 개체창과 공격대 타일의 이름을 비우며, 전투가 시작되면 모든 것이 바로 돌아옵니다.",
+ "Test mode's results go here too.": "테스트 모드 결과도 여기에 붙여 넣으세요.",
+ "Send Test mode results": "테스트 모드 결과 보내기",
+ "Test mode results": "테스트 모드 결과",
+ "Paste your Test mode results": "테스트 모드 결과를 붙여 넣으세요",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "게임에서 Vanguard 설정을 열고 <strong>{feedback}</strong> → <strong>{tab}</strong>(으)로 가서 <strong>{button}</strong>을(를) 누른 뒤 블록을 여기에 붙여 넣으세요.",
+ "Test mode results for v{version}": "v{version} 테스트 모드 결과",
+ "Choose what you would like to send.": "보낼 내용을 고르세요.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "내 결과 복사가 주는 블록 전체를 첫 줄(### Vanguard test mode v1 ###)부터 붙여 넣으세요.",
+ "The pasted results": "붙여 넣은 결과",
+ "The reference ({ref} above) is filled in when you send.": "참조 번호(위의 {ref})는 보낼 때 채워집니다."
 }

@@ -14,7 +14,7 @@
 //   FEEDBACK_KV        KV namespace: rate caps, fingerprint -> issue, contact details (90 days)
 //   GITHUB_API_URL     local only: a stub GitHub on this machine (scripts/github-stub.mjs)
 import { readFields, validate, REFUSED, FALLBACK_AREAS } from "../../src/feedback/fields.js";
-import { bugIssue, featureIssue, duplicateComment } from "../../src/feedback/body.js";
+import { bugIssue, featureIssue, testModeIssue, duplicateComment } from "../../src/feedback/body.js";
 import { gitHub, apiBase, GitHubError } from "./github.js";
 import { verifyTurnstile, TEST_SECRETS, TEST_SITEKEYS } from "./turnstile.js";
 import { capKeys, reserve, release } from "./ratelimit.js";
@@ -155,6 +155,11 @@ async function file(gh, env, f, areas) {
   const reference = newReference();
   if (f.kind === "feature") {
     const issue = featureIssue(f, areas.get(f.area), reference);
+    const made = await gh.createIssue(issue.title, issue.body, issue.labels);
+    return { reference, duplicate: false, issueNumber: made.number, created: true };
+  }
+  if (f.kind === "testmode") {
+    const issue = testModeIssue(f, reference);
     const made = await gh.createIssue(issue.title, issue.body, issue.labels);
     return { reference, duplicate: false, issueNumber: made.number, created: true };
   }

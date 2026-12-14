@@ -1,10 +1,11 @@
-// The /feedback/ form: switch between bug and feature, check the fields, show
+// The /feedback/ form: switch between bug, feature and Test mode results, check the fields, show
 // the exact report (built by the same code the Pages Function uses), run the
 // Turnstile check, send it to POST /api/feedback, and show the reference.
 // Nothing the player typed is cleared until a report is sent.
 import { english, readFields, validate } from "./feedback/fields.js";
-import { bugIssue, featureIssue } from "./feedback/body.js";
+import { bugIssue, featureIssue, testModeIssue } from "./feedback/body.js";
 import { parseFeedback } from "./feedback/fill.js";
+import { hasTestMode, parseTestMode } from "./feedback/testmode.js";
 
 const PLACEHOLDER_REF = "VG-??????";
 const TURNSTILE_JS = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
@@ -27,10 +28,10 @@ const MESSAGES = JSON.parse(($("#fb-messages") || {}).textContent || "{}");
 // A message in the page's language, its {slots} filled and its numbers written as the language writes them.
 const tr = (text, values) => english(MESSAGES[text] ?? text, values, document.documentElement.lang || "en-US");
 
-// The chosen kind: "bug" or "feature".
 // A form control by name (form.title would be the form's own title attribute).
 const el = (name) => form.elements.namedItem(name);
 
+// The chosen kind: "bug", "feature" or "testmode".
 const kind = () => (form.querySelector("input[name=kind]:checked") || {}).value || "";
 
 // Every allowed "Part of Vanguard" value, and the label of one.
@@ -51,7 +52,7 @@ function values() {
   return data;
 }
 
-// Shows the bug or feature fields (the other set is disabled, so it isn't sent or checked).
+// Shows the chosen kind's fields (the other sets are disabled, so they aren't sent or checked).
 function showKind() {
   for (const group of form.querySelectorAll("[data-kind]")) {
     const on = group.getAttribute("data-kind") === kind();
@@ -92,6 +93,7 @@ const FILLED = ["title", "did", "expected", "happened", "want", "why", "report"]
 // it is one the form offers. The paste box is emptied; the report box keeps
 // only the /vg report. Text pasted that holds no block is left alone.
 function fillFrom(box) {
+  if (hasTestMode(box.value)) return fillTestMode(box);
   const parsed = parseFeedback(box.value);
   if (!parsed) return;
   if (parsed.kind) {
@@ -105,6 +107,23 @@ function fillFrom(box) {
   say(filled, tr("Filled in from what you pasted. Check the fields, then Preview."));
 }
 
+// Test mode's Copy my results block pasted into the paste box or the report box, where the page shows Test mode (a
+// choice tagged Next release counts only while the reader shows what's coming):
+// the kind becomes Test mode, the block goes in its box and an empty summary names the build. The box it came from
+// is emptied.
+function fillTestMode(box) {
+  const radio = form.querySelector("input[name=kind][value=testmode]");
+  if (!radio || !radio.getClientRects().length) return;
+  radio.checked = true;
+  showKind();
+  el("results").value = box.value.trim();
+  const version = parseTestMode(box.value)?.version;
+  if (!el("title").value.trim()) el("title").value = version ? tr("Test mode results for v{version}", { version }) : tr("Test mode results");
+  box.value = "";
+  showErrors({});
+  say(filled, tr("Filled in from what you pasted. Check the fields, then Preview."));
+}
+
 // A notice line in an alert box (empty text hides it).
 function say(box, text, tone) {
   box.textContent = text;
@@ -114,6 +133,7 @@ function say(box, text, tone) {
 
 // The issue the Function would file for these fields (with a placeholder reference).
 async function issueFor(f) {
+  if (f.kind === "testmode") return testModeIssue(f, PLACEHOLDER_REF);
   return f.kind === "bug" ? bugIssue(f, PLACEHOLDER_REF) : featureIssue(f, areaLabel(f.area), PLACEHOLDER_REF);
 }
 
@@ -173,7 +193,10 @@ async function onPreview(e) {
   $("#fb-preview-labels").textContent = issue.labels.join(", ");
   $("#fb-preview-body").textContent = issue.body;
   const kept = f.contact ? `${tr("Your contact details are not in the report: they're kept privately for 90 days.")} ` : "";
-  $("#fb-preview-note").textContent = kept + tr("The reference ({ref} above) is filled in when you send. If this matches a bug that's already been reported, your notes are added to that report instead.", { ref: PLACEHOLDER_REF });
+  const note = f.kind === "bug"
+    ? tr("The reference ({ref} above) is filled in when you send. If this matches a bug that's already been reported, your notes are added to that report instead.", { ref: PLACEHOLDER_REF })
+    : tr("The reference ({ref} above) is filled in when you send.", { ref: PLACEHOLDER_REF });
+  $("#fb-preview-note").textContent = kept + note;
   say(sendError, "");
   step("preview");
   await showTurnstile();

@@ -625,7 +625,6 @@
  "{label} is required.": "{label}为必填项。",
  "{label} needs at least {min} characters.": "{label}至少需要 {min} 个字符。",
  "{label} can be at most {max} characters (it has {length}).": "{label}最多 {max} 个字符（当前 {length} 个）。",
- "Choose Report a bug or Request a feature.": "请选择“报告错误”或“请求功能”。",
  "Paste your report, or tick the box to say you couldn't get one.": "请粘贴你的报告，或勾选方框表示你无法获取报告。",
  "Choose the part of Vanguard it's about.": "请选择相关的 Vanguard 部分。",
  "Please tick this to say you understand where the report goes.": "请勾选此项，表示你了解报告的去向。",
@@ -1526,5 +1525,15 @@
  "Every setting you change goes on a list, wherever you change it: the options window, a /vg command, setup or an import.": "你改的每项设置都会进入一个列表，无论在哪里改：选项窗口、/vg 命令、设置向导或导入。",
  "{ui:Undo} puts one setting back, and {ui:Back to here} undoes that line and every change after it; /vg changes lists them all.": "{ui:Undo} 恢复一项设置，{ui:Back to here} 撤销那一行及其后的每项更改；/vg changes 列出全部。",
  "{ui:Take a postcard} takes the UI out of the shot for a moment and lays a slim caption with your name, level, class, zone and the date along the bottom.": "{ui:Take a postcard} 会暂时把界面移出画面，并在底部放一条细字说明，写着你的名字、等级、职业、区域和日期。",
- "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} 保留你的界面，但清空聊天、你的金币以及单位框体和团队方块上的名字，战斗一开始一切立即恢复。"
+ "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} 保留你的界面，但清空聊天、你的金币以及单位框体和团队方块上的名字，战斗一开始一切立即恢复。",
+ "Test mode's results go here too.": "测试模式的结果也粘贴在这里。",
+ "Send Test mode results": "发送测试模式结果",
+ "Test mode results": "测试模式结果",
+ "Paste your Test mode results": "粘贴你的测试模式结果",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "在游戏中打开Vanguard的设置，进入<strong>{feedback}</strong> → <strong>{tab}</strong>，按<strong>{button}</strong>，然后把文字块粘贴到这里。",
+ "Test mode results for v{version}": "v{version}的测试模式结果",
+ "Choose what you would like to send.": "请选择你要发送的内容。",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "请粘贴“复制我的结果”给出的整段文字，从第一行（### Vanguard test mode v1 ###）开始。",
+ "The pasted results": "粘贴的结果",
+ "The reference ({ref} above) is filled in when you send.": "参考编号（上方的{ref}）会在发送时填入。"
 }

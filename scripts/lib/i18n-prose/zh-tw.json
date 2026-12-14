@@ -625,7 +625,6 @@
  "{label} is required.": "{label}為必填。",
  "{label} needs at least {min} characters.": "{label}至少需要 {min} 個字元。",
  "{label} can be at most {max} characters (it has {length}).": "{label}最多 {max} 個字元（目前 {length} 個）。",
- "Choose Report a bug or Request a feature.": "請選擇「回報錯誤」或「提出功能建議」。",
  "Paste your report, or tick the box to say you couldn't get one.": "請貼上你的報告，或勾選方框表示你無法取得報告。",
  "Choose the part of Vanguard it's about.": "請選擇相關的 Vanguard 部分。",
  "Please tick this to say you understand where the report goes.": "請勾選此項，表示你了解報告的去向。",
@@ -1526,5 +1525,15 @@
  "Every setting you change goes on a list, wherever you change it: the options window, a /vg command, setup or an import.": "你改的每項設定都會進入一個清單，無論在哪裡改：選項視窗、/vg 指令、設定精靈或匯入。",
  "{ui:Undo} puts one setting back, and {ui:Back to here} undoes that line and every change after it; /vg changes lists them all.": "{ui:Undo} 還原一項設定，{ui:Back to here} 復原那一行及其後的每項變更；/vg changes 列出全部。",
  "{ui:Take a postcard} takes the UI out of the shot for a moment and lays a slim caption with your name, level, class, zone and the date along the bottom.": "{ui:Take a postcard} 會暫時把介面移出畫面，並在底部放一條細字說明，寫著你的名字、等級、職業、區域和日期。",
- "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} 保留你的介面，但清空聊天、你的金幣以及單位框架和團隊方塊上的名字，戰鬥一開始一切立即恢復。"
+ "{ui:Clean UI shot} keeps your UI but blanks the chat, your gold and the names on unit frames and raid tiles, and everything comes back at once when a fight starts.": "{ui:Clean UI shot} 保留你的介面，但清空聊天、你的金幣以及單位框架和團隊方塊上的名字，戰鬥一開始一切立即恢復。",
+ "Test mode's results go here too.": "測試模式的結果也貼在這裡。",
+ "Send Test mode results": "傳送測試模式結果",
+ "Test mode results": "測試模式結果",
+ "Paste your Test mode results": "貼上你的測試模式結果",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "在遊戲中開啟Vanguard的設定，進入<strong>{feedback}</strong> → <strong>{tab}</strong>，按<strong>{button}</strong>，然後把文字區塊貼到這裡。",
+ "Test mode results for v{version}": "v{version}的測試模式結果",
+ "Choose what you would like to send.": "請選擇你要傳送的內容。",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "請貼上「複製我的結果」給出的整段文字，從第一行（### Vanguard test mode v1 ###）開始。",
+ "The pasted results": "貼上的結果",
+ "The reference ({ref} above) is filled in when you send.": "參考編號（上方的{ref}）會在傳送時填入。"
 }
