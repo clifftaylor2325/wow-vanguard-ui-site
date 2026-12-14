@@ -7,8 +7,9 @@
 // are never part of any of this.
 import { titleLine, inline, cell, block, fence } from "./sanitize.js";
 import { parseReport, fingerprint } from "./report.js";
+import { parseTestMode, problemSteps } from "./testmode.js";
 
-export const LABELS = { bug: ["bug", "from-site"], feature: ["feature-request", "from-site"] };
+export const LABELS = { bug: ["bug", "from-site"], feature: ["feature-request", "from-site"], testmode: ["test-mode", "from-site"] };
 
 // The lines that carry a report's own reference: shown, so a maintainer can
 // search for it, and hidden, for tools. Each report (a new issue, or a
@@ -115,4 +116,43 @@ export function duplicateComment(f, env, fp, reference) {
     refLine(reference),
     `<!-- fui-feedback v1 kind=duplicate fp=${fp} src=site -->`,
   ].join("\n");
+}
+
+// Test mode's summary table: the build, the client, how many watched steps were seen, and the problems.
+function testModeTable(t) {
+  return [
+    "**Test mode results** (parsed from the block)",
+    "| Vanguard | Client | Steps seen | Steps with a problem | Self-test problems |",
+    "|---|---|---|---|---|",
+    `| ${envCell(t.version)} | ${envCell(t.client)} | ${t.seen} of ${t.watched} | ${problemSteps(t).length} | ${t.selftest.problems} |`,
+  ].join("\n");
+}
+
+// The steps whose check came out wrong, one per line in a fenced block, or a note that there are none.
+function testModeProblems(t) {
+  const lines = problemSteps(t).map((s) => `${s.id}: ${s.problems} time(s)${s.why ? `, ${s.why}` : ""}`);
+  return lines.length ? block(lines.join("\n")) : "_No check came out wrong._";
+}
+
+// The title: "[Test mode] summary (v1.2.3, WoW Forever)" when the block says (the version only once).
+function testModeTitle(f, t) {
+  const version = t.version && !f.title.includes(`v${t.version}`) ? `v${t.version}` : "";
+  const where = [version, /WoW Forever|Retail/.exec(t.client)?.[0]].filter(Boolean).map(titleLine).join(", ");
+  return fitTitle("[Test mode] ", titleLine(f.title), where ? ` (${where})` : "");
+}
+
+// Test mode results' issue: { title, body, labels, results }. Another player's results are tallied apart from the
+// release gate (scripts/test-tally.mjs); the marker line carries the build the tally groups by.
+export function testModeIssue(f, reference) {
+  const t = parseTestMode(f.results) ?? parseTestMode("### Vanguard test mode v1 ###");
+  const body = [
+    `<!-- fui-feedback v1 kind=testmode build=${t.version || "unknown"} src=site -->`,
+    testModeTable(t), "",
+    "**Checks that came out wrong**", testModeProblems(t), "",
+    `<details><summary>Test mode block (as pasted)</summary>\n\n${fence(f.results)}\n</details>`, "",
+    "---",
+    "_Sent from the Vanguard site._",
+    refLine(reference),
+  ].join("\n");
+  return { title: testModeTitle(f, t), body, labels: LABELS.testmode, results: t };
 }

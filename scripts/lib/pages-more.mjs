@@ -528,18 +528,52 @@ function pasteHint(model, loc) {
   return report;
 }
 
+// Where Test mode (Core/TestMode.lua, the Feedback page's Test mode tab) is: { rel, next }.
+function testModeIn(model) {
+  const has = (src) => (src.files ?? []).includes("Core/TestMode.lua");
+  return { rel: has(model.rel), next: has(model.next) };
+}
+
+// Wraps what only the next release has: shown as it is when the release has it, tagged Next release when only the
+// next one does, and left out when neither does.
+function whereTestMode(model, loc, html) {
+  const tm = testModeIn(model);
+  if (tm.rel) return html;
+  return tm.next ? nextOnly(`${nextBadge(loc)} ${html}`) : "";
+}
+
+// How to get Test mode's block, in the game's own words.
+function testModeHow(loc) {
+  const names = { feedback: esc(loc.addon("Feedback")), tab: esc(loc.addon("Test mode")), button: esc(loc.addon("Copy my results")) };
+  return loc.p("In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.", names);
+}
+
 // The paste box above the form's fields: a /vg feedback block pasted here
 // fills them. It has no name, so it is never sent; assets/feedback.js reads it.
 function pasteBox(model, loc) {
   return `<div class="field fb-paste">
 <label for="fb-paste">${loc.p("From the game")} <span class="opt">${loc.p("(optional)")}</span></label>
 <textarea id="fb-paste" rows="3" aria-describedby="fb-paste-hint fb-filled"></textarea>
-<p class="hint" id="fb-paste-hint">${pasteHint(model, loc)}</p>
+<p class="hint" id="fb-paste-hint">${pasteHint(model, loc)}${whereTestMode(model, loc, ` ${loc.p("Test mode's results go here too.")}`)}</p>
 <p class="hint fb-filled" id="fb-filled" role="status" hidden></p>
 </div>`;
 }
 
-// The form: the paste box, kind, summary, the bug or feature fields, contact,
+// The Test mode fields: the pasted block, read by the same code the Function uses (src/feedback/testmode.js).
+// Other players' results are tallied apart from the release gate (scripts/test-tally.mjs).
+// Its lines are looked up even while no source has Test mode, so the translations stay checked before it ships.
+function testModeFields(model, loc) {
+  const tm = testModeIn(model);
+  const legend = loc.p("Test mode results");
+  const box = field("results", loc.p("Paste your Test mode results"), { area: true, rows: 8, required: true, hint: testModeHow(loc), loc });
+  if (!tm.rel && !tm.next) return "";
+  return `<fieldset class="fb-group" data-kind="testmode" disabled hidden>
+<legend class="sr-only">${legend}</legend>
+${box}
+</fieldset>`;
+}
+
+// The form: the paste box, kind, summary, the bug, feature or Test mode fields, contact,
 // the acknowledgement and the spam checks. Shown only with JavaScript.
 function feedbackForm(model, loc) {
   const v = model.version;
@@ -550,6 +584,7 @@ ${pasteBox(model, loc)}
 <legend>${P("What would you like to send?")}</legend>
 <label><input type="radio" name="kind" value="bug" checked> ${P("Report a bug")}</label>
 <label><input type="radio" name="kind" value="feature"> ${P("Request a feature")}</label>
+${whereTestMode(model, loc, `<label><input type="radio" name="kind" value="testmode"> ${P("Send Test mode results")}</label>`)}
 <p class="err" id="fb-kind-err" hidden></p>
 </fieldset>
 ${field("title", P("Short summary"), { required: true, hint: P("For example: Raid frames go blank after a reload."), loc })}
@@ -574,6 +609,7 @@ ${areaOptions(model, loc)}
 </div>
 ${field("why", P("Why would it help you?"), { area: true, required: true, loc })}
 </fieldset>
+${testModeFields(model, loc)}
 ${checkbox("contact_ok", P("I'm OK being contacted about this report"))}
 <div class="fb-contact" hidden>
 ${field("contact", P("Discord tag or email"), { autocomplete: "email", hint: P("Kept privately for 90 days so a maintainer can ask you a question. It is never put in the report."), loc })}

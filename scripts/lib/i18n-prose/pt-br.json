@@ -635,7 +635,6 @@
  "{label} is required.": "{label} é obrigatório.",
  "{label} needs at least {min} characters.": "{label} precisa de pelo menos {min} caracteres.",
  "{label} can be at most {max} characters (it has {length}).": "{label} pode ter no máximo {max} caracteres (tem {length}).",
- "Choose Report a bug or Request a feature.": "Escolha Relatar um bug ou Pedir um recurso.",
  "Paste your report, or tick the box to say you couldn't get one.": "Cole seu relatório ou marque a caixa para dizer que não conseguiu obtê-lo.",
  "Choose the part of Vanguard it's about.": "Escolha a parte do Vanguard a que se refere.",
  "Please tick this to say you understand where the report goes.": "Marque esta caixa para dizer que entende para onde o relatório vai.",
@@ -1486,5 +1485,14 @@
  "Herb pouch": "Bolsa de ervas",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "No WoW Forever, com a bolsa combinada em seções, o cartão da bolsa de ervas aparece de qualquer jeito que você abrir a bolsa, e fechar a bolsa fecha a de ervas também, então nenhuma janela de bolsa vazia fica aberta.",
  "Herb pouch button": "Botão da bolsa de ervas",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Um clique na bolsa de ervas na barra de bolsas abre e fecha a bolsa inteira com o cartão da bolsa de ervas dentro; em combate o botão continua sendo o do jogo, e a bolsa se atualiza quando o combate termina."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Um clique na bolsa de ervas na barra de bolsas abre e fecha a bolsa inteira com o cartão da bolsa de ervas dentro; em combate o botão continua sendo o do jogo, e a bolsa se atualiza quando o combate termina.",
+ "Test mode's results go here too.": "Os resultados do modo de teste também vão aqui.",
+ "Send Test mode results": "Enviar resultados do modo de teste",
+ "Test mode results": "Resultados do modo de teste",
+ "Paste your Test mode results": "Cole seus resultados do modo de teste",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "No jogo, abra as opções do Vanguard, vá em <strong>{feedback}</strong> → <strong>{tab}</strong>, aperte <strong>{button}</strong> e cole o bloco aqui.",
+ "Test mode results for v{version}": "Resultados do modo de teste da v{version}",
+ "Choose what you would like to send.": "Escolha o que você quer enviar.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Cole o bloco inteiro que Copiar meus resultados dá, a partir da primeira linha (### Vanguard test mode v1 ###).",
+ "The pasted results": "Os resultados colados"
 }

@@ -11,7 +11,9 @@ import { clean, cleanLine, titleLine, cell, fence, block, inline } from "../src/
 import { parseReport, normalize, fingerprint } from "../src/feedback/report.js";
 import { parseFeedback, hasFeedback, FEEDBACK_START, FEEDBACK_END } from "../src/feedback/fill.js";
 import { readFields, validate, english, FALLBACK_AREAS } from "../src/feedback/fields.js";
-import { bugIssue, featureIssue, duplicateComment, refIn } from "../src/feedback/body.js";
+import { bugIssue, featureIssue, testModeIssue, duplicateComment, refIn } from "../src/feedback/body.js";
+import { hasTestMode, parseTestMode, problemSteps, TESTMODE_START, TESTMODE_CAPS } from "../src/feedback/testmode.js";
+import { tally, tallyJson, tallyLines, parseArgs } from "../scripts/test-tally.mjs";
 import { handlePost, handleGet, configProblem, MESSAGES } from "../functions/_lib/handler.js";
 import { playerNet, capKeys } from "../functions/_lib/ratelimit.js";
 import { apiBase, gitHub } from "../functions/_lib/github.js";
@@ -962,4 +964,93 @@ test("the page says each of the Function's error messages itself (unavailable is
     if (code !== "unavailable") assert.ok(script.includes(`${code}: () => tr(`), `FAILURES answers ${code}`);
   }
   assert.ok(!/data\.message/.test(script), "the Function's English message is never shown");
+});
+
+// ---------------------------------------------------------------- Test mode results
+
+// The block Test mode's Copy my results gives in game (Core/TestMode.lua), made by the addon's harness.
+const TESTMODE = fixture("vg-testmode.txt");
+const testModeFields = (extra = {}) => ({ kind: "testmode", title: "Test mode results for v1.1.0", results: TESTMODE, public_ack: true, ...extra });
+
+test("a Test mode block reads as its build, client, steps, problems and self-test", () => {
+  assert.equal(hasTestMode(`some words\n${TESTMODE}`), true);
+  assert.equal(parseTestMode("no block here"), null);
+  const t = parseTestMode(`pasted from chat\n${TESTMODE}`);
+  assert.deepEqual([t.version, t.client, t.seen, t.watched], ["1.1.0", "1.16.0 (65000) WoW Forever", 4, 44]);
+  assert.deepEqual(t.steps.map((s) => s.id), ["7.2", "6.6", "9.2", "1.4"]);
+  assert.deepEqual(t.steps[1], { id: "6.6", seen: 1, checked: 1, problems: 0, hidden: 1, fights: 1, why: "" });
+  assert.deepEqual(problemSteps(t).map((s) => [s.id, s.why]), [["9.2", "the repair left 3 gold owed"]]);
+  assert.deepEqual(t.selftest, { views: 31, problems: 1, lines: ['General: "Accent" is cut short'] });
+});
+
+test("a Test mode block is read only by its shapes, with every list and text capped", () => {
+  const many = Array.from({ length: 300 }, (_, i) => `1.${i}  seen=1  problems=1  why=${"x".repeat(500)}`).join("\n");
+  const t = parseTestMode(`${TESTMODE_START}\nBuild <b>evil</b> · x\n${many}\nselftest  views=abc\n7.2  seen=9999999999999`);
+  assert.equal(t.version, "", "a build line of another shape is skipped");
+  assert.equal(t.steps.length, TESTMODE_CAPS.steps);
+  assert.equal(t.steps[0].why.length, TESTMODE_CAPS.text);
+  assert.equal(t.selftest.views, 0, "a value that isn't a plain number counts as 0");
+});
+
+test("Test mode results are a third kind: the block is required, and it must be the whole block", () => {
+  assert.equal(readFields({ kind: "testmode" }).kind, "testmode");
+  assert.deepEqual(validate(readFields(testModeFields()), AREAS.keys()), {});
+  assert.ok(validate(readFields(testModeFields({ results: "" })), AREAS.keys()).results);
+  assert.match(validate(readFields(testModeFields({ results: "7.2  seen=1" })), AREAS.keys()).results, /Copy my results/);
+  assert.equal(validate(readFields({ title: "Something long", public_ack: true }), AREAS.keys()).kind, "Choose what you would like to send.");
+});
+
+test("a Test mode issue sums the block up, lists the problems in a fence and folds the block away", () => {
+  const issue = testModeIssue(readFields(testModeFields({ title: "Tonight @everyone <b>raid</b>" })), "VG-ABCDEF");
+  assert.equal(issue.title.startsWith("[Test mode] "), true);
+  assert.match(issue.title, / \(v1\.1\.0, WoW Forever\)$/);
+  assert.equal(testModeIssue(readFields(testModeFields()), "VG-ABCDEF").title, "[Test mode] Test mode results for v1.1.0 (WoW Forever)", "the version once");
+  assert.deepEqual(issue.labels, ["test-mode", "from-site"]);
+  assert.ok(issue.body.startsWith("<!-- fui-feedback v1 kind=testmode build=1.1.0 src=site -->"));
+  assert.match(issue.body, /\| 1\.1\.0 \| 1\.16\.0 \(65000\) WoW Forever \| 4 of 44 \| 1 \| 1 \|/);
+  assert.match(issue.body, /```text\n9\.2: 1 time\(s\), the repair left 3 gold owed\n```/);
+  assert.ok(issue.body.includes("<summary>Test mode block (as pasted)</summary>"));
+  assert.equal(refIn(issue.body), "VG-ABCDEF");
+  assert.ok(!/@everyone|<b>/.test(outsideFences(issue.body)), "nothing the player typed escapes a fence");
+});
+
+test("the Function files Test mode results as their own issue, never as a repeat of a bug", async () => {
+  const clock = newClock();
+  const s = mockServices();
+  const env = testEnv(clock);
+  const first = await send(env, s, testModeFields(), { clock });
+  const second = await send(env, s, testModeFields(), { clock, at: clock.now + 60_000 });
+  assert.equal(first.status, 200, first.text);
+  assert.equal(second.data.duplicate, false);
+  assert.equal(s.issues.length, 2, "two players' results are two issues");
+  assert.deepEqual(s.issues[0].labels, ["test-mode", "from-site"]);
+  assert.equal(s.calls.some((c) => c.url.includes("/search/")), false, "no search for a matching bug");
+  assertNoLeak(first.text);
+});
+
+test("the tally counts each build's reports, the steps they saw and the checks that came out wrong", () => {
+  const other = TESTMODE.replace("Build 1.1.0", "Build 1.1.1").replace(/^9\.2 .*\n/m, "");
+  const issueBody = (block) => testModeIssue(readFields(testModeFields({ results: block })), "VG-ABCDEF").body;
+  const builds = tally([issueBody(TESTMODE), issueBody(TESTMODE), issueBody(other), "a bug with no block"]);
+  assert.deepEqual([...builds.keys()], ["1.1.0", "1.1.1"]);
+  const json = tallyJson(builds);
+  assert.equal(json["1.1.0"].reports, 2);
+  assert.deepEqual(json["1.1.0"].steps["9.2"], { seen: 2, problems: 2, why: ["the repair left 3 gold owed"] });
+  assert.equal(json["1.1.1"].steps["9.2"], undefined);
+  assert.deepEqual(json["1.1.0"].selftest, { 'General: "Accent" is cut short': 2 });
+  const lines = tallyLines(builds);
+  assert.equal(lines[0], "Build 1.1.1: 1 report(s), 1.16.0 (65000) WoW Forever");
+  assert.ok(lines.includes("  9.2: seen in 2 of 2, a problem in 2 (the repair left 3 gold owed)"));
+  assert.deepEqual(tallyLines(tally([])), ["No Test mode results yet."]);
+  assert.deepEqual([...tally([issueBody(TESTMODE), issueBody(other)], "1.1.1").keys()], ["1.1.1"]);
+  assert.throws(() => parseArgs([], {}), /--repo/);
+  assert.deepEqual(parseArgs(["--build", "1.1.0", "--json"], { FEEDBACK_REPO: "owner/feedback" }), { repo: "owner/feedback", build: "1.1.0", json: true });
+});
+
+test("the form offers Test mode results only where a source has Test mode, tagged Next release when only the next does", () => {
+  const html = page();
+  const line = html.split("\n").find((l) => l.includes('value="testmode"'));
+  if (!line) return assert.ok(!html.includes('data-kind="testmode"'), "no Test mode box without its choice");
+  assert.match(line, /^(<span data-avail="next"><span class="badge next">[^<]+<\/span> )?<label><input type="radio" name="kind" value="testmode">/);
+  assert.ok(html.includes('<textarea id="fb-results" name="results"'), "with its own box");
 });

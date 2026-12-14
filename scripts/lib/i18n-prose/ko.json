@@ -625,7 +625,6 @@
  "{label} is required.": "{label} 항목은 필수입니다.",
  "{label} needs at least {min} characters.": "{label} 항목은 {min}자 이상이어야 합니다.",
  "{label} can be at most {max} characters (it has {length}).": "{label} 항목은 최대 {max}자까지 쓸 수 있습니다(현재 {length}자).",
- "Choose Report a bug or Request a feature.": "버그 보고 또는 기능 요청을 선택하세요.",
  "Paste your report, or tick the box to say you couldn't get one.": "보고서를 붙여넣거나, 받을 수 없었다면 상자에 체크하세요.",
  "Choose the part of Vanguard it's about.": "관련된 Vanguard 부분을 선택하세요.",
  "Please tick this to say you understand where the report goes.": "보고서가 어디로 가는지 이해했다면 여기에 체크하세요.",
@@ -1474,5 +1473,14 @@
  "Herb pouch": "약초 주머니",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "WoW Forever에서 통합 가방을 구역으로 나눠 쓸 때, 가방을 어떻게 열든 약초 주머니 카드가 있고, 가방을 닫으면 주머니도 함께 닫혀 빈 주머니 창이 남지 않습니다.",
  "Herb pouch button": "약초 주머니 버튼",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "가방 바의 약초 주머니를 클릭하면 주머니 카드가 든 가방 전체가 열리고 닫힙니다. 전투 중에는 버튼이 게임 기본 동작을 따르고, 전투가 끝나면 가방이 맞춰집니다."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "가방 바의 약초 주머니를 클릭하면 주머니 카드가 든 가방 전체가 열리고 닫힙니다. 전투 중에는 버튼이 게임 기본 동작을 따르고, 전투가 끝나면 가방이 맞춰집니다.",
+ "Test mode's results go here too.": "테스트 모드 결과도 여기에 붙여 넣으세요.",
+ "Send Test mode results": "테스트 모드 결과 보내기",
+ "Test mode results": "테스트 모드 결과",
+ "Paste your Test mode results": "테스트 모드 결과를 붙여 넣으세요",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "게임에서 Vanguard 설정을 열고 <strong>{feedback}</strong> → <strong>{tab}</strong>(으)로 가서 <strong>{button}</strong>을(를) 누른 뒤 블록을 여기에 붙여 넣으세요.",
+ "Test mode results for v{version}": "v{version} 테스트 모드 결과",
+ "Choose what you would like to send.": "보낼 내용을 고르세요.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "내 결과 복사가 주는 블록 전체를 첫 줄(### Vanguard test mode v1 ###)부터 붙여 넣으세요.",
+ "The pasted results": "붙여 넣은 결과"
 }

@@ -640,7 +640,6 @@
  "{label} is required.": "Поле «{label}» обязательно.",
  "{label} needs at least {min} characters.": "В поле «{label}» должно быть не меньше {min} символов.",
  "{label} can be at most {max} characters (it has {length}).": "В поле «{label}» может быть не больше {max} символов (сейчас {length}).",
- "Choose Report a bug or Request a feature.": "Выберите «Сообщить об ошибке» или «Предложить функцию».",
  "Paste your report, or tick the box to say you couldn't get one.": "Вставьте отчёт или отметьте, что получить его не удалось.",
  "Choose the part of Vanguard it's about.": "Выберите часть Vanguard, о которой идёт речь.",
  "Please tick this to say you understand where the report goes.": "Отметьте это, чтобы подтвердить, что вы понимаете, куда попадает отчёт.",
@@ -1492,5 +1491,14 @@
  "Herb pouch": "Сумка травника",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "В WoW Forever, когда общая сумка разбита на разделы, карточка сумки травника есть при любом способе открыть сумку, а при закрытии сумки закрывается и она, так что пустое окно сумки травника не остаётся.",
  "Herb pouch button": "Кнопка сумки травника",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Щелчок по сумке травника на панели сумок открывает и закрывает всю сумку вместе с карточкой сумки травника; в бою кнопка остаётся игровой, а сумка догоняет, когда бой закончится."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Щелчок по сумке травника на панели сумок открывает и закрывает всю сумку вместе с карточкой сумки травника; в бою кнопка остаётся игровой, а сумка догоняет, когда бой закончится.",
+ "Test mode's results go here too.": "Результаты тестового режима тоже вставляются сюда.",
+ "Send Test mode results": "Отправить результаты тестового режима",
+ "Test mode results": "Результаты тестового режима",
+ "Paste your Test mode results": "Вставьте результаты тестового режима",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "В игре откройте настройки Vanguard, перейдите в <strong>{feedback}</strong> → <strong>{tab}</strong>, нажмите <strong>{button}</strong> и вставьте блок сюда.",
+ "Test mode results for v{version}": "Результаты тестового режима для v{version}",
+ "Choose what you would like to send.": "Выберите, что вы хотите отправить.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Вставьте весь блок, который даёт «Скопировать мои результаты», начиная с первой строки (### Vanguard test mode v1 ###).",
+ "The pasted results": "Вставленные результаты"
 }

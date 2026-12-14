@@ -625,7 +625,6 @@
  "{label} is required.": "{label}為必填。",
  "{label} needs at least {min} characters.": "{label}至少需要 {min} 個字元。",
  "{label} can be at most {max} characters (it has {length}).": "{label}最多 {max} 個字元（目前 {length} 個）。",
- "Choose Report a bug or Request a feature.": "請選擇「回報錯誤」或「提出功能建議」。",
  "Paste your report, or tick the box to say you couldn't get one.": "請貼上你的報告，或勾選方框表示你無法取得報告。",
  "Choose the part of Vanguard it's about.": "請選擇相關的 Vanguard 部分。",
  "Please tick this to say you understand where the report goes.": "請勾選此項，表示你了解報告的去向。",
@@ -1474,5 +1473,14 @@
  "Herb pouch": "草藥袋",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "在 WoW Forever 中，合併背包分區顯示時，無論怎樣開啟背包，草藥袋的卡片都在，關閉背包時草藥袋也一起關閉，不會留下空的草藥袋視窗。",
  "Herb pouch button": "草藥袋按鈕",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "點擊背包列上的草藥袋會開啟和關閉整個背包，其中包含草藥袋的卡片；戰鬥中該按鈕維持遊戲原樣，戰鬥結束後背包隨之更新。"
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "點擊背包列上的草藥袋會開啟和關閉整個背包，其中包含草藥袋的卡片；戰鬥中該按鈕維持遊戲原樣，戰鬥結束後背包隨之更新。",
+ "Test mode's results go here too.": "測試模式的結果也貼在這裡。",
+ "Send Test mode results": "傳送測試模式結果",
+ "Test mode results": "測試模式結果",
+ "Paste your Test mode results": "貼上你的測試模式結果",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "在遊戲中開啟Vanguard的設定，進入<strong>{feedback}</strong> → <strong>{tab}</strong>，按<strong>{button}</strong>，然後把文字區塊貼到這裡。",
+ "Test mode results for v{version}": "v{version}的測試模式結果",
+ "Choose what you would like to send.": "請選擇你要傳送的內容。",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "請貼上「複製我的結果」給出的整段文字，從第一行（### Vanguard test mode v1 ###）開始。",
+ "The pasted results": "貼上的結果"
 }

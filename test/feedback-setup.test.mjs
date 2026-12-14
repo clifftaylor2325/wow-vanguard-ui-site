@@ -60,7 +60,7 @@ test("readEnv: names the missing secrets, checks the repo, adds extra hostnames"
 test("a first run makes the labels, KV namespace and widget, and sets the project", async () => {
   const { state, fetchFn } = fakeApis();
   const lines = await setup(fetchFn, readEnv(ENV));
-  assert.deepEqual([...state.labels].sort(), ["bug", "feature-request", "from-site"]);
+  assert.deepEqual([...state.labels].sort(), ["bug", "feature-request", "from-site", "test-mode"]);
   assert.deepEqual(state.kv.map((n) => n.title), [KV_TITLE]);
   assert.deepEqual(state.widgets.map((w) => [w.name, w.domains, w.mode]), [[WIDGET_NAME, ["vanguardui.com", "vanguard-ui.pages.dev"], "managed"]]);
   const prod = state.project.deployment_configs.production;

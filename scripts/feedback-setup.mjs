@@ -29,7 +29,7 @@ export const DOMAINS = ["vanguardui.com", "vanguard-ui.pages.dev"];
 const CF = "https://api.cloudflare.com/client/v4";
 const GH = "https://api.github.com";
 // The colors the labels get when this makes them.
-const LABEL_COLORS = { bug: "d73a4a", "feature-request": "a2eeef", "from-site": "ededed" };
+const LABEL_COLORS = { bug: "d73a4a", "feature-request": "a2eeef", "from-site": "ededed", "test-mode": "fbca04" };
 
 // A failure the workflow shows as is.
 export class SetupError extends Error {}

@@ -635,7 +635,6 @@
  "{label} is required.": "{label} es obligatorio.",
  "{label} needs at least {min} characters.": "{label} necesita al menos {min} caracteres.",
  "{label} can be at most {max} characters (it has {length}).": "{label} puede tener como máximo {max} caracteres (tiene {length}).",
- "Choose Report a bug or Request a feature.": "Elige Informar de un error o Pedir una función.",
  "Paste your report, or tick the box to say you couldn't get one.": "Pega tu informe o marca la casilla para indicar que no pudiste obtenerlo.",
  "Choose the part of Vanguard it's about.": "Elige la parte de Vanguard a la que se refiere.",
  "Please tick this to say you understand where the report goes.": "Marca esta casilla para indicar que entiendes adónde va el informe.",
@@ -1486,5 +1485,14 @@
  "Herb pouch": "Bolsa de hierbas",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "En WoW Forever, con la bolsa combinada en secciones, la tarjeta de la bolsa de hierbas está ahí abras como abras la bolsa, y al cerrar la bolsa se cierra también la de hierbas, así que no queda ninguna ventana de bolsa vacía abierta.",
  "Herb pouch button": "Botón de la bolsa de hierbas",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic en la bolsa de hierbas de la barra de bolsas abre y cierra toda la bolsa con la tarjeta de la bolsa de hierbas dentro; en combate el botón sigue siendo el del juego, y la bolsa se pone al día cuando termina el combate."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic en la bolsa de hierbas de la barra de bolsas abre y cierra toda la bolsa con la tarjeta de la bolsa de hierbas dentro; en combate el botón sigue siendo el del juego, y la bolsa se pone al día cuando termina el combate.",
+ "Test mode's results go here too.": "Los resultados del modo de prueba también van aquí.",
+ "Send Test mode results": "Enviar resultados del modo de prueba",
+ "Test mode results": "Resultados del modo de prueba",
+ "Paste your Test mode results": "Pega tus resultados del modo de prueba",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "En el juego, abre las opciones de Vanguard, ve a <strong>{feedback}</strong> → <strong>{tab}</strong>, pulsa <strong>{button}</strong> y pega aquí el bloque.",
+ "Test mode results for v{version}": "Resultados del modo de prueba de v{version}",
+ "Choose what you would like to send.": "Elige qué quieres enviar.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Pega el bloque entero que da Copiar mis resultados, desde su primera línea (### Vanguard test mode v1 ###).",
+ "The pasted results": "Los resultados pegados"
 }

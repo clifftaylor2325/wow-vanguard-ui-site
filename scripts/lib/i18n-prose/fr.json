@@ -635,7 +635,6 @@
  "{label} is required.": "{label} est obligatoire.",
  "{label} needs at least {min} characters.": "{label} doit contenir au moins {min} caractères.",
  "{label} can be at most {max} characters (it has {length}).": "{label} peut contenir au plus {max} caractères (il en a {length}).",
- "Choose Report a bug or Request a feature.": "Choisissez Signaler un bug ou Demander une fonctionnalité.",
  "Paste your report, or tick the box to say you couldn't get one.": "Collez votre rapport, ou cochez la case pour indiquer que vous n’avez pas pu en obtenir un.",
  "Choose the part of Vanguard it's about.": "Choisissez la partie de Vanguard concernée.",
  "Please tick this to say you understand where the report goes.": "Veuillez cocher cette case pour indiquer que vous comprenez où va le rapport.",
@@ -1486,5 +1485,14 @@
  "Herb pouch": "Sacoche d’herbes",
  "On WoW Forever, with the combined bag in sections, the herb pouch's card is there however you open the bag, and closing the bag closes the pouch too, so no empty pouch window is left behind.": "Sur WoW Forever, avec le sac combiné en sections, la carte de la sacoche d’herbes est là quelle que soit la façon d’ouvrir le sac, et fermer le sac ferme aussi la sacoche, si bien qu’aucune fenêtre de sacoche vide ne reste ouverte.",
  "Herb pouch button": "Bouton de la sacoche d’herbes",
- "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic sur la sacoche d’herbes dans la barre des sacs ouvre et ferme tout le sac avec la carte de la sacoche dedans ; en combat, le bouton reste celui du jeu, et le sac se met à jour à la fin du combat."
+ "A click on the herb pouch on the bag bar opens and closes the whole bag with the pouch's card in it; in a fight the button stays the game's, and the bag catches up when the fight ends.": "Un clic sur la sacoche d’herbes dans la barre des sacs ouvre et ferme tout le sac avec la carte de la sacoche dedans ; en combat, le bouton reste celui du jeu, et le sac se met à jour à la fin du combat.",
+ "Test mode's results go here too.": "Les résultats du mode test vont ici aussi.",
+ "Send Test mode results": "Envoyer les résultats du mode test",
+ "Test mode results": "Résultats du mode test",
+ "Paste your Test mode results": "Collez vos résultats du mode test",
+ "In game, open Vanguard's options, go to <strong>{feedback}</strong> → <strong>{tab}</strong>, press <strong>{button}</strong> and paste the block here.": "En jeu, ouvrez les options de Vanguard, allez dans <strong>{feedback}</strong> → <strong>{tab}</strong>, appuyez sur <strong>{button}</strong> et collez le bloc ici.",
+ "Test mode results for v{version}": "Résultats du mode test pour v{version}",
+ "Choose what you would like to send.": "Choisissez ce que vous voulez envoyer.",
+ "Paste the whole block Copy my results gives, from its first line (### Vanguard test mode v1 ###).": "Collez tout le bloc que donne Copier mes résultats, depuis sa première ligne (### Vanguard test mode v1 ###).",
+ "The pasted results": "Les résultats collés"
 }
