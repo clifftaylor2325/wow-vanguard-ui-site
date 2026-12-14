@@ -259,7 +259,7 @@ RELEASE_NOTES["v0.7.0"] = { groups: [
       { label: "Controls", text: "One selected look and one press state for rows, tabs, sliders, scroll bars and buttons across the options and game windows; buttons light only while the mouse is over them. The game's remaining arrow art is skinned, and /vg errors opens a copy window.", from: [403, 404, 405, 406, 407, 408, 409, 410, 411, 414, 416] },
       { label: "{ui:Classic look}", text: "A flat panel under each action bar and a round minimap option.", from: [500, 522] },
       { label: "Options window", text: "Reload tags, a searchable settings list, a page reset and grouped Modules. Setup has {ui:Larger text (115%)} and readability switches.", from: [509, 519] },
-      { label: "Safer colours", text: "Dispel types stay apart (on with the game's colour-blind mode), and dispel badges show a corner mark per type.", from: [495, 515] },
+      { label: "{ui:Safer colours}", text: "Dispel types stay apart (on with the game's colour-blind mode), and dispel badges show a corner mark per type.", from: [495, 515] },
       { label: "{ui:Chat tabs}", text: "Chat tabs wear the theme's tab look and the alert glow takes the accent colour, with a bigger default window and a softer backdrop.", from: [535] },
       { label: "Performance", text: "/vg perf reads the game's addon profiler and /vg perf slow names Vanguard's slowest handlers. /vg mem reads memory after a garbage collection.", from: [451, 459, 460] },
       { label: "Saved data", text: "Vanguard trims the oldest price data if the game says the saved file is too large.", from: [477, 503] },
@@ -408,7 +408,7 @@ RELEASE_NOTES["v0.9.1"] = { groups: [
       { label: "Raid frames and nameplates", text: "A thin bright line marks a shield that runs past a full health bar, and your focus's nameplate gets a quieter border and diamond.", from: [766] },
     ] },
     { id: "fixed", title: "Fixed", items: [
-      { label: "Colours and theme", text: "Colours and the theme agree across every module, from cast bar times and combo point pips to the Dead and Offline words and Safer colours.", from: [765] },
+      { label: "Colours and theme", text: "Colours and the theme agree across every module, from cast bar times and combo point pips to the Dead and Offline words and {ui:Safer colours}.", from: [765] },
       { label: "Raid tiles, nameplates and menus", text: "Raid tiles read Offline, ready checks and missing buffs right, nameplates show every aura the game flags for them without dark squares round the icons, Retail's right-click menus wear the theme, and {ui:Quiet the game} gives back red errors and zone names once it is off.", from: [763, 764, 766] },
     ] },
 ] };
@@ -445,7 +445,7 @@ RELEASE_NOTES["v0.9.4"] = { groups: [
     { id: "fixed", title: "Fixed", items: [
       { label: "Saved settings", text: "The notice that your saved settings didn't load no longer comes back at every login when nothing was lost, and {ui:Keep these settings} answers it when it does show.", from: [785] },
       { label: "Errors", text: "A part of Vanguard that fails ten times in a session is paused instead of repeating the error, /vg errors lists paused parts and the actions the game blocked, and the {ui:Feedback} page has a button to resume them. On WoW Forever, nameplates no longer raise an “aura icon pixels” error out in the world.", from: [788, 784] },
-      { label: "{ui:Game windows}", text: "A game window a patch has reshaped keeps the game's own look instead of raising errors, and every other window is still skinned.", from: [792] },
+      { label: "{ui:Game windows}", text: "Any game window a patch has reshaped keeps the game's own look instead of raising errors, and every other window is still skinned.", from: [792] },
       { label: "In a fight", text: "Dragging an action off a bar button, dropping one onto it and placing a newly learned spell do nothing in a fight, and work again when it ends.", from: [788] },
       { label: "{ui:Profiles}", text: "A profile brought over from Retail no longer makes WoW Forever's gear upgrades weigh item level, and restoring lost settings keeps the right backup.", from: [787] },
       { label: "{ui:Chat}", text: "{ui:Close this tab} on a tab that shows a channel points you to the tab's own menu, which gives the channel back to the main window.", from: [793] },
@@ -460,7 +460,7 @@ RELEASE_NOTES["v0.9.5"] = { groups: [
       { label: "Nameplates and auras", text: "Plate size, aura counts, icon size and text sizes are sliders that apply at once, your target's plate can be drawn larger, and a switch (off until you turn it on) shows only the name on units you can't attack. Target and focus auras get sliders too, and Target's buffs shows All, Important or Yours.", from: [801, 804] },
       { label: "{ui:Tooltips}", text: "A player's tooltip adds their guild, rank, realm and role, yours shows your equipped item level, one switch adds Item ID and Spell ID, and each kind of tooltip gets its own position.", from: [799, 807] },
       { label: "{ui:Action bars}", text: "{ui:Macro names}, {ui:Key text} and {ui:Button spacing} apply without a reload, Auto-attack and Auto Shot buttons flash while the attack runs, and {ui:Your keys} shows the function row, a number pad and a layout choice (Automatic, QWERTZ or AZERTY).", from: [818, 828] },
-      { label: "{ui:State cues}", text: "One switch under General, {ui:Motion and sound} adds a pulse round your frame at the pull, a breathing ring on a proc button, a flash when a cooldown ends and a ring at low health. The cues follow Reduce motion.", from: [824] },
+      { label: "{ui:State cues}", text: "One switch under General, {ui:Motion and sound} adds a pulse round your frame at the pull, a breathing ring on a proc button, a flash when a cooldown ends and a ring at low health. The cues follow {ui:Reduce motion}.", from: [824] },
       { label: "Town and talents", text: "A craft queue panel beside the profession window, a group board that scrolls, and an order for your talent plan ({ui:Order...} on the planner's bar) that {ui:Spend planned} follows.", from: [828] },
     ] },
     { id: "improved", title: "Improved", items: [
@@ -486,7 +486,7 @@ RELEASE_NOTES["v0.9.5"] = { groups: [
 RELEASE_NOTES["v0.9.6"] = { groups: [
     { id: "improved", title: "Improved", items: [
       { label: "Modules", text: "Many modules switch off and on at once under Modules, with no reload: the chat modules, the data bars, the broker strip and HUD text, Situations and the cooldown tools among them. A switch made in a fight applies when it ends.", from: [837, 865, 876] },
-      { label: "Options and setup", text: "Options search finds the pages you changed and Safer colours by its translated words, settings that need a reload carry the reload tag, and {ui:Undo setup} puts your UI scale back and says what it undid.", from: [879] },
+      { label: "Options and setup", text: "Options search finds the pages you changed and {ui:Safer colours} by its translated words, settings that need a reload carry the reload tag, and {ui:Undo setup} puts your UI scale back and says what it undid.", from: [879] },
     ] },
     { id: "fixed", title: "Fixed", items: [
       { label: "Bags and town", text: "A profession bag's empty slots get their own section (“Empty: herb bag”), so the combined bag no longer counts them as room for anything. {ui:Train all} runs once and its summary matches what you learned, and Mail's {ui:Take all} leaves game master mail.", from: [870, 880] },
@@ -666,10 +666,41 @@ RELEASE_NOTES["v1.0.1"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.1.0"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "{ui:Common problems}", text: "General has a tab of fifteen everyday problems, each pointing to the setting that fixes it; a click opens the page with that setting marked, and /vg fix opens the tab. {ui:Check my setup} on it lists what looks wrong, such as frames that overlap or sit off the screen and bar buttons with no key, each with its fix.", from: [951, 970] },
+      { label: "Point and ask", text: "{ui:What's this?} names any part of the screen you point at and which part of Vanguard draws it; a click opens its settings.", from: [958] },
+      { label: "{ui:Recent changes}", text: "Profiles lists the settings you changed, newest first, each with {ui:Undo}, and {ui:Back to here} returns the profile to an earlier point.", from: [958] },
+      { label: "Trying a preset", text: "A preset or a pasted profile string lists what it would change, and {ui:Try for 10 min} puts it all back by itself, through a reload, unless you keep it. /vg import takes any Vanguard string and opens the import it belongs to.", from: [970] },
+      { label: "Errands in town", text: "The info strip counts what waits for you in town (grays to sell, stock you are short of, finished quests, mail, spells at a trainer), and a card lists each reason; /vg town opens it.", from: [969, 973] },
+      { label: "What to do with an item", text: "Item tooltips and loot rolls get one line: auction it, sell it to a merchant, keep it for your stock list, or wear it.", from: [969, 976] },
+      { label: "Training", text: "{ui:Train what I use}, under a class trainer's window, learns the spells on your bars and the ones new to you, and leaves ranks you never placed.", from: [969] },
+      { label: "Screenshots", text: "{ui:Take a postcard} takes a picture of the world with a slim caption, and {ui:Clean UI shot} one of your UI with names, chat and gold left blank.", from: [970, 973] },
+      { label: "Auction front desk", text: "The auction house opens on a desk of what sold or came back since your last visit, your undercuts, what your bags would fetch and what to restock, each with its button. /vg ah ledger opens the auction ledger anywhere.", from: [975] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Pricing your bags", text: "The Posting page prices every sellable thing in your bags with a ledger note on each; {ui:Refresh prices} asks the house for the latest, and a {ui:Posting run} walks only the rows you ticked.", from: [972] },
+      { label: "Smarter prices", text: "The suggested price skips a tiny bait listing under the rest, your auctions say how many units are ahead of yours, and the Sell card shows seven days of lows.", from: [972] },
+      { label: "Searching and buying", text: "Search rows say how a price compares with the usual one, and with {ui:Usable only} a gear search shows the slot and how much better each piece is. A named list can be priced as a shopping trip and bought with {ui:Buy next}, and after one buy the next close listing takes one press.", from: [974] },
+      { label: "Notices", text: "Vanguard's cards and toasts take turns in one spot you can move, wait out a fight, and can be turned down; /vg notices lists this session's.", from: [971, 973] },
+      { label: "Links in chat", text: "The /vg commands in Vanguard's chat lines and in What's new are links: a click runs the command or opens its page.", from: [971] },
+      { label: "Your role", text: "{ui:What you play} is the role that setup, click casting's starter layouts, gear upgrades and the group board start from.", from: [971] },
+      { label: "Raid prep", text: "In a raid the prep card also lists a missing flask, elixir or food buff, your fire resistance in {ui:Molten Core} and {ui:Onyxia's Lair}, and a missing Onyxia Scale Cloak at {ui:Blackwing Lair}.", from: [951] },
+      { label: "Group board", text: "On WoW Forever the posts that fit your level and role come first, the dungeons you hold quests for at the top, with a bar and a tooltip saying why; it can chime when one fits.", from: [958] },
+      { label: "Bigger banners", text: "With the {ui:Standards} HUD your banner and your target's are a fifth taller and a little wider.", from: [977] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Bug log", text: "With nothing caught this session, /vg errors opens the bug log from earlier sessions.", from: [968] },
+      { label: "Bag bar tooltips", text: "Pointing at a bag on the bag bar or a bank bag slot no longer raises a Lua error.", from: [976] },
+      { label: "Trainer reminder", text: "The trainer reminder clears once you've trained; skills like Dual Wield and later ranks of talents you didn't take no longer keep it up.", from: [973] },
+      { label: "After a fight", text: "Edit Mode's handles come back, a folded quest tracker stops sorting and ticking, and a raid tile no longer redraws when nothing about its player changed.", from: [973] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.0.1 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.1.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.0.1",
+  after: "v1.1.0",
   groups: [],
 };
