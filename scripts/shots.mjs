@@ -204,10 +204,14 @@ async function checkSearch(browser, base, failures) {
 // everything above the footer must end inside the first screen, and nothing may
 // start open except what the page marks open by default (data-open), which on
 // a phone is folded too. Feedback is the exception: its form is the page.
+// The launch-day notice (site.config.json `notice`) is left out of the sum: it is
+// shown for a week at a time, and the pages are not squeezed to make room for it.
 async function fitsOneScreen(page, label, failures) {
   const r = await page.evaluate(() => {
     // The content's own end, not main's box (beside the sidebar, main is stretched to its height).
-    const bottom = Math.round(Math.max(0, ...[...document.querySelector("main").children].map((el) => el.getBoundingClientRect().bottom + window.scrollY)));
+    const end = Math.max(0, ...[...document.querySelector("main").children].map((el) => el.getBoundingClientRect().bottom + window.scrollY));
+    const notice = document.querySelector(".site-notice")?.getBoundingClientRect().height || 0;
+    const bottom = Math.round(end - notice);
     const open = document.querySelectorAll("main details[open]:not([data-open])").length;
     const small = window.matchMedia("(max-width: 559px)").matches;
     const openDefault = small ? document.querySelectorAll("main details[data-open][open]").length : 0;
