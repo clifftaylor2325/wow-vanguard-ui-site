@@ -1585,5 +1585,7 @@
  "Window shadows": "Fensterschatten",
  "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.": "Fensterschatten fallen wie von oben beleuchtet, oben schwach und unten stärker; {ui:Shadows around windows} schaltet sie aus.",
  "Options switches": "Optionsschalter",
- "A click on a switch's pill in the options window flips it again.": "Ein Klick auf die Pille eines Schalters im Optionsfenster schaltet ihn wieder um."
+ "A click on a switch's pill in the options window flips it again.": "Ein Klick auf die Pille eines Schalters im Optionsfenster schaltet ihn wieder um.",
+ "Options cards": "Optionskarten",
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Jede Karte im Optionsfenster zeigt wieder ihre Einstellungen; in 1.2.0 endeten manche bei ihrem Titel und lagen übereinander."
 }

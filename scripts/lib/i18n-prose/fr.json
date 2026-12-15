@@ -1591,5 +1591,7 @@
  "Window shadows": "Ombres des fenêtres",
  "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.": "Les ombres des fenêtres sont éclairées par le haut, légères en haut et plus fortes en bas ; {ui:Shadows around windows} les désactive.",
  "Options switches": "Interrupteurs des options",
- "A click on a switch's pill in the options window flips it again.": "Un clic sur la pastille d’un interrupteur dans la fenêtre des options le bascule de nouveau."
+ "A click on a switch's pill in the options window flips it again.": "Un clic sur la pastille d’un interrupteur dans la fenêtre des options le bascule de nouveau.",
+ "Options cards": "Cartes des options",
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Chaque carte de la fenêtre des options affiche de nouveau ses réglages ; en 1.2.0, certaines s’arrêtaient à leur titre et se chevauchaient."
 }

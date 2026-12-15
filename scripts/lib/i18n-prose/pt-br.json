@@ -1591,5 +1591,7 @@
  "Window shadows": "Sombras das janelas",
  "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.": "As sombras das janelas são iluminadas de cima, fracas no topo e mais fortes embaixo; {ui:Shadows around windows} as desliga.",
  "Options switches": "Botões das opções",
- "A click on a switch's pill in the options window flips it again.": "Um clique na pílula de um botão na janela de opções volta a alterná-lo."
+ "A click on a switch's pill in the options window flips it again.": "Um clique na pílula de um botão na janela de opções volta a alterná-lo.",
+ "Options cards": "Cartões de opções",
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Cada cartão da janela de opções volta a mostrar suas configurações; na 1.2.0 alguns paravam no título e ficavam uns sobre os outros."
 }

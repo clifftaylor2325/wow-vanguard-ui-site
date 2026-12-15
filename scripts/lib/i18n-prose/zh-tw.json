@@ -1579,5 +1579,7 @@
  "Window shadows": "視窗陰影",
  "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.": "視窗陰影像從上方照亮：頂部淡、下方深；{ui:Shadows around windows} 可將其關閉。",
  "Options switches": "選項開關",
- "A click on a switch's pill in the options window flips it again.": "在選項視窗中點擊開關的藥丸部分，就能再次切換它。"
+ "A click on a switch's pill in the options window flips it again.": "在選項視窗中點擊開關的藥丸部分，就能再次切換它。",
+ "Options cards": "選項卡片",
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "選項視窗中的每張卡片都會再次顯示其設定；在 1.2.0 中，有些卡片只顯示標題並互相重疊。"
 }
