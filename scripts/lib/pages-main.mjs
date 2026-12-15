@@ -317,7 +317,7 @@ function installByHand(where, loc) {
 <ol class="steps">
   <li>${loc.p("<strong>Unzip the file.</strong> Inside is one folder called <code>Vanguard</code>.")}</li>
   <li>${installFolder(where, loc)}</li>
-  <li>${loc.p("<strong>Turn it on at character select:</strong> open <strong>AddOns</strong> and tick <strong>Vanguard</strong>, then log in.")}</li>
+  <li>${loc.p("<strong>Switch it on at character select:</strong> open <strong>AddOns</strong> and tick <strong>Vanguard</strong>, then log in.")}</li>
   <li>${loc.p(`Type <code>/vg</code> in chat to open the options. See <a href="/start/">Getting started</a>.`)}</li>
 </ol>`;
 }
@@ -434,7 +434,12 @@ function wizardIntro(setup, inRel, w, loc) {
 // Whether the wizard opens on Keep my current layout and Keep my current sizes, the first time too (a release
 // before that picked your role's layout and your screen's preset on a first run).
 function opensOnKeep(S) {
-  return /state\.layout, state\.screen[^=\n]*= "keep", "keep"/.test(S);
+  return /state\.layout, state\.screen[^=\n]*= "keep", (?:"keep"|startScreen\(\))/.test(S);
+}
+
+// Whether the screen step opens on your screen's preset on the account's first run and on Keep after (1.2.0 on).
+function screenFirstRun(S) {
+  return /state\.layout, state\.screen[^=\n]*= "keep", startScreen\(\)/.test(S);
 }
 
 // The words the wizard puts after the layout for your role ("your role"), from the whole Locales key so a translation is found.
@@ -495,9 +500,13 @@ function wizardScreenStep(setup, w, loc) {
   const row = (choice, sets, fresh = false) => `<tr${fresh ? ' data-avail="next"' : ""}><td data-label="${head[0]}"><strong>${choice}</strong>${fresh ? ` ${nextBadge(loc)}` : ""}</td><td data-label="${head[1]}">${sets}</td></tr>`;
   const presets = loc.p("It opens on <strong>{keep}</strong>, the first time too, and marks the preset for your screen “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { keep: A(setup.keepText), yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) });
   const small = loc.p("A screen under {below} pixels tall gets no mark.", { below: esc(setup.keepBelow) });
+  const fit = saysIf(S, "Core/Setup.lua", "Fit my screen") ? lab(S, "Core/Setup.lua", "Fit my screen") : null;
+  const firstRun = screenFirstRun(S) ? `${loc.p("On your first run it opens on the preset for your screen, marked “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) })} ${fit
+    ? loc.p("On a shorter screen it opens on <strong>{fit}</strong> where that is offered, else on <strong>{keep}</strong>, and whenever you run setup again it opens on <strong>{keep}</strong>.", { fit, keep: A(setup.keepText) })
+    : loc.p("On a shorter screen, and whenever you run setup again, it opens on <strong>{keep}</strong>.", { keep: A(setup.keepText) })}` : null;
   const oldPicks = opensOnKeep(S) ? null : `${loc.p("The wizard picks the preset for your screen when it opens and marks it “{yours}”: <strong>{ultrawide}</strong> for a screen at least {wide} times as wide as it is tall; otherwise by height: <strong>{k4}</strong> from {tall4k} pixels tall, <strong>{q1440}</strong> from {tall1440}, and <strong>{hd}</strong> from {below}.", { yours: yourScreenWord(setup, loc), ultrawide: scr("ultrawide"), wide: esc(wide), k4: scr("4k"), tall4k: esc(tall4k), q1440: scr("1440"), tall1440: esc(tall1440), hd: scr("1080"), below: esc(setup.keepBelow) })} ${loc.p("On a screen under {below} pixels tall, <strong>{keep}</strong> is picked, and so it is whenever you run setup again.", { below: esc(setup.keepBelow), keep: A(setup.keepText) })}`;
   return `<h3 id="setup-screen">${loc.p("Step 2 · {name}", { name: A(setup.steps[1]) })}</h3>
-<p>${loc.p("It asks: “{question}”", { question: A(setup.questions[1] || "") })} ${oldPicks || `${presets} ${small}`} ${loc.p("Your choice takes effect when you click <strong>{next}</strong>.", { next: lab(S, "Core/Setup.lua", "Next") })}</p>
+<p>${loc.p("It asks: “{question}”", { question: A(setup.questions[1] || "") })} ${firstRun || oldPicks || `${presets} ${small}`} ${loc.p("Your choice takes effect when you click <strong>{next}</strong>.", { next: lab(S, "Core/Setup.lua", "Next") })}</p>
 <div class="table-wrap"><table class="stack"><thead><tr><th scope="col">${head[0]}</th><th scope="col">${head[1]}</th></tr></thead><tbody>
 ${setup.screens.map((p) => row(screenRow(p), esc(namedText(setup.named.hint, p.values, p.hint, loc)), p.nextOnly)).join("\n")}
 ${setup.pixelText ? `${row(A(setup.pixelText), loc.p("Leaves the game's UI scale alone and turns on <strong>{pixel}</strong> under {general} → {look} instead.", { pixel, ...pageNames(loc) }))}\n` : ""}${fitRow(S, w, loc, row)}${row(A(setup.keepText), esc(keepHint))}

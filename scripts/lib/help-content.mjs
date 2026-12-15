@@ -29,7 +29,7 @@ export const FACTS = [
   ["noSnip", "rel", "Core/Slash.lua", /"  ·  (secure snippets: no \(hover keys off\))"/],
   ["snipChat", "rel", "Core/Client.lua", /ns\.Chat\("(This client can't run secure snippets: [^"]+)"/],
   ["ccNote", "rel", "Modules/ClickCastOptions.lua", /list\.off:SetText\("([^"]+)"\)/],
-  ["setupCombat", "rel", "Core/Setup.lua", /ns\.Chat\("(Setup opens when combat ends\.)"\)/],
+  ["setupCombat", "rel", "Core/Setup.lua", /ns\.Chat\("(Setup opens when combat ends\.|Setup waits until the fight is over\.)"\)/],
   ["noReturn", "rel", "README.md", /(To run it again: `\/vg setup`, or \*\*Run setup\*\* under General → Layout)/],
   ["editNote", "rel", "Core/Movers.lua", /ns\.EDIT_NOTE = "([^"]+)"/],
   ["editOpt", "rel", "Core/Options.lua", /check\("(Handles in the game's Edit Mode too)"/],

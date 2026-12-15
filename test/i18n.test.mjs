@@ -323,7 +323,7 @@ test("Commands shows the addon's translation of a help line, with the command ty
 });
 
 test("Troubleshooting quotes the addon's translation of a message and a button name, English where it has none", () => {
-  const t = new Map([["Setup opens when combat ends.", "TEST-ONLY Kampf"], ["Run setup", "TEST-ONLY Einrichten"]]);
+  const t = new Map([["Setup waits until the fight is over.", "TEST-ONLY Kampf"], ["Run setup", "TEST-ONLY Einrichten"]]);
   const html = helpPage(model, read, siteLocale(DE, t)).body;
   assert.ok(html.includes("„TEST-ONLY Kampf“"), "the quoted message, in the language's quotation marks");
   assert.ok(html.includes("<strong>TEST-ONLY Einrichten</strong>"), "the button's name");

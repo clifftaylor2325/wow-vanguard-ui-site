@@ -13,9 +13,9 @@ export const AREAS = [
   ["Action bars", ["ActionBars", "SpecialBars", "DataBars", "CooldownGaps", "CooldownGlow", "CooldownKeys", "SpellRanks"]],
   ["Map and HUD", ["Minimap", "MinimapButtons", "InfoStrip", "MenuStrip", "BrokerStrip", "HudText", "Waypoints"]],
   ["Chat", ["Chat", "ChatExtras", "ChatWatch", "ChatFilter", "ChatBubbles", "ChatHistory", "ChatWindows"]],
-  ["Items and money", ["Bags", "Merchant", "VendorMemory", "AuctionHelper", "Errands", "Inventory", "Upgrades", "CraftQueue", "MailTools", "CharacterExtras", "TownRun", "BestUse"]],
+  ["Items and money", ["Bags", "Merchant", "VendorMemory", "AuctionHelper", "Errands", "Inventory", "Upgrades", "CraftQueue", "MailTools", "CharacterExtras", "TownRun", "BestUse", "LevelUpCard", "FairTrade"]],
   ["Quests", ["QuestDialog", "QuestTracker", "QuestLog", "QuestAuto", "QuestHistory", "QuestGuide", "QuestArrow", "QuestMinimap"]],
-  ["Comfort and more", ["AfkScreen", "AutoAccept", "GameAlerts", "GameTools", "FightHistory", "InstancePrep", "Windows", "Tooltips", "Nameplates", "Situations", "Quiet", "TalentPlanner", "Meter", "Coexist", "WhatsThis", "ChangeHistory", "Postcard"]],
+  ["Comfort and more", ["AfkScreen", "AutoAccept", "GameAlerts", "GameTools", "FightHistory", "InstancePrep", "Windows", "Tooltips", "Nameplates", "Situations", "Quiet", "TalentPlanner", "Meter", "Coexist", "WhatsThis", "ChangeHistory", "Postcard", "Noticed", "MoveIn", "PointBack"]],
 ];
 
 // Help-line entries for one extraction: [{ keys, lines }] in help order.
