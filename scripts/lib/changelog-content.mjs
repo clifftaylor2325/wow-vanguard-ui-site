@@ -697,10 +697,37 @@ RELEASE_NOTES["v1.1.0"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.2.0"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "A light start", text: "On a first run, setup opens on your screen's sizes, offers the {ui:Classic look}, and can put in just the HUD and leave everything else off.", from: [979] },
+      { label: "Help you didn't ask for", text: "When you keep doing by hand what a Vanguard switch does, such as repairs or declining duels, Vanguard offers that switch once, on a card after the fight.", from: [980] },
+      { label: "Coming from another UI", text: "Point at a frame of the UI you used before, pick the Vanguard piece it is, and that piece takes its spot and size; {ui:Put back} undoes the last one.", from: [980] },
+      { label: "Levelling up", text: "On WoW Forever a card after each level shows what your trainer has and its cost, gear you or your other characters hold that you can now wear, talent points with your plan's next pick and the dungeons now in range.", from: [982] },
+      { label: "At the bank", text: "A button under the bank window takes what your stock list, the craft queue and the instance prep card are short of, and {ui:Put back} returns it while the bank is open.", from: [982] },
+      { label: "Merchant bargains", text: "The auction house lists limited-stock items from merchants you visited that are worth more at your prices after the house's cut.", from: [982] },
+      { label: "Back from a break", text: "The AFK screen lists the whispers, watched chat, a group post that fits you and the auctions sold while you were away.", from: [982] },
+      { label: "Trading", text: "A line under the trade window says what each side is worth at your prices, with a mark when the other side changes something; it never touches Accept.", from: [982] },
+      { label: "Click cast practice", text: "A drill on the raid preview plays fifteen rounds of a pretend fight on the sample tiles and judges each press against your bindings; nothing is cast.", from: [983] },
+      { label: "Testing as you play", text: "A tab on the Feedback page, off until you switch it on, notes each step of the in-game checklist you play as usual, checks it worked where Vanguard can tell, and lists what is still to see; its self-test checks every options page.", from: [981, 986] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "Sizes", text: "{ui:Fit my screen} sizes Vanguard to your screen in one press, and {ui:Window size} sizes the game's big windows, out of a fight.", from: [979] },
+      { label: "Modules", text: "The Modules page has one switch for every module in an area.", from: [979] },
+      { label: "Quieter chat", text: "{ui:How much Vanguard tells you} also covers the lines Vanguard writes in chat unasked, and what can't happen in a fight is said one way everywhere.", from: [979] },
+      { label: "Options", text: "Pointing at an options row outlines the frames that setting places.", from: [980] },
+      { label: "Errands in town", text: "{ui:Town run} also counts ammo running low, food or water far under your level and a profession at its cap, and a cross on its card sets a reason aside.", from: [979, 982] },
+      { label: "{ui:Your keys}", text: "Each key or mouse button that click casts over the raid frames gets a bar, green when that is all it does and amber when it has a second job.", from: [983] },
+      { label: "Window shadows", text: "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.", from: [984] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Options switches", text: "A click on a switch's pill in the options window flips it again.", from: [985] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.1.0 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.2.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.1.0",
+  after: "v1.2.0",
   groups: [],
 };
