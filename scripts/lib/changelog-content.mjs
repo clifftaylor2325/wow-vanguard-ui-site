@@ -724,10 +724,16 @@ RELEASE_NOTES["v1.2.0"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.2.1"] = { groups: [
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Options cards", text: "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.", from: [988] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.2.0 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.2.1 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.2.0",
+  after: "v1.2.1",
   groups: [],
 };

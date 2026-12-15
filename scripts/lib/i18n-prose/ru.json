@@ -1597,5 +1597,7 @@
  "Window shadows": "Тени окон",
  "Window shadows are lit from above, faint along the top and stronger below; {ui:Shadows around windows} turns them off.": "Тени окон освещены сверху: слабые вверху и сильнее внизу; {ui:Shadows around windows} их выключает.",
  "Options switches": "Переключатели настроек",
- "A click on a switch's pill in the options window flips it again.": "Щелчок по таблетке переключателя в окне настроек снова его переключает."
+ "A click on a switch's pill in the options window flips it again.": "Щелчок по таблетке переключателя в окне настроек снова его переключает.",
+ "Options cards": "Карточки настроек",
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Каждая карточка в окне настроек снова показывает свои параметры; в 1.2.0 некоторые обрывались на заголовке и налезали друг на друга."
 }
