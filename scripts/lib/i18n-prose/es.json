@@ -1669,5 +1669,12 @@
  "Cooldown rows": "Filas de reutilización",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "Con el aspecto de Vanguard apagado para las reutilizaciones, las filas de reutilización del juego quedan libres de las barras de acción, y los botones del modelo del personaje ya no se solapan.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Una reparación o venta de objetos grises con un mercader abierto en combate se hace al acabar el combate, y la {ui:Level-up card} también espera a que acabe."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Una reparación o venta de objetos grises con un mercader abierto en combate se hace al acabar el combate, y la {ui:Level-up card} también espera a que acabe.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "{ui:Map} en el registro de misiones abre el mapa del mundo en tu propia zona con la misión seleccionada.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "La página {ui:Click casting} dice cómo llegar a la ventana de asignaciones de clic del juego en vez de abrirla, para que esa ventana guarde sus cambios.",
+ "Merchant": "Mercader",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} y {ui:Max} del mercader te piden soltar una tecla pulsada en vez de no hacer nada.",
+ "Boss kills": "Jefes derrotados",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "Un jefe derrotado tras un /reload en su combate cuenta en la tarjeta de mazmorra.",
+ "Quest map": "Registro de misiones"
 }

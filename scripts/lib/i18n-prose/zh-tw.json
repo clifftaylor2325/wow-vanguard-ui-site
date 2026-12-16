@@ -1657,5 +1657,12 @@
  "Cooldown rows": "冷卻列",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "在冷卻上關閉 Vanguard 外觀時，遊戲的冷卻列不再壓在快捷列上，角色模型的按鈕也不再互相重疊。",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "在戰鬥中打開的商人處的修理或灰色物品出售會在戰鬥結束時進行，{ui:Level-up card}也會等到戰鬥結束。"
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "在戰鬥中打開的商人處的修理或灰色物品出售會在戰鬥結束時進行，{ui:Level-up card}也會等到戰鬥結束。",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "任務日誌中的「{ui:Map}」會開啟你所在區域的世界地圖，並選取該任務。",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "「{ui:Click casting}」頁面會說明如何開啟遊戲的點擊綁定視窗，而不是直接開啟它，這樣該視窗會儲存它的變更。",
+ "Merchant": "商人",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "商人的「{ui:Stack}」和「{ui:Max}」會提示你放開按住的鍵，而不是毫無反應。",
+ "Boss kills": "首領擊殺",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "在戰鬥中 /reload 後擊殺的首領也會計入地城卡片。",
+ "Quest map": "任務日誌"
 }

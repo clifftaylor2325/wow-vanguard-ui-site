@@ -1669,5 +1669,12 @@
  "Cooldown rows": "File dei tempi di recupero",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "Con lo stile di Vanguard spento per i tempi di recupero, le file dei tempi di recupero del gioco restano libere dalle barre delle azioni, e i pulsanti del modello del personaggio non si sovrappongono più.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Una riparazione o una vendita di oggetti grigi da un mercante aperto in combattimento avviene alla fine del combattimento, e anche la {ui:Level-up card} aspetta la fine."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Una riparazione o una vendita di oggetti grigi da un mercante aperto in combattimento avviene alla fine del combattimento, e anche la {ui:Level-up card} aspetta la fine.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "{ui:Map} nel registro delle missioni apre la mappa del mondo sulla tua zona, con la missione selezionata.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "La pagina {ui:Click casting} spiega come raggiungere la finestra delle associazioni di clic del gioco invece di aprirla, così quella finestra salva le sue modifiche.",
+ "Merchant": "Mercante",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} e {ui:Max} del mercante ti dicono di lasciare un tasto premuto invece di non fare nulla.",
+ "Boss kills": "Boss sconfitti",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "Un boss ucciso dopo un /reload durante il suo combattimento conta sulla scheda della spedizione.",
+ "Quest map": "Registro delle missioni"
 }

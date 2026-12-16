@@ -1669,5 +1669,12 @@
  "Cooldown rows": "Rangées de temps de recharge",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "Avec le style de Vanguard coupé pour les temps de recharge, les rangées de temps de recharge du jeu restent à l’écart des barres d’action, et les boutons du modèle du personnage ne se chevauchent plus.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Une réparation ou une vente d’objets gris chez un marchand ouvert en combat se fait à la fin du combat, et la {ui:Level-up card} attend aussi la fin du combat."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Une réparation ou une vente d’objets gris chez un marchand ouvert en combat se fait à la fin du combat, et la {ui:Level-up card} attend aussi la fin du combat.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "{ui:Map} dans le journal de quêtes ouvre la carte du monde sur votre propre zone, la quête sélectionnée.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "La page {ui:Click casting} indique comment atteindre la fenêtre des raccourcis de clic du jeu au lieu de l’ouvrir, pour que cette fenêtre enregistre ses changements.",
+ "Merchant": "Marchand",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} et {ui:Max} chez le marchand vous disent de relâcher une touche maintenue au lieu de ne rien faire.",
+ "Boss kills": "Boss vaincus",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "Un boss tué après un /reload pendant son combat compte sur la carte de donjon.",
+ "Quest map": "Journal de quêtes"
 }

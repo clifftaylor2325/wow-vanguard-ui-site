@@ -1675,5 +1675,12 @@
  "Cooldown rows": "Ряды восстановления",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "Когда облик Vanguard для восстановлений выключен, ряды восстановления игры не заходят на панели команд, а кнопки модели персонажа больше не налезают друг на друга.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Починка или продажа серых предметов у торговца, открытого в бою, происходит, когда бой кончается, и {ui:Level-up card} тоже ждёт конца боя."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Починка или продажа серых предметов у торговца, открытого в бою, происходит, когда бой кончается, и {ui:Level-up card} тоже ждёт конца боя.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "«{ui:Map}» в журнале заданий открывает карту мира на вашей зоне с выбранным заданием.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "Страница «{ui:Click casting}» объясняет, как открыть окно назначений кликов игры, вместо того чтобы открывать его самой, поэтому это окно сохраняет свои изменения.",
+ "Merchant": "Торговец",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "«{ui:Stack}» и «{ui:Max}» у торговца просят отпустить зажатую клавишу, а не ничего не делают.",
+ "Boss kills": "Убитые боссы",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "Босс, убитый после /reload во время боя с ним, засчитывается в карточке подземелья.",
+ "Quest map": "Журнал заданий"
 }

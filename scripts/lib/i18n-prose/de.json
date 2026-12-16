@@ -1663,5 +1663,12 @@
  "Cooldown rows": "Abklingzeit-Reihen",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "Mit ausgeschaltetem Vanguard-Look für Abklingzeiten stehen die Abklingzeit-Reihen des Spiels frei von den Aktionsleisten, und die Buttons des Charaktermodells überlappen sich nicht mehr.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Eine Reparatur oder der Verkauf grauer Gegenstände bei einem Händler, den du im Kampf geöffnet hast, geschieht, wenn der Kampf endet, und die {ui:Level-up card} wartet ebenfalls auf das Kampfende."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "Eine Reparatur oder der Verkauf grauer Gegenstände bei einem Händler, den du im Kampf geöffnet hast, geschieht, wenn der Kampf endet, und die {ui:Level-up card} wartet ebenfalls auf das Kampfende.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "{ui:Map} im Questlog öffnet die Weltkarte auf deiner eigenen Zone, mit der Quest ausgewählt.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "Die Seite {ui:Click casting} sagt, wie du das Klickbelegungsfenster des Spiels erreichst, statt es zu öffnen, damit dieses Fenster seine Änderungen speichert.",
+ "Merchant": "Händler",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} und {ui:Max} beim Händler sagen dir, eine gehaltene Taste loszulassen, statt nichts zu tun.",
+ "Boss kills": "Bosssiege",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "Ein Boss, der nach einem /reload in seinem Kampf fällt, zählt auf der Dungeonkarte.",
+ "Quest map": "Questlog"
 }

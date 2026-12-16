@@ -759,6 +759,10 @@ RELEASE_NOTES["v1.3.0"] = { groups: [
       { label: "Herb pouch", text: "The herb pouch card is never left empty.", from: [993] },
       { label: "Nameplates", text: "After a /reload in the middle of a pull, nameplates no longer freeze when the fight ends.", from: [1008] },
       { label: "Cooldown rows", text: "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.", from: [997] },
+      { label: "Quest map", text: "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.", from: [1010] },
+      { label: "{ui:Click casting}", text: "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.", from: [1010] },
+      { label: "Merchant", text: "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.", from: [1010] },
+      { label: "Boss kills", text: "A boss killed after a /reload in its fight counts on the dungeon card.", from: [1010] },
     ] },
 ] };
 

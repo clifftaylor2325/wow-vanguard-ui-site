@@ -1657,5 +1657,12 @@
  "Cooldown rows": "재사용 대기시간 줄",
  "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.": "재사용 대기시간에 Vanguard 외형을 끄면 게임의 재사용 대기시간 줄이 행동 단축바와 겹치지 않고, 캐릭터 모델 버튼도 더는 서로 겹치지 않습니다.",
  "{ui:Dungeon card}": "{ui:Dungeon card}",
- "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "전투 중에 연 상인에서의 수리나 회색 아이템 판매는 전투가 끝날 때 이루어지고, {ui:Level-up card}도 전투가 끝나기를 기다립니다."
+ "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.": "전투 중에 연 상인에서의 수리나 회색 아이템 판매는 전투가 끝날 때 이루어지고, {ui:Level-up card}도 전투가 끝나기를 기다립니다.",
+ "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.": "퀘스트 목록의 {ui:Map}은(는) 퀘스트를 선택한 채로 내 지역의 세계 지도를 엽니다.",
+ "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.": "{ui:Click casting} 페이지는 게임의 클릭 단축키 창을 직접 여는 대신 가는 방법을 알려 주므로, 그 창이 변경 사항을 저장합니다.",
+ "Merchant": "상인",
+ "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "상인의 {ui:Stack}와(과) {ui:Max}이(가) 아무것도 하지 않는 대신 누르고 있는 키를 떼라고 알려 줍니다.",
+ "Boss kills": "우두머리 처치",
+ "A boss killed after a /reload in its fight counts on the dungeon card.": "전투 중 /reload 후에 처치한 우두머리도 던전 카드에 집계됩니다.",
+ "Quest map": "퀘스트 목록"
 }
