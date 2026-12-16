@@ -15,7 +15,7 @@ Pages: Home (a hero drawn in pure CSS and inline SVG in the addon's Slate & Bras
 
 ```sh
 npm install        # once: dev tools (playwright-core for screenshots, wawoff2 for fonts)
-npm run build      # fetch the addon source and release metadata, then generate dist/
+npm run build      # fetch the addon source and release metadata, make the release's live copy (Try page), then generate dist/
 npm test           # check the generated site against the addon's Lua
 npm run check      # build, then test
 npm run serve      # serve dist/ at http://localhost:8788
@@ -86,6 +86,12 @@ English is at the site root. Each other language has a folder with the same path
 ## Screenshots
 
 The Screenshots page (`pages-more.mjs`, `screenshotsPage()`) and the images beside modules on Features (`FEATURE_SHOTS` in `pages-main.mjs`) read `scripts/lib/shots-content.mjs`: one entry per file in `src/assets/shots/` with its size, alt text and caption. Every file is a real in-game capture (no mock renders), saved as WebP at most 1600 px wide (with an 800 px copy, `<file>-800w.webp`, for any wider than that, which phones and thumbnails load through `srcset`), and cropped or blurred where another player's name or the game's own "Press F6" help line was in frame. A shot that shows something only the next release has is marked `next: true` and hides with the rest of the next release. The build copies the folder to `dist/assets/shots/`. The Home page's hero is still an illustration, labelled as one; the real default layout sits under it.
+
+## Try page
+
+`/try/` runs the current release's own code in the visitor's browser: the addon's live page from `npm run try` (its `scripts/live-copy.mjs`), with Vanguard's test client and a made-up character, so a visitor can open the options, change the look and press anything before installing. Cliff allowed this beside the real-captures rule above on 2026-12-16, as long as it is labelled as a live copy (the page says the map, icons and font are stand-ins, and the copy's own caption says it is not the game) and is never used as a screenshot.
+
+`npm run build` runs `scripts/live.mjs` between the fetch and the build. It exports the release's files from the addon clone to `.cache/live/<commit>/src`, installs the addon's packages there (`npm ci --ignore-scripts`), runs `node scripts/live-copy.mjs --out ../out`, and keeps `out/` for later builds of the same release. The build copies it to `dist/try/live/` (`_headers` lets only this site frame it, keeps it out of search engines and has browsers check back for a newer copy) and writes the Try page, with its download size, in every language. The copy is always the current release, never `sourceRef`. A release made before the addon had `scripts/live-copy.mjs` has no copy: the build says so, and leaves off the Try page and the Screenshots line that links it. The page (`src/assets/try.js`) loads the copy into its frame only when the reader presses Start, and keeps the address on the scene picked in it, so `/try/#vanguard-keep` opens that scene.
 
 ## Fonts
 

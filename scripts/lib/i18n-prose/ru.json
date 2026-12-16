@@ -1599,5 +1599,20 @@
  "Options switches": "Переключатели настроек",
  "A click on a switch's pill in the options window flips it again.": "Щелчок по таблетке переключателя в окне настроек снова его переключает.",
  "Options cards": "Карточки настроек",
- "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Каждая карточка в окне настроек снова показывает свои параметры; в 1.2.0 некоторые обрывались на заголовке и налезали друг на друга."
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Каждая карточка в окне настроек снова показывает свои параметры; в 1.2.0 некоторые обрывались на заголовке и налезали друг на друга.",
+ "Try Vanguard": "Попробовать Vanguard",
+ "the screenshots": "скриншоты",
+ "Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything.": "Собственный код Vanguard работает в вашем браузере на выдуманном персонаже: откройте настройки, смените оформление, нажмите что угодно.",
+ "Try Vanguard in your browser": "Попробуйте Vanguard в браузере",
+ "Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.": "Собственный код Vanguard {version} работает на этой странице на выдуманном персонаже. Откройте настройки, смените оформление, нажмите что угодно: аддон ответит.",
+ "A live copy, not the game: the map, icons and font are stand-ins": "Живая копия, а не игра: карта, значки и шрифт заменены",
+ "Nothing is saved, and nothing reaches the game": "Ничего не сохраняется, и ничего не попадает в игру",
+ "For how it looks in the game, see {shots}": "Как это выглядит в игре, показывают {shots}",
+ "Start the live copy": "Запустить живую копию",
+ "About {mb} MB to download. Best on a computer.": "Около {mb} МБ для загрузки. Лучше на компьютере.",
+ "Vanguard, live": "Vanguard вживую",
+ "The live copy needs scripts turned on.": "Живой копии нужны включённые скрипты.",
+ "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Выберите сцену над картинкой. Адрес следует за ней, так что ссылка откроет ту же сцену.",
+ "Open it on its own page": "Открыть на отдельной странице",
+ "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Или <a href=\"/try/\">попробуйте Vanguard в браузере</a>: его собственный код, вживую"
 }

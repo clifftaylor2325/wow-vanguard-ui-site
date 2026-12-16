@@ -10,7 +10,7 @@
   },
   "scripts": {
     "fetch": "node scripts/fetch.mjs",
-    "build": "node scripts/fetch.mjs && node scripts/build.mjs",
+    "build": "node scripts/fetch.mjs && node scripts/live.mjs && node scripts/build.mjs",
     "test": "node --test \"test/*.test.mjs\"",
     "check": "npm run build && npm run check:encoding && npm test",
     "check:encoding": "node scripts/check-encoding.mjs",

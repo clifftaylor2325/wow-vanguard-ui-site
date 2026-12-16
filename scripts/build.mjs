@@ -16,7 +16,8 @@ import { buildModel } from "./lib/model.mjs";
 import { layout, pageHero, NAV } from "./lib/html.mjs";
 import { FONTS, WOFF2_DIR } from "./lib/fonts.mjs";
 import { homePage, installPage, startPage, featuresPage, areaPages, commandsPage, settingsPage, withTips } from "./lib/pages-main.mjs";
-import { profilesPage, helpPage, feedbackPage, changelogPage, changelogFeed, creditsPage, supportPage, screenshotsPage } from "./lib/pages-more.mjs";
+import { profilesPage, helpPage, feedbackPage, changelogPage, changelogFeed, creditsPage, supportPage, screenshotsPage, tryPage } from "./lib/pages-more.mjs";
+import { liveCopy } from "./lib/live.mjs";
 import { longerGaps } from "./lib/features-content.mjs";
 import { faviconSvg } from "./lib/brand.mjs";
 import { pageMarkdown, llmsTxt } from "./lib/markdown.mjs";
@@ -86,6 +87,8 @@ function stampAssets(files) {
 // ?v=<hash> URL, so a copy can be kept for a year ("! Cache-Control" drops the
 // no-cache from /assets/*). Fonts keep their names when `npm run fonts` remakes
 // them, so they are kept for a week, not forever.
+// The Try page's live copy (/try/live/) may sit in a frame on this site, and no search engine needs it; its files keep
+// their names from release to release, so browsers check back before reusing them, as with /assets/.
 // Every page also gets the plain security headers (no CSP yet: it needs a browser pass over the
 // feedback form's Turnstile frame first).
 // The same site is also served at the Pages project's own host and at a host per preview deploy;
@@ -94,7 +97,8 @@ const PAGES_HOST = "vanguard-ui.pages.dev";
 function headersFile(stamped) {
   const forever = stamped.map((f) => `${f}\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n`).join("\n");
   const noindex = [`https://${PAGES_HOST}/*`, `https://:preview.${PAGES_HOST}/*`].map((h) => `${h}\n  X-Robots-Tag: noindex\n`).join("\n");
-  return `/assets/*\n  Cache-Control: no-cache\n\n${forever}\n/fonts/*\n  Cache-Control: public, max-age=604800\n\n/*.md\n  Content-Type: text/markdown; charset=utf-8\n\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n\n${noindex}`;
+  const live = "/try/live/*\n  ! X-Frame-Options\n  X-Frame-Options: SAMEORIGIN\n  X-Robots-Tag: noindex\n  Cache-Control: no-cache\n";
+  return `/assets/*\n  Cache-Control: no-cache\n\n${forever}\n/fonts/*\n  Cache-Control: public, max-age=604800\n\n/*.md\n  Content-Type: text/markdown; charset=utf-8\n\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n\n${live}\n${noindex}`;
 }
 
 // sitemap.xml: every page in NAV, and each feature area's page, in every published language,
@@ -230,10 +234,13 @@ function main() {
   for (const f of fs.readdirSync(path.join(root, "src/assets/cards"))) write(`assets/cards/${f}`, fs.readFileSync(path.join(root, "src/assets/cards", f)));
   // The screenshots (webp, cropped and blurred where a player's name was in frame).
   for (const f of fs.readdirSync(path.join(root, "src/assets/shots"))) write(`assets/shots/${f}`, fs.readFileSync(path.join(root, "src/assets/shots", f)));
+  // The release's live copy for the Try page (scripts/live.mjs), when it has one: the page and its scripts.
+  const live = liveCopy(cfg, release.tag, rel.commit);
+  if (live) for (const f of Object.keys(live.files)) write(`try/live/${f}`, fs.readFileSync(path.join(live.dir, f)));
   const locales = publishedLocales(cfg.locales);
-  write("sitemap.xml", sitemapXml(base, release.publishedAt, locales, areaPages(model).map((p) => p.path)));
+  write("sitemap.xml", sitemapXml(base, release.publishedAt, locales, [...areaPages(model).map((p) => p.path), ...(live ? ["/try/"] : [])]));
   write("robots.txt", robotsTxt(base));
-  for (const f of ["site.css", "site.js", "feedback.js"]) write(`assets/${f}`, fs.readFileSync(path.join(root, "src/assets", f)));
+  for (const f of ["site.css", "site.js", "feedback.js", "try.js"]) write(`assets/${f}`, fs.readFileSync(path.join(root, "src/assets", f)));
   // The feedback form's shared code: the same files the Pages Function imports (functions/_lib/handler.js).
   for (const f of FEEDBACK_SHARED) write(`assets/feedback/${f}`, fs.readFileSync(path.join(root, "src/feedback", f)));
   // Only /api/* runs the Pages Function; every other path is a static file.
@@ -245,7 +252,7 @@ function main() {
     write(`fonts/${n}.woff2`, fs.readFileSync(woff2));
   }
 
-  site.assets = stampAssets(["assets/theme.css", "assets/site.css", "assets/site.js", "assets/feedback.js", "assets/favicon.svg"]);
+  site.assets = stampAssets(["assets/theme.css", "assets/site.css", "assets/site.js", "assets/feedback.js", "assets/try.js", "assets/favicon.svg"]);
   write("_headers", headersFile(Object.keys(site.assets)));
 
   const readers = [relReader, nextReader];
@@ -254,9 +261,9 @@ function main() {
   for (const locale of locales) {
     const loc = siteLocale(locale, addonTranslations(readers, locale.addon, cfg.addonDrafts));
     pages = [
-      homePage(model, loc, site), installPage(model, loc), startPage(model, read, loc), featuresPage(model, loc), screenshotsPage(model, loc), commandsPage(model, loc), settingsPage(model, read, loc),
+      homePage(model, loc, site), installPage(model, loc), startPage(model, read, loc), featuresPage(model, loc), screenshotsPage(model, loc, live), commandsPage(model, loc), settingsPage(model, read, loc),
       profilesPage(model, read, loc), helpPage(model, read, loc), feedbackPage(model, read, loc), changelogPage(model, loc), creditsPage(model, site, loc), supportPage(loc),
-      ...areaPages(model, loc),
+      ...(live ? [tryPage(live, loc)] : []), ...areaPages(model, loc),
     ].map((p) => withTips(p, model, loc));
     const index = [];
     for (const p of pages) {
@@ -273,6 +280,13 @@ function main() {
   }
 
   if (model.same) lookUpBehindProse({ meta: releases, release, next, read: { rel: read.rel, next: read.next }, site });
+  // Without a live copy the Try page and its Screenshots line are left off; looking them up anyway keeps their
+  // translations checked (and kept) until a release has one.
+  if (!live) {
+    const stand = { version: release.tag.slice(1), download: 0, files: {} };
+    tryPage(stand, siteLocale());
+    screenshotsPage(model, siteLocale(), stand);
+  }
   writeProse(locales);
   const data = {
     source: { release: release.tag, releaseCommit: rel.commit, nextCommit: next.commit },
@@ -283,6 +297,7 @@ function main() {
   };
   write("site-data.json", JSON.stringify(data, null, 1));
   const nCmd = new Set([...model.commands.relKeys, ...model.commands.nextKeys]).size;
+  console.log(live ? `try: the live copy of ${release.tag}, about ${Math.round(live.download / 1e6)} MB to download` : `try: release ${release.tag} has no live copy, so the Try page is left off`);
   console.log(`built ${pages.length} pages${locales.length > 1 ? ` in ${locales.length} languages (${locales.map((l) => l.code).join(", ")})` : ""} into ${path.relative(process.cwd(), cfg.outDir)}/ · release ${release.tag} (${rel.commit.slice(0, 7)}) · next ${next.commit.slice(0, 7)} · ${nCmd} command words · ${model.modules.length} modules · ${model.pages.length} options pages`);
 }
 

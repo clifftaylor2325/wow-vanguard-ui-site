@@ -14,7 +14,7 @@ Read this before touching anything. README.md has the full detail on how the sit
 
 ```sh
 npm install           # once: playwright-core, wawoff2
-npm run build         # fetch the addon source and release metadata, then generate dist/
+npm run build         # fetch the addon source and release metadata, make the release's live copy, then generate dist/
 npm test              # tests against the generated site (node --test test/*.test.mjs)
 npm run check:encoding
 npm run check         # build + encoding + tests. Run this before a PR.
@@ -46,6 +46,7 @@ Anything only in `sourceRef` is tagged "Next release" and hidden until the reade
   - `scripts/lib/changelog-content.mjs`: release notes in player language. Each line lists the merged PRs it came from. Those PR numbers are never shown on the site.
   - `scripts/lib/features-content.mjs` (Features and the area pages): the longer text under each module. Every sentence is pinned to a README phrase or an addon code fact checked at build time (README) or in `test/features.test.mjs` (code), and is dropped, or tagged Next release, when its phrase is not in the release (Cliff approved naming it on 2026-11-12).
   - `scripts/lib/roles-content.mjs` (Home's role picker): which modules go with each role, and the role names. Everything it says about a module is the addon's own name and line (Cliff approved it on 2026-12-10).
+  - `tryPage()` in `scripts/lib/pages-more.mjs` (Try): what the live copy is, what in it is a stand-in, and that nothing is kept (Cliff allowed the live copy on 2026-12-16).
   - Also approved by Cliff on 2026-10-28: the `notice` line in `site.config.json`, and the Credits page's press section (what writers may use the artwork for) and privacy section (`creditsPress()` and `creditsPrivacy()` in `scripts/lib/pages-more.mjs`). Keep each to what is true of the site today.
 - **Languages:** English is at the root; other languages live under `/<code>/` and are published only when listed in `locales` in `site.config.json`. All ten are listed: the translations (`scripts/lib/i18n-strings-*.mjs`, and Troubleshooting and Support in `scripts/lib/i18n-pages-*.mjs`) ship as machine drafts and players' feedback corrects them (Cliff, 2026-10-26). The site's own words in other languages are translations of the English strings in `scripts/lib/i18n-site.mjs`, never new claims; the addon's words, Troubleshooting's quoted messages included, come from its `Locales/` files and are never translated by hand. README.md (Languages) has the detail.
 - **Encoding:** every text file is UTF-8 without BOM, with LF endings. Use real `…`, `“`, `”`, `’`, `→`, `·`. `npm run check:encoding` fails on garbled characters. See CONTRIBUTING.md for Windows PowerShell pitfalls.
@@ -55,7 +56,7 @@ Anything only in `sourceRef` is tagged "Next release" and hidden until the reade
 
 ## Screenshots
 
-- Real in-game captures only (addon issue #85): no mock renders. Files live in `src/assets/shots/` as WebP, at most 1600 px wide, listed in `scripts/lib/shots-content.mjs` with a caption that describes only what is in the picture. A shot wider than 800 px also gets an 800 px copy beside it, `<file>-800w.webp` (for example `convert x.webp -resize 800x x-800w.webp`), which phones and thumbnails load instead; `test/ux.test.mjs` checks it.
+- Real in-game captures only (addon issue #85): no mock renders. The one exception is the Try page (`/try/`, Cliff, 2026-12-16): a live copy of the current release's own code in its test client, labelled as a copy wherever it shows, never saved as a picture, and never used as a screenshot, a card or a Features image (Try page below). Files live in `src/assets/shots/` as WebP, at most 1600 px wide, listed in `scripts/lib/shots-content.mjs` with a caption that describes only what is in the picture. A shot wider than 800 px also gets an 800 px copy beside it, `<file>-800w.webp` (for example `convert x.webp -resize 800x x-800w.webp`), which phones and thumbnails load instead; `test/ux.test.mjs` checks it.
 - Before adding one, look at it: blur or crop other players' names (Trade chat, nameplates in cities, group frames, guild tags) and the game's "Press F6 to submit an issue" tooltip line.
 - A shot that shows something only in the next release gets `next: true`.
 
@@ -68,6 +69,7 @@ Anything only in `sourceRef` is tagged "Next release" and hidden until the reade
 - Every reference page (Features, Commands, Settings, Profiles, Troubleshooting, Changelog, Credits, Support) must fit one screen as it opens, at 1280x800 and 390x844, not counting the launch-day `notice` line. Sections fold with `<details>`. A section that starts open is marked `open data-open` (on phones it starts folded). Home, Install, Getting started and Screenshots show their content open instead, on phones too (`open: "always"`; Cliff, 2026-10-28), and Feedback is its form (`OPEN_PAGES` in `scripts/shots.mjs`).
 - The sidebar (`NAV`) is the only navigation; Discord and Support buttons sit above its page list. The header holds the brand and, under 900px, a language button and Menu. The footer links no pages, only the stores, Discord and X.
 - Deep links must keep working. Section ids stay on the `h2`/`h3`.
+- **Try page (`/try/`):** `scripts/live.mjs` (run by `npm run build`) runs the addon's `scripts/live-copy.mjs` from the current release, never `sourceRef`, and keeps the result in `.cache/live/<commit>/`; the build serves it at `/try/live/`, which only this site may frame. A release older than that script has no copy, and then the Try page and its link on Screenshots are left off. The page loads the copy only when the reader presses Start. It is not in `NAV`.
 - Each feature area also has its own page (`/features/<area>/`), and the build writes each language's `search.json` and the English Markdown copies with `/llms.txt` from the built pages. Fix a page, never those files. README.md (Search, area pages and Markdown copies) has the detail.
 
 ## Deploying

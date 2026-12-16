@@ -1581,5 +1581,20 @@
  "Options switches": "选项开关",
  "A click on a switch's pill in the options window flips it again.": "在选项窗口中点击开关的药丸部分，就能再次切换它。",
  "Options cards": "选项卡片",
- "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "选项窗口中的每张卡片都会再次显示其设置；在 1.2.0 中，有些卡片只显示标题并相互重叠。"
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "选项窗口中的每张卡片都会再次显示其设置；在 1.2.0 中，有些卡片只显示标题并相互重叠。",
+ "Try Vanguard": "试用 Vanguard",
+ "the screenshots": "截图",
+ "Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything.": "Vanguard 自己的代码在你的浏览器中运行，角色是虚构的：打开选项、更换外观、随便点点。",
+ "Try Vanguard in your browser": "在浏览器中试用 Vanguard",
+ "Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.": "Vanguard {version} 自己的代码，在本页面中以虚构角色运行。打开选项、更换外观、随便点点：插件会作出响应。",
+ "A live copy, not the game: the map, icons and font are stand-ins": "这是实时副本，不是游戏：地图、图标和字体均为替代品",
+ "Nothing is saved, and nothing reaches the game": "不会保存任何内容，也不会传到游戏中",
+ "For how it looks in the game, see {shots}": "想看游戏中的样子，请看{shots}",
+ "Start the live copy": "启动实时副本",
+ "About {mb} MB to download. Best on a computer.": "约需下载 {mb} MB。最好在电脑上使用。",
+ "Vanguard, live": "Vanguard 实时",
+ "The live copy needs scripts turned on.": "实时副本需要开启脚本。",
+ "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "在画面上方选择一个场景。地址会随之变化，因此链接会打开同一场景。",
+ "Open it on its own page": "在单独页面中打开",
+ "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "或者<a href=\"/try/\">在浏览器中试用 Vanguard</a>：它自己的代码，实时运行"
 }

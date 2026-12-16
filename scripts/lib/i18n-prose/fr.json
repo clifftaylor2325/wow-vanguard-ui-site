@@ -1593,5 +1593,20 @@
  "Options switches": "Interrupteurs des options",
  "A click on a switch's pill in the options window flips it again.": "Un clic sur la pastille d’un interrupteur dans la fenêtre des options le bascule de nouveau.",
  "Options cards": "Cartes des options",
- "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Chaque carte de la fenêtre des options affiche de nouveau ses réglages ; en 1.2.0, certaines s’arrêtaient à leur titre et se chevauchaient."
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Chaque carte de la fenêtre des options affiche de nouveau ses réglages ; en 1.2.0, certaines s’arrêtaient à leur titre et se chevauchaient.",
+ "Try Vanguard": "Essayer Vanguard",
+ "the screenshots": "les captures d’écran",
+ "Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything.": "Le propre code de Vanguard tourne dans votre navigateur sur un personnage inventé : ouvrez les options, changez l’apparence, appuyez sur n’importe quoi.",
+ "Try Vanguard in your browser": "Essayer Vanguard dans votre navigateur",
+ "Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.": "Le propre code de Vanguard {version}, qui tourne dans cette page sur un personnage inventé. Ouvrez les options, changez l’apparence, appuyez sur n’importe quoi : l’addon répond.",
+ "A live copy, not the game: the map, icons and font are stand-ins": "Une copie en direct, pas le jeu : la carte, les icônes et la police sont des substituts",
+ "Nothing is saved, and nothing reaches the game": "Rien n’est enregistré, et rien n’atteint le jeu",
+ "For how it looks in the game, see {shots}": "Pour voir à quoi il ressemble en jeu, consultez {shots}",
+ "Start the live copy": "Lancer la copie en direct",
+ "About {mb} MB to download. Best on a computer.": "Environ {mb} Mo à télécharger. Mieux sur un ordinateur.",
+ "Vanguard, live": "Vanguard, en direct",
+ "The live copy needs scripts turned on.": "La copie en direct a besoin des scripts activés.",
+ "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Choisissez une scène au-dessus de l’image. L’adresse la suit, donc un lien ouvre la même scène.",
+ "Open it on its own page": "L’ouvrir sur sa propre page",
+ "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Ou <a href=\"/try/\">essayez Vanguard dans votre navigateur</a> : son propre code, en direct"
 }

@@ -12,6 +12,7 @@ import { FACTS, SECTIONS, ENGLISH_HELP } from "./help-content.mjs";
 import { EN } from "./i18n-site.mjs";
 import { RELEASE_NOTES, NEXT_RELEASE } from "./changelog-content.mjs";
 import { AREAS } from "./model.mjs";
+import { megabytes } from "./live.mjs";
 import { LIMITS, FALLBACK_AREAS } from "../../src/feedback/fields.js";
 
 const NEXT = NEXT_BADGE;
@@ -1076,8 +1077,9 @@ function lookFlip(loc) {
 <div class="flip-bar">${btn("flip-prev", loc.p("Previous look"), "‹")}<output class="flip-name" aria-live="polite"></output>${btn("flip-next", loc.p("Next look"), "›")}${btn("flip-play", loc.p("Pause"), loc.p("Pause"))}</div></div>` });
 }
 
-// The Screenshots page: real in-game captures, grouped by what they show.
-export function screenshotsPage(model, loc = EN) {
+// The Screenshots page: real in-game captures, grouped by what they show. With `live` (the release has a live
+// copy), a line points to the Try page.
+export function screenshotsPage(model, loc = EN, live = null) {
   const n = readyShots().length;
   const count = n ? loc.pn({ one: "<strong>{n}</strong> in-game screenshot", other: "<strong>{n}</strong> in-game screenshots" }, n) : loc.p("New in-game screenshots are on the way");
   const lead = n ? loc.p("Real captures from the game, not mock-ups. Click one to see it full size.") : loc.p("New captures from the game are on the way. Until then, each caption says what its picture will show.");
@@ -1088,9 +1090,36 @@ export function screenshotsPage(model, loc = EN) {
     ownDescription: !n,
     translated: true,
     body: `${pageHero(loc.t("title./screenshots/"), lead)}
-${glance([count, ...(model && !model.same ? [loc.p("Shots of things only the next release has hide with the rest of it")] : []), ...(n ? [loc.p(`The same pictures sit beside their module on <a href="/features/">Features</a>`)] : [])])}
+${glance([count, ...(model && !model.same ? [loc.p("Shots of things only the next release has hide with the rest of it")] : []), ...(n ? [loc.p(`The same pictures sit beside their module on <a href="/features/">Features</a>`)] : []), ...(live ? [loc.p(`Or <a href="/try/">try Vanguard in your browser</a>: its own code, live`)] : [])])}
 ${lookFlip(loc)}
 <div class="dis-grid">${SHOT_GROUPS.map((g) => shotGroup(g, loc)).join("\n")}</div>
 ${n ? `<p class="small">${loc.p("Taken in WoW Forever, in the Slate and brass look unless the caption names another. Names of other players are blurred or cropped out.")}</p>` : ""}`,
+  };
+}
+
+// ------------------------------------------------------------------ Try (the live copy)
+
+// The Try page: the current release's live copy (scripts/live.mjs), Vanguard's own code in its test client, in a
+// frame that loads only when the reader starts it (it is several megabytes). Every claim is about that copy: what
+// runs, what is a stand-in, and that nothing is kept. `live` is scripts/lib/live.mjs's liveCopy(); the page exists
+// only when the release has one (Cliff allowed a labelled live copy beside the real screenshots on 2026-12-16).
+export function tryPage(live, loc = EN) {
+  const version = esc(live.version);
+  const shots = `<a href="/screenshots/">${loc.p("the screenshots")}</a>`;
+  return {
+    path: "/try/",
+    title: loc.p("Try Vanguard"),
+    description: loc.p("Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything."),
+    ownDescription: true,
+    translated: true,
+    scripts: ["/assets/try.js"],
+    body: `${pageHero(esc(loc.p("Try Vanguard in your browser")), loc.p("Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.", { version }))}
+${glance([loc.p("A live copy, not the game: the map, icons and font are stand-ins"), loc.p("Nothing is saved, and nothing reaches the game"), loc.p("For how it looks in the game, see {shots}", { shots })])}
+<div class="try" data-try>
+<p class="try-start"><button type="button" class="button" data-try-start>${loc.p("Start the live copy")}</button> <span class="small">${loc.p("About {mb} MB to download. Best on a computer.", { mb: megabytes(live.download) })}</span></p>
+<iframe class="try-frame" title="${esc(loc.p("Vanguard, live"))}" data-src="/try/live/" hidden></iframe>
+<noscript><p>${loc.p("The live copy needs scripts turned on.")}</p></noscript>
+</div>
+<p class="small">${loc.p("Pick a scene above the picture. The address follows it, so a link opens the same scene.")} <a href="/try/live/" data-try-full>${loc.p("Open it on its own page")}</a></p>`,
   };
 }

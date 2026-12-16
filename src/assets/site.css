@@ -747,3 +747,8 @@ code.tip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; 
 .cmp-label { position: absolute; top: 8px; padding: 2px 8px; border-radius: var(--r-1); background: color-mix(in oklab, var(--bg) 80%, transparent); font-size: var(--fs-xs); font-weight: 600; }
 .cmp-label.l { left: 8px; } .cmp-label.r { right: 8px; }
 .cmp-range { position: absolute; left: 0; right: 0; bottom: 8px; width: calc(100% - 16px); margin: 0 8px; accent-color: var(--accent); }
+
+/* ------------------------------------------------------------------ Try (/try/): the live copy in a frame */
+.try { margin: 16px 0; }
+.try-start { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.try-frame { display: block; width: 100%; min-height: 240px; border: 1px solid var(--divider); border-radius: var(--r-2); background: #0b0d12; }

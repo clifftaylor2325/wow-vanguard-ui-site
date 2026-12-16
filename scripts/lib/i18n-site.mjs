@@ -400,10 +400,11 @@ export function scriptStrings(loc) {
 }
 
 // Every internal link in some HTML moved into the language's folder
-// (href="/settings/" -> href="/de/settings/"); assets, fonts and the API stay put.
+// (href="/settings/" -> href="/de/settings/"); assets, fonts, the API and the Try page's live copy (one for every
+// language) stay put.
 export function localiseLinks(html, loc) {
   if (loc.english) return html;
-  return html.replace(/href="\/(?!\/|assets\/|fonts\/|api\/)/g, `href="${loc.prefix}/`);
+  return html.replace(/href="\/(?!\/|assets\/|fonts\/|api\/|try\/live\/)/g, `href="${loc.prefix}/`);
 }
 
 // Every published language's copy of a page: the language with the page's
