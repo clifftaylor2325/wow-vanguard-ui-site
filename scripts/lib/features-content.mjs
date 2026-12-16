@@ -78,7 +78,7 @@ export const MORE = {
   QuestTracker: { more: "Each quest you watch, with its level in its difficulty color, its objectives as rows (muted gray with a check when done) or \"{ui:Ready to turn in}\", and its quest item as a button beside it. Left-click a quest to open it, Shift-click to point the arrow at it, right-click to stop watching it, and order it as the game does or nearest first.",
     check: ["each quest you watch as \"[12] Title\" in its difficulty color", "its objectives as rows like the quest log's", "once done it turns muted gray with a check before it) or \"Ready to turn in\"", "its usable quest item as a button beside it", "Left-click a quest to open it", "Shift-click to point the arrow at it", "right-click to stop watching it", "order it as the game does", "or nearest first"], from: "Quest tracker" },
   QuestLog: { more: "Your quests under their zones (click a zone to fold it), with the chosen quest's text, objectives and rewards, and {ui:Track}, {ui:Share}, {ui:Abandon} and {ui:Map} buttons. The game's quest log key and /vg quests open it.",
-    check: ["your quests under their zones", "each zone a small-capitals header with a chevron: click it to fold the zone", "the chosen quest's text, its objectives as rows", "Track/Untrack", "Share (in a group) and Map along the right, and Abandon", "the game's quest log key", "`/vg quests`) open Vanguard's own"], from: "Quest log" },
+    check: ["your quests under their zones", "each zone a small-capitals header with a chevron: click it to fold the zone", "the chosen quest's text, its objectives as rows", "Track/Untrack", "Share (in a group) and Map", "along the right, and Abandon", "the game's quest log key", "`/vg quests`) open Vanguard's own"], from: "Quest log" },
   QuestAuto: { more: "Accept quests (and quests a party member shares with you, on its own switch), turn in finished ones and skip the chatter when an NPC has just one quest for you. It never picks a reward for you unless you also switch on taking the one that sells for most. Hold Shift while talking to skip it.",
     check: ["accept quests a party member shares with you (its own switch", "turn in finished ones (it never chooses among rewards for you, unless you also switch on \"take the one that sells for most\"", "skip the chatter when an NPC has just one quest for you", "hold Shift while talking to skip it"], from: "Quest automation" },
   GameAlerts: { more: "Loss of control and the talking head on flat panels (or the talking head hidden). On a Hardcore realm, death notices take the theme's font and red. If you like, a rare that shows up on your minimap is announced once, out of combat.",
@@ -341,6 +341,42 @@ export const LONGER = {
     R("One line under the game's trade window says what each side gives at your own auction prices, else at what a merchant pays, with the gold each side put in.", "hangs one line under the game's trade window while you trade with another player", "Each side's items count at your own auction price for them", "else at what a merchant pays", "the gold each side put in counts as it is"),
     R("For five seconds after the other player changes an item or their gold, a mark under the line says so, and it never clicks Trade or puts anything in.", "for five seconds after the other player changes an item or their gold", "it never clicks Trade or puts anything in"),
   ],
+  AfterTrainer: [
+    R("When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.", "says where each new spell or rank went when you close a trainer", "posts a notice in the notice lane"),
+    R("{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.", "with **Swap**, which puts the new rank on that button", "with **Place**, which puts it on the first empty button of your bars", "Swap and Place wait for the end of a fight"),
+  ],
+  MapLayers: [
+    R("A {ui:Layers} button at the world map's bottom left has a switch for each kind of pin: flight points, dungeon doors, your places and the herbs, ore and chests you found.", "A **Layers** button at the world map's bottom left opens one menu with a switch for each", "**Flight points**", "**Dungeon doors**", "**Your places**", "**Your finds**"),
+    R("A flight point you have not found yet is drawn faint, and the same marks can show on the minimap.", "one you have not found yet is drawn faint", "**On the minimap too**"),
+  ],
+  NeverFull: [
+    R("When your bags are full, a card names the cheapest stack you carry and what it fetches, with {ui:Drop it} and {ui:Not now}.", "names the cheapest stack you carry and what it fetches", "with **Drop it** and **Not now**"),
+    R("A quest item, an item with no sell price and an item on your lists are never offered, and nothing is dropped in a fight or without your press.", "Never offered: a quest item, an item with no sell price", "an item on your lists", "Nothing is dropped in a fight, or without your press"),
+  ],
+  Path: [
+    R("{ui:Where next} at the top of the quest log opens a card with up to four zones on your continent whose level range fits you, each with the quests you hold and can pick up there.", "**Where next** at the top of the quest log", "It lists up to four zones on your continent whose level range", "the quests you hold there", "the quests to pick up there"),
+    R("{ui:Take me} points the game's arrow at the nearest camp's first pick-up.", "**Take me** points the game's arrow at the nearest camp's first pick-up"),
+  ],
+  Places: [
+    R("It remembers where you stood when a merchant, trainer, banker, auctioneer or flight master opened their window, or when you opened a mailbox.", "remembers where you stood when a merchant, trainer, banker, auctioneer or flight master opened their window, or when you opened a mailbox"),
+    R("Wherever Vanguard names one of them, a {ui:Show} link or button puts the game's waypoint on that spot, and nothing is noted in a fight.", "Wherever Vanguard names one of them it adds a **Show** link or button that puts the game's waypoint on that spot", "Nothing is noted in a fight"),
+  ],
+  Plan: [
+    R("It runs a plan written as plain lines, by you, a friend or an assistant: paste it into the import box and a movable card shows the step you are on.", "runs a plan written as plain lines, by you, a friend or an assistant", "a movable card", "shows the step you are on"),
+    R("Each step says whether the game ticks it or you do, and the card says that Vanguard didn't write the plan.", "\"The game ticks this one.\"", "\"You tick this one: the game can't show it.\"", "Vanguard didn't write this plan"),
+  ],
+  SmartButtons: [
+    R("A row of six buttons at the top of the screen fills itself from your bags and spells: food, drink, two kinds of potion, a bandage and a mount or travel form.", "a row of six buttons at the top of the screen", "fill themselves from your bags and spells"),
+    R("Each holds the best of its kind you can use, and among equals one you conjured before one you bought.", "Each item button holds the best of its kind you can use", "among equals one you conjured (it has no sell price) before one you bought"),
+  ],
+  Wanted: [
+    R("Point at any item and press its key to put it on your list, up to 100 for each character; the same key takes it off again.", "keeps the items you want, for each character, up to 100", "Point at any item, so its tooltip shows", "the same key takes it off again"),
+    R("Its tooltip, its loot roll and the dungeon card then say so, and trade chat rings when someone links it.", "its tooltip says \"On your wanted list\", in green", "a loot roll for it says so first on Best use's roll line", "the dungeon card counts the wanted items that drop where you stand", "a line on a numbered channel (trade chat) that links it rings"),
+  ],
+  WatchList: [
+    R("A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.", "puts a few icons up and right of your character", "for the buffs you care about", "while it is gone its icon shows greyed with a red \"!\""),
+    R("It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.", "a spell the game has lit on its buttons", "a spell you cast that went on a cooldown longer than the global one", "a debuff you put on a target", "It shows and tells; it never casts"),
+  ],
   TownRun: [
     R("It weighs what Vanguard already remembers of your play: spells waiting at your trainer, grays to sell, worn gear, stock you are short of, auction mail and quests ready to turn in.", "works out, from what Vanguard already remembers of your play, whether it is worth going to town yet", "spells waiting at your trainer", "worn gear", "quests in your log ready to turn in"),
     R("The count shows on the info strip beside your gold, and its tooltip lists the reasons.", "The count shows on the info strip", "its tooltip lists the reasons"),
@@ -463,7 +499,7 @@ export const LONGER = {
     R("The level is colored by how hard the unit is for you, and your target also gets a 2-pixel accent glow.", "the level (colored by how hard the unit is for you)", "a 2-pixel accent glow"),
     R("The quest \"!\" shows when the game says so plainly or the unit's tooltip data lists a quest of yours, and a switch turns it off.", "when the game says so plainly, or when the unit's tooltip data from the client lists a quest title or objective of yours"),
     R("Players' plates show their big defensives and important buffs, and the buffs you cast on friendly players, right of the bar; the plate under the mouse gets a faint wash, so you can see which one a click will hit.", "Players' plates show their buffs right of the bar: big and external defensives and important buffs (immunities, major cooldowns) on friend and foe", "the buffs you cast on friendly players", "The plate under the mouse gets a faint wash, so you can see which one a click will hit"),
-    R("A plate first drawn during a fight uses Vanguard's own icons, and switches to the game's when the fight ends.", "A plate first drawn during a fight uses Vanguard's own icons", "switches to the client's when the fight ends"),
+    R("A plate first drawn during a fight uses Vanguard's own icons, and switches to the game's when the fight ends.", "A plate first drawn during a fight uses Vanguard's own icons", "switches to the client's once the fight ends"),
   ],
   Situations: [
     R("One situation holds at a time: the first of PvP, Instance, Raid, Party, Resting and Solo.", "One situation holds at a time, the first of PvP"),

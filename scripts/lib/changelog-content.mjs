@@ -730,10 +730,46 @@ RELEASE_NOTES["v1.2.1"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.3.0"] = { groups: [
+    { id: "new", title: "New", items: [
+      { label: "{ui:Your places}", text: "Vanguard remembers where you met each merchant, trainer, banker, auctioneer, flight master and mailbox, and {ui:Show} sets the waypoint back to that spot.", from: [994] },
+      { label: "{ui:Where to get it}", text: "One list of everywhere you can get what you are short of, nearest first: bags, bank, your other characters, merchants and the auction house.", from: [994] },
+      { label: "One item's rules", text: "{ui:Rules for held item} shows every rule Vanguard has for one item and warns when two of them clash.", from: [994] },
+      { label: "What it remembers", text: "General lists everything Vanguard keeps for you, with counts and dates, and {ui:Forget} empties one row.", from: [994] },
+      { label: "Sorted for town", text: "In a city or an inn the bag's first cards are {ui:Keep}, {ui:Sell} and {ui:Bank}, then your mail cards and {ui:Post}, and each card's button does its errand while the matching window is open.", from: [996] },
+      { label: "New spells", text: "When you close a trainer, a card says where each new spell or rank went, with {ui:Swap} and {ui:Place} to put it on your bars.", from: [996] },
+      { label: "Where to level", text: "{ui:Where next} in the quest log lists the zones for your level with their quests, and {ui:Take me} points the arrow at a quest giver there.", from: [999] },
+      { label: "Map pins", text: "A {ui:Layers} menu on the world map shows flight points, dungeon doors, your places and the herbs, ore and chests you found, on the map and the minimap.", from: [999] },
+      { label: "Plans", text: "A plan of plain steps pasted into the import box gets a card that walks you through it, ticking the steps the game can see.", from: [1005] },
+      { label: "Buffs and procs", text: "The watch list shows an icon by your character when your buff is missing, a proc lights, a cooldown is ready or your debuff on the target is about to end.", from: [998, 1001] },
+      { label: "Best food at hand", text: "A row of buttons always holds your best food, water, potions and bandage, and one for your mount or travel form.", from: [998] },
+      { label: "Full bags", text: "When your bags fill while looting, a card offers to drop the cheapest stack, never a quest item or one on your lists.", from: [998] },
+      { label: "Items you want", text: "A key puts the item under your mouse on your wanted list; its tooltip, its loot roll and the dungeon card then say so, and trade chat rings when someone links it.", from: [1000] },
+      { label: "Groups", text: "The group board also lists groups from the game's own group list, and {ui:Find a group} in the quest log opens it for that quest's dungeon.", from: [996, 1000] },
+      { label: "Settings as text", text: "{ui:Copy settings as text} writes every setting as a plain line, and pasted lines show what each would change before anything does.", from: [1005] },
+      { label: "{ui:Safe start}", text: "After a bad login, Vanguard starts the next one with its parts off and a card to go back to a backup, turn off what failed or start as usual.", from: [1007, 1008] },
+    ] },
+    { id: "improved", title: "Improved", items: [
+      { label: "{ui:Dungeon card}", text: "The dungeon card names the drops you want, gear from the game's journal that beats what you wear, and your kills and wipes from last time.", from: [1000] },
+      { label: "Fights", text: "A repair or junk sale at a merchant you opened in a fight happens as the fight ends, and the {ui:Level-up card} waits for the fight too.", from: [1007, 1008] },
+      { label: "Setup", text: "The Look step names the other looks under the theme rows.", from: [990] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Dungeons", text: "A fight in a dungeon no longer fills the error list with an aura error, and logging in inside one no longer says a script ran too long.", from: [991] },
+      { label: "Herb pouch", text: "The herb pouch card is never left empty.", from: [993] },
+      { label: "Nameplates", text: "After a /reload in the middle of a pull, nameplates no longer freeze when the fight ends.", from: [1008] },
+      { label: "Cooldown rows", text: "With Vanguard's look off for cooldowns, the game's cooldown rows sit clear of the action bars, and the character model's buttons no longer overlap.", from: [997] },
+      { label: "Quest map", text: "{ui:Map} in the quest log opens the world map on your own zone with the quest selected.", from: [1010] },
+      { label: "{ui:Click casting}", text: "The {ui:Click casting} page says how to reach the game's click bindings window instead of opening it, so that window saves its changes.", from: [1010] },
+      { label: "Merchant", text: "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.", from: [1010] },
+      { label: "Boss kills", text: "A boss killed after a /reload in its fight counts on the dungeon card.", from: [1010] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.2.1 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.3.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.2.1",
+  after: "v1.3.0",
   groups: [],
 };
