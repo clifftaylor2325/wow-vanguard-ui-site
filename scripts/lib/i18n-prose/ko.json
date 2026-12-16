@@ -1581,5 +1581,20 @@
  "Options switches": "옵션 스위치",
  "A click on a switch's pill in the options window flips it again.": "설정 창에서 스위치의 알약 부분을 클릭하면 다시 전환됩니다.",
  "Options cards": "설정 카드",
- "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "설정 창의 모든 카드가 다시 설정을 보여 줍니다. 1.2.0에서는 일부 카드가 제목에서 멈추고 서로 겹쳤습니다."
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "설정 창의 모든 카드가 다시 설정을 보여 줍니다. 1.2.0에서는 일부 카드가 제목에서 멈추고 서로 겹쳤습니다.",
+ "Try Vanguard": "Vanguard 체험하기",
+ "the screenshots": "스크린샷",
+ "Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything.": "가상의 캐릭터로 브라우저에서 실행되는 Vanguard의 실제 코드: 옵션을 열고, 외형을 바꾸고, 아무거나 눌러 보세요.",
+ "Try Vanguard in your browser": "브라우저에서 Vanguard 체험하기",
+ "Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.": "가상의 캐릭터로 이 페이지에서 실행되는 Vanguard {version}의 실제 코드입니다. 옵션을 열고, 외형을 바꾸고, 아무거나 눌러 보세요. 애드온이 응답합니다.",
+ "A live copy, not the game: the map, icons and font are stand-ins": "게임이 아닌 실시간 사본: 지도, 아이콘, 글꼴은 대체물입니다",
+ "Nothing is saved, and nothing reaches the game": "아무것도 저장되지 않으며 게임에도 전달되지 않습니다",
+ "For how it looks in the game, see {shots}": "게임 속 모습은 {shots}에서 보세요",
+ "Start the live copy": "실시간 사본 시작",
+ "About {mb} MB to download. Best on a computer.": "약 {mb} MB를 내려받습니다. 컴퓨터에서 가장 좋습니다.",
+ "Vanguard, live": "Vanguard 실시간",
+ "The live copy needs scripts turned on.": "실시간 사본은 스크립트가 켜져 있어야 합니다.",
+ "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "그림 위에서 장면을 고르세요. 주소가 따라가므로 링크를 열면 같은 장면이 열립니다.",
+ "Open it on its own page": "별도 페이지에서 열기",
+ "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "또는 <a href=\"/try/\">브라우저에서 Vanguard를 체험하세요</a>: 실제 코드, 실시간"
 }

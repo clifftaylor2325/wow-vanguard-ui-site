@@ -33,8 +33,9 @@ const dist = cfg.outDir;
 const page = (p) => fs.readFileSync(path.join(dist, p, "index.html"), "utf8");
 // Each published language's folder below the root ("" for English, "de/" and so on).
 const LANG_DIRS = publishedLocales(cfg.locales).map((l) => (l.code === "en" ? "" : `${l.code}/`));
-// Every page's folder in one language: the 13 in the sidebar, then each feature area's page.
-const ALL_PAGES = ["", "install", "start", "features", "commands", "settings", "profiles", "help", "feedback", "changelog", "credits", "support", "screenshots", ...AREAS.map(([a]) => `features/${a.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`)];
+// Every page's folder in one language: the 13 in the sidebar, then each feature area's page, then Try when the
+// release has a live copy (test/try.test.mjs).
+const ALL_PAGES = ["", "install", "start", "features", "commands", "settings", "profiles", "help", "feedback", "changelog", "credits", "support", "screenshots", ...AREAS.map(([a]) => `features/${a.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`), ...(fs.existsSync(path.join(dist, "try", "index.html")) ? ["try"] : [])];
 const meta = JSON.parse(fs.readFileSync(cfg.releaseJson, "utf8"));
 const refs = { release: meta.current, next: cfg.sourceRef };
 
@@ -358,8 +359,9 @@ test("no zip is shipped and nothing offers a download", () => {
     }
     if (/\/download\//.test(t)) bad.push(`${rel}: mentions /download/`);
     // The feedback form's shared code hashes error lines (Web Crypto "SHA-256") for the
-    // bug fingerprint; that is not a download checksum, so assets/feedback/ is skipped.
-    if (!rel.split(path.sep).join("/").startsWith("assets/feedback/") && /SHA-256|sha256|checksum/i.test(t)) bad.push(`${rel}: shows a checksum`);
+    // bug fingerprint, and the Try page's live copy carries the addon's own code; neither is a
+    // download checksum, so assets/feedback/ and try/live/ are skipped.
+    if (!/^(assets\/feedback|try\/live)\//.test(rel.split(path.sep).join("/")) && /SHA-256|sha256|checksum/i.test(t)) bad.push(`${rel}: shows a checksum`);
   }
   assert.deepEqual(bad, [], `download links or checksums found: ${bad.join(" | ")}`);
 });
@@ -528,8 +530,8 @@ test("internal links point at pages and anchors that exist", () => {
       if (/^https?:/.test(href)) continue;
       const [p, hash] = href.split("?")[0].split("#");
       const target = p === "" ? `/${d}` : p;
-      if (target.startsWith("/assets/") || target.startsWith("/fonts/") || /\.\w+$/.test(target)) {
-        if (!fs.existsSync(path.join(dist, target))) bad.push(`${d}: ${href}`);
+      if (target.startsWith("/assets/") || target.startsWith("/fonts/") || target.startsWith("/try/live/") || /\.\w+$/.test(target)) {
+        if (!fs.existsSync(path.join(dist, target.endsWith("/") ? `${target}index.html` : target))) bad.push(`${d}: ${href}`);
         continue;
       }
       if (!ids[target]) bad.push(`${d}: ${href}`);
@@ -1070,14 +1072,15 @@ test("search engines index only the site's own domain, not the Pages hosts", () 
   const headers = fs.readFileSync(path.join(dist, "_headers"), "utf8");
   assert.match(headers, /\nhttps:\/\/vanguard-ui\.pages\.dev\/\*\n  X-Robots-Tag: noindex\n/, "the Pages project host is noindex");
   assert.match(headers, /\nhttps:\/\/:preview\.vanguard-ui\.pages\.dev\/\*\n  X-Robots-Tag: noindex\n/, "preview deploys are noindex");
-  assert.equal((headers.match(/X-Robots-Tag/g) || []).length, 2, "nothing on vanguardui.com is noindex");
+  assert.match(headers, /\n\/try\/live\/\*\n(  .+\n)*  X-Robots-Tag: noindex\n/, "the Try page's frame is noindex");
+  assert.equal((headers.match(/X-Robots-Tag/g) || []).length, 3, "nothing else on vanguardui.com is noindex");
 });
 
 test("only the files pages load by a ?v=<hash> URL are cached as immutable", () => {
   const headers = fs.readFileSync(path.join(dist, "_headers"), "utf8");
   const immutable = [...headers.matchAll(/^(\S+)\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable\n/gm)].map((m) => m[1]).sort();
   const stamped = [...new Set([...page("").matchAll(/"(\/assets\/[^"?]+)\?v=[0-9a-f]{8}"/g)].map((m) => m[1]))];
-  assert.deepEqual(immutable, ["/assets/favicon.svg", "/assets/feedback.js", "/assets/site.css", "/assets/site.js", "/assets/theme.css"]);
+  assert.deepEqual(immutable, ["/assets/favicon.svg", "/assets/feedback.js", "/assets/site.css", "/assets/site.js", "/assets/theme.css", "/assets/try.js"]);
   for (const f of stamped) assert.ok(immutable.includes(f), `${f} is stamped but not cached long`);
   assert.equal((headers.match(/immutable/g) || []).length, immutable.length, "no other rule is immutable");
 });

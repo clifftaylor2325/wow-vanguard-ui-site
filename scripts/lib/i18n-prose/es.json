@@ -1593,5 +1593,20 @@
  "Options switches": "Interruptores de las opciones",
  "A click on a switch's pill in the options window flips it again.": "Un clic en la pastilla de un interruptor de la ventana de opciones vuelve a cambiarlo.",
  "Options cards": "Tarjetas de opciones",
- "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Cada tarjeta de la ventana de opciones vuelve a mostrar sus ajustes; en 1.2.0 algunas se quedaban en su título y se montaban unas sobre otras."
+ "Every card in the options window shows its settings again; in 1.2.0 some stopped at their titles and lay over each other.": "Cada tarjeta de la ventana de opciones vuelve a mostrar sus ajustes; en 1.2.0 algunas se quedaban en su título y se montaban unas sobre otras.",
+ "Try Vanguard": "Prueba Vanguard",
+ "the screenshots": "las capturas",
+ "Vanguard's own code running in your browser on a made-up character: open the options, change the look, press anything.": "El propio código de Vanguard funcionando en tu navegador con un personaje inventado: abre las opciones, cambia el aspecto, pulsa lo que quieras.",
+ "Try Vanguard in your browser": "Prueba Vanguard en tu navegador",
+ "Vanguard {version}'s own code, running in this page on a made-up character. Open the options, change the look, press anything: the addon answers.": "El propio código de Vanguard {version}, funcionando en esta página con un personaje inventado. Abre las opciones, cambia el aspecto, pulsa lo que quieras: el addon responde.",
+ "A live copy, not the game: the map, icons and font are stand-ins": "Una copia en vivo, no el juego: el mapa, los iconos y la fuente son sustitutos",
+ "Nothing is saved, and nothing reaches the game": "No se guarda nada y nada llega al juego",
+ "For how it looks in the game, see {shots}": "Para ver cómo se ve en el juego, mira {shots}",
+ "Start the live copy": "Iniciar la copia en vivo",
+ "About {mb} MB to download. Best on a computer.": "Unos {mb} MB de descarga. Mejor en un ordenador.",
+ "Vanguard, live": "Vanguard, en vivo",
+ "The live copy needs scripts turned on.": "La copia en vivo necesita los scripts activados.",
+ "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Elige una escena encima de la imagen. La dirección la sigue, así que un enlace abre la misma escena.",
+ "Open it on its own page": "Abrirla en su propia página",
+ "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "O <a href=\"/try/\">prueba Vanguard en tu navegador</a>: su propio código, en vivo"
 }

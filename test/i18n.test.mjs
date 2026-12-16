@@ -135,10 +135,10 @@ test("the addon's translations: the newer source's rows win; no file or English 
   assert.equal(addonTranslations([rel], "enUS").size, 0);
 });
 
-test("internal links move into the language's folder; assets, fonts and the API stay", () => {
+test("internal links move into the language's folder; assets, fonts, the API and the live copy stay", () => {
   const de = siteLocale(LOCALES.find((l) => l.code === "de"));
-  const html = '<a href="/settings/#x"></a><a href="/"></a><img src="/assets/a.webp"><a href="/assets/shots/b.webp"></a><a href="/fonts/f.ttf"></a><a href="/api/feedback"></a><a href="https://ko-fi.com/x"></a><a href="#top"></a>';
-  assert.equal(localiseLinks(html, de), '<a href="/de/settings/#x"></a><a href="/de/"></a><img src="/assets/a.webp"><a href="/assets/shots/b.webp"></a><a href="/fonts/f.ttf"></a><a href="/api/feedback"></a><a href="https://ko-fi.com/x"></a><a href="#top"></a>');
+  const html = '<a href="/settings/#x"></a><a href="/"></a><img src="/assets/a.webp"><a href="/assets/shots/b.webp"></a><a href="/fonts/f.ttf"></a><a href="/api/feedback"></a><a href="/try/"></a><a href="/try/live/"></a><a href="https://ko-fi.com/x"></a><a href="#top"></a>';
+  assert.equal(localiseLinks(html, de), '<a href="/de/settings/#x"></a><a href="/de/"></a><img src="/assets/a.webp"><a href="/assets/shots/b.webp"></a><a href="/fonts/f.ttf"></a><a href="/api/feedback"></a><a href="/de/try/"></a><a href="/try/live/"></a><a href="https://ko-fi.com/x"></a><a href="#top"></a>');
   assert.equal(localiseLinks(html, siteLocale()), html);
 });
 
@@ -492,7 +492,8 @@ test("every page says its language and links every language's copy, plus x-defau
 
 test("the sitemap lists every page in every language", () => {
   const xml = fs.readFileSync(path.join(out, "sitemap.xml"), "utf8");
-  const paths = [...NAV.map((n) => n.path), ...AREAS.map(([a]) => `/features/${a.toLowerCase().replace(/[^a-z0-9]+/g, "-")}/`)];
+  const tryPage = fs.existsSync(path.join(out, "try", "index.html")) ? ["/try/"] : [];
+  const paths = [...NAV.map((n) => n.path), ...AREAS.map(([a]) => `/features/${a.toLowerCase().replace(/[^a-z0-9]+/g, "-")}/`), ...tryPage];
   for (const l of ALL) for (const p of paths) assert.ok(xml.includes(`<loc>${base}${l === ENGLISH ? "" : `/${l.code}`}${p}</loc>`), `${l.code} ${p}`);
   assert.equal((xml.match(/<url>/g) || []).length, ALL.length * paths.length);
 });
