@@ -17,11 +17,12 @@ function followScene() {
   if (full) full.href = `${frame.dataset.src}${scene}`;
 }
 
-// Sizes the frame to the live page inside it, which fits its picture to the frame's width.
+// Sizes the frame to the live page inside it, which fits its picture to the frame's width. The body's own height, not
+// the document's, so the frame shrinks again when the picture does (the document is never shorter than the frame).
 function fitFrame() {
   const doc = frame.contentDocument;
   if (!doc?.body) return;
-  new ResizeObserver(() => { frame.style.height = `${doc.documentElement.scrollHeight}px`; }).observe(doc.body);
+  new ResizeObserver(() => { frame.style.height = `${doc.body.scrollHeight}px`; }).observe(doc.body);
   frame.contentWindow.addEventListener("hashchange", followScene);
 }
 

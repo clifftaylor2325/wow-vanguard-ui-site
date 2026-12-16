@@ -15,9 +15,10 @@ import { LIVE_SCRIPT, liveCurrentFile, liveDir } from "./lib/live.mjs";
 
 const cfg = loadConfig();
 
-// Runs a command in `cwd`, its output shown only when it fails.
+// Runs a command in `cwd`, its output shown only when it fails. npm is a .cmd file on Windows, which only a shell starts.
 function run(cmd, args, cwd) {
-  return execFileSync(cmd, args, { cwd, stdio: ["ignore", "pipe", "pipe"], maxBuffer: 64 << 20 }).toString();
+  const shell = cmd === "npm" && process.platform === "win32";
+  return execFileSync(cmd, args, { cwd, shell, stdio: ["ignore", "pipe", "pipe"], maxBuffer: 64 << 20 }).toString();
 }
 
 // The commit the release tag points to.
@@ -36,12 +37,15 @@ function hasScript(commit) {
 // Writes the copy into dir/out from the release's files in dir/src, with the addon's packages (no install scripts).
 function makeCopy(commit, dir) {
   const src = path.join(dir, "src");
+  const tar = path.join(dir, "src.tar");
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(src, { recursive: true });
-  execFileSync("sh", ["-c", `git archive ${commit} | tar -x -C "${src}"`], { cwd: cfg.sourcePath, stdio: ["ignore", "ignore", "pipe"] });
+  run("git", ["archive", "--format=tar", "-o", tar, commit], cfg.sourcePath);
+  run("tar", ["-xf", tar, "-C", src], dir);
   run("npm", ["ci", "--ignore-scripts", "--no-audit", "--no-fund"], src);
-  run("node", [LIVE_SCRIPT, "--out", path.join(dir, "out")], src);
+  run(process.execPath, [LIVE_SCRIPT, "--out", path.join(dir, "out")], src);
   fs.rmSync(src, { recursive: true, force: true });
+  fs.rmSync(tar, { force: true });
 }
 
 // Entry point.
