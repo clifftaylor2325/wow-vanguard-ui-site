@@ -8,13 +8,13 @@ import { defaultLabel } from "./extract.mjs";
 // Feature areas for grouping the Features page (plan §3.2). A module that
 // isn't listed still shows, under "Other".
 export const AREAS = [
-  ["Unit frames", ["UnitFrames", "CastBars", "FrameAuras", "PlayerAuras", "ComboPoints", "ClassBars", "PowerTicks", "SwingTimer", "UnitExtras", "PartyExtras"]],
+  ["Unit frames", ["UnitFrames", "CastBars", "FrameAuras", "PlayerAuras", "ComboPoints", "ClassBars", "PowerTicks", "SwingTimer", "UnitExtras", "PartyExtras", "WatchList"]],
   ["Raid and group", ["RaidFrames", "RaidAuras", "RaidHealing", "RaidStatus", "MainTanks", "RaidTools", "ClickCast", "GroupThreat", "Rolls", "OfficerLoot", "GroupBoard"]],
-  ["Action bars", ["ActionBars", "SpecialBars", "DataBars", "CooldownGaps", "CooldownGlow", "CooldownKeys", "SpellRanks"]],
-  ["Map and HUD", ["Minimap", "MinimapButtons", "InfoStrip", "MenuStrip", "BrokerStrip", "HudText", "Waypoints"]],
+  ["Action bars", ["ActionBars", "SpecialBars", "DataBars", "CooldownGaps", "CooldownGlow", "CooldownKeys", "SpellRanks", "SmartButtons", "AfterTrainer"]],
+  ["Map and HUD", ["Minimap", "MinimapButtons", "InfoStrip", "MenuStrip", "BrokerStrip", "HudText", "Waypoints", "MapLayers"]],
   ["Chat", ["Chat", "ChatExtras", "ChatWatch", "ChatFilter", "ChatBubbles", "ChatHistory", "ChatWindows"]],
-  ["Items and money", ["Bags", "Merchant", "VendorMemory", "AuctionHelper", "Errands", "Inventory", "Upgrades", "CraftQueue", "MailTools", "CharacterExtras", "TownRun", "BestUse", "LevelUpCard", "FairTrade"]],
-  ["Quests", ["QuestDialog", "QuestTracker", "QuestLog", "QuestAuto", "QuestHistory", "QuestGuide", "QuestArrow", "QuestMinimap"]],
+  ["Items and money", ["Bags", "Merchant", "VendorMemory", "AuctionHelper", "Errands", "Inventory", "Upgrades", "CraftQueue", "MailTools", "CharacterExtras", "TownRun", "BestUse", "LevelUpCard", "FairTrade", "Places", "NeverFull", "Wanted"]],
+  ["Quests", ["QuestDialog", "QuestTracker", "QuestLog", "QuestAuto", "QuestHistory", "QuestGuide", "QuestArrow", "QuestMinimap", "Path", "Plan"]],
   ["Comfort and more", ["AfkScreen", "AutoAccept", "GameAlerts", "GameTools", "FightHistory", "InstancePrep", "Windows", "Tooltips", "Nameplates", "Situations", "Quiet", "TalentPlanner", "Meter", "Coexist", "WhatsThis", "ChangeHistory", "Postcard", "Noticed", "MoveIn", "PointBack"]],
 ];
 

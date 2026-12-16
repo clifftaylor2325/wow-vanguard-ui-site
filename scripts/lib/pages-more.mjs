@@ -205,7 +205,7 @@ function profileShare(w, news, v, fuiPrefix, loc) {
 <ol class="steps">
   <li>${loc.p("<strong>Export.</strong> Click <strong>{button}</strong> on the Profiles page, or type <code>/vg export</code>. A window opens with the text already selected. Its title says “{title}” (with <code>/vg export</code>: “{slashTitle}”). Press <kbd>Ctrl</kbd>+<kbd>C</kbd> to copy it, then click <strong>{close}</strong>.", { button: lb("opt", "Export profile"), title: qa("opt", "Vanguard export  Ctrl+C to copy"), slashTitle: exportTitle, close: lb("dlg", "Close") })}</li>
   <li>${loc.p("<strong>Send it to yourself</strong> in any way you like, as long as the whole text arrives.")}</li>
-  <li>${loc.p("<strong>Import.</strong> On the other PC, click <strong>{button}</strong> on the Profiles page or type <code>/vg import</code>. A window titled “{title}” opens. Paste with <kbd>Ctrl</kbd>+<kbd>V</kbd> and click <strong>{import}</strong>.", { button: lb("opt", "Import"), title: qa("slash", "Paste a Vanguard string, then Import"), import: lb("dlg", "Import") })}</li>
+  <li>${loc.p("<strong>Import.</strong> On the other PC, click <strong>{button}</strong> on the Profiles page or type <code>/vg import</code>. A window titled “{title}” opens. Paste with <kbd>Ctrl</kbd>+<kbd>V</kbd> and click <strong>{import}</strong>.", { button: lb("opt", "Import"), title: qa("slash", "Paste a Vanguard string, setting lines or a plan, then Import"), import: lb("dlg", "Import") })}</li>
 </ol>
 <h3 id="import-whole">${loc.p("What importing a whole profile does")}</h3>
 <p>${loc.p("The profile is saved as a new profile called “Imported”. If you already have one with that name, it's called “Imported 2”, then “Imported 3”, and so on. Nothing you already have is overwritten.")}</p>
