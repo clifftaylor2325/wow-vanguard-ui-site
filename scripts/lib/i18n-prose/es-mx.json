@@ -1687,5 +1687,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Después de {ui:Search the list}, una barra delgada recorre las filas hasta que el juego responde.",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "La tarjeta de la bolsa de hierbas muestra sus hierbas; el juego las dibujaba debajo de la ventana de la bolsa.",
  "Loot rolls": "Tiradas de botín",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La línea {ui:Best use} en una tirada de botín queda dentro de la tarjeta de la tirada, alineada con el ícono del objeto."
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La línea {ui:Best use} en una tirada de botín queda dentro de la tarjeta de la tirada, alineada con el ícono del objeto.",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "La tarjeta de la bolsa de hierbas ya no tiene una caja oscura alrededor: en la tarjeta solo se ven las casillas de la bolsa.",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "El contorno del dobladillo de la tarjeta del minimapa sigue limpio desde los lados de la franja hasta la punta, y el nombre de la zona se encoge para caber en su placa."
 }

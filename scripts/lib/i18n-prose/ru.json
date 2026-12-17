@@ -1693,5 +1693,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "После «{ui:Search the list}» по строкам бежит тонкая полоса, пока игра не ответит.",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "Карточка сумки травника показывает свои травы; игра рисовала их под окном сумки.",
  "Loot rolls": "Броски за добычу",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Строка «{ui:Best use}» при броске за добычу стоит внутри карточки броска, вровень со значком предмета."
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Строка «{ui:Best use}» при броске за добычу стоит внутри карточки броска, вровень со значком предмета.",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "Вокруг карточки сумки травника больше нет тёмной рамки: на карточке видны только ячейки сумки.",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Контур подола карточки миникарты ровно идёт от краёв полосы до острия, а название зоны уменьшается, чтобы поместиться на табличке."
 }

@@ -1687,5 +1687,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Après {ui:Search the list}, une fine barre parcourt les lignes jusqu’à la réponse du jeu.",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "La carte du sac d’herbes montre ses herbes ; le jeu les dessinait sous la fenêtre du sac.",
  "Loot rolls": "Jets de butin",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La ligne {ui:Best use} d’un jet de butin se place dans la carte du jet, alignée sur l’icône de l’objet."
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La ligne {ui:Best use} d’un jet de butin se place dans la carte du jet, alignée sur l’icône de l’objet.",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "La carte du sac d’herbes n’a plus de cadre sombre autour : seules les cases du sac s’affichent sur la carte.",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Le contour de l’ourlet de la carte de la minicarte part proprement des côtés de la bande jusqu’à la pointe, et le nom de la zone rétrécit pour tenir sur sa plaque."
 }

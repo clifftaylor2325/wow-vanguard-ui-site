@@ -1675,5 +1675,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "{ui:Search the list} 후에는 게임이 답할 때까지 얇은 막대가 줄 위로 지나갑니다.",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "약초 주머니 카드에 약초가 보입니다. 게임이 가방 창 아래에 그리고 있었습니다.",
  "Loot rolls": "전리품 주사위",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "전리품 주사위의 {ui:Best use} 줄이 주사위 카드 안에 아이템 아이콘과 나란히 놓입니다."
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "전리품 주사위의 {ui:Best use} 줄이 주사위 카드 안에 아이템 아이콘과 나란히 놓입니다.",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "약초 주머니 카드 둘레에 더 이상 어두운 상자가 없습니다. 카드에는 주머니의 칸만 보입니다.",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "미니맵 카드 밑단의 윤곽선이 표시줄 옆면에서 끝점까지 깔끔하게 이어지고, 지역 이름은 명판에 맞게 줄어듭니다."
 }
