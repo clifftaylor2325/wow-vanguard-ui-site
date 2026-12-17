@@ -780,10 +780,17 @@ RELEASE_NOTES["v1.4.0"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.4.1"] = { groups: [
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Herb pouch", text: "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.", from: [1017] },
+      { label: "Minimap", text: "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.", from: [1018] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.4.0 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.4.1 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.4.0",
+  after: "v1.4.1",
   groups: [],
 };

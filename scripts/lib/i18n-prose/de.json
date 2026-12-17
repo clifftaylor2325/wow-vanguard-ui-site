@@ -1681,5 +1681,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Nach {ui:Search the list} läuft ein dünner Balken über die Zeilen, bis das Spiel antwortet.",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "Die Kräuterbeutel-Karte zeigt ihre Kräuter; das Spiel hatte sie unter dem Taschenfenster gezeichnet.",
  "Loot rolls": "Beutewürfe",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Die Zeile {ui:Best use} bei einem Beutewurf sitzt in der Wurfkarte, bündig mit dem Gegenstandssymbol."
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Die Zeile {ui:Best use} bei einem Beutewurf sitzt in der Wurfkarte, bündig mit dem Gegenstandssymbol.",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "Die Kräuterbeutel-Karte hat keinen dunklen Kasten mehr um sich: Auf der Karte erscheinen nur die Plätze des Beutels.",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Die Saumkontur der Minikarten-Karte läuft sauber von den Seiten der Leiste bis zur Spitze, und der Zonenname schrumpft, bis er auf sein Schild passt."
 }

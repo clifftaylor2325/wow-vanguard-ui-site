@@ -1675,5 +1675,7 @@
  "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "点击“{ui:Search the list}”后，一条细条会在各行上方滑动，直到游戏返回结果。",
  "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "草药包卡片会显示里面的草药；游戏之前把它们画在了背包窗口下面。",
  "Loot rolls": "战利品掷骰",
- "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "战利品掷骰上的“{ui:Best use}”一行位于掷骰卡片内，与物品图标对齐。"
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "战利品掷骰上的“{ui:Best use}”一行位于掷骰卡片内，与物品图标对齐。",
+ "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "草药包卡片周围不再有深色方框：卡片上只显示草药包的格子。",
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "小地图卡片的下摆轮廓从信息条两侧干净地延伸到尖端，区域名会缩小以适合铭牌。"
 }
