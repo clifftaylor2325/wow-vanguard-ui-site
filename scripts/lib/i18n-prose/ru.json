@@ -1682,5 +1682,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "«{ui:Stack}» и «{ui:Max}» у торговца просят отпустить зажатую клавишу, а не ничего не делают.",
  "Boss kills": "Убитые боссы",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "Босс, убитый после /reload во время боя с ним, засчитывается в карточке подземелья.",
- "Quest map": "Журнал заданий"
+ "Quest map": "Журнал заданий",
+ "Minimap": "Миникарта",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "Под квадратной миникартой информационная полоса соединяется с ней в одну карточку: название зоны на заострённой табличке, латунный прут над стыком и полоса, свисающая под ним как знамя.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "Ожидающая почта — небольшая светящаяся ячейка на верхней полосе карты вместо конверта игры.",
+ "Addon buttons": "Кнопки аддонов",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "Ящик рядом с миникартой собирает и кнопки, которые другие аддоны создают сами, так что ни одна не лежит поверх кнопок карты.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "Доску групп можно перетаскивать за заголовок и края, и она открывается там, где вы её оставили; она непрозрачная и шире, чтобы имена помещались.",
+ "Group search": "Поиск групп",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "После «{ui:Search the list}» по строкам бежит тонкая полоса, пока игра не ответит.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "Карточка сумки травника показывает свои травы; игра рисовала их под окном сумки.",
+ "Loot rolls": "Броски за добычу",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Строка «{ui:Best use}» при броске за добычу стоит внутри карточки броска, вровень со значком предмета."
 }

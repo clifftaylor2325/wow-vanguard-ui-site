@@ -1670,5 +1670,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} und {ui:Max} beim Händler sagen dir, eine gehaltene Taste loszulassen, statt nichts zu tun.",
  "Boss kills": "Bosssiege",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "Ein Boss, der nach einem /reload in seinem Kampf fällt, zählt auf der Dungeonkarte.",
- "Quest map": "Questlog"
+ "Quest map": "Questlog",
+ "Minimap": "Minikarte",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "Unter einer eckigen Minikarte schließt sich die Infoleiste als eine Karte an, mit dem Zonennamen auf einem spitzen Schild, einer Messingstange über der Naht und der Leiste, die wie ein Banner darunter hängt.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "Wartende Post ist ein kleiner leuchtender Platz am oberen Rand der Karte statt des Umschlags des Spiels.",
+ "Addon buttons": "Addon-Buttons",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "Die Schublade neben der Minikarte sammelt auch die Buttons, die andere Addons selbst bauen, damit keiner mehr über den Buttons der Karte liegt.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "Das Gruppenbrett lässt sich an Titel und Rändern ziehen und öffnet sich dort, wo du es gelassen hast; es ist undurchsichtig und breiter, damit Namen passen.",
+ "Group search": "Gruppensuche",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Nach {ui:Search the list} läuft ein dünner Balken über die Zeilen, bis das Spiel antwortet.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "Die Kräuterbeutel-Karte zeigt ihre Kräuter; das Spiel hatte sie unter dem Taschenfenster gezeichnet.",
+ "Loot rolls": "Beutewürfe",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Die Zeile {ui:Best use} bei einem Beutewurf sitzt in der Wurfkarte, bündig mit dem Gegenstandssymbol."
 }

@@ -1676,5 +1676,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} e {ui:Max} do comerciante pedem para soltar uma tecla pressionada em vez de não fazer nada.",
  "Boss kills": "Chefes derrotados",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "Um chefe morto depois de um /reload durante a luta conta no cartão da masmorra.",
- "Quest map": "Registro de missões"
+ "Quest map": "Registro de missões",
+ "Minimap": "Minimapa",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "Sob um minimapa quadrado, a faixa de informações se junta como um só cartão, com o nome da zona numa placa pontuda, uma haste de latão sobre a emenda e a faixa pendurada embaixo como um estandarte.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "O correio à espera é um pequeno espaço aceso na faixa de cima do mapa, no lugar do envelope do jogo.",
+ "Addon buttons": "Botões de addons",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "A gaveta ao lado do minimapa também reúne os botões que outros addons criam por conta própria, então nenhum fica sobre os botões do mapa.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "O quadro de grupos se arrasta pelo título e pelas bordas e abre onde você o deixou; ele é opaco e mais largo, para os nomes caberem.",
+ "Group search": "Busca de grupos",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Depois de {ui:Search the list}, uma barra fina corre sobre as linhas até o jogo responder.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "O cartão da bolsa de ervas mostra suas ervas; o jogo as desenhava sob a janela da bolsa.",
+ "Loot rolls": "Rolagens de saque",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "A linha {ui:Best use} numa rolagem de saque fica dentro do cartão da rolagem, alinhada ao ícone do item."
 }

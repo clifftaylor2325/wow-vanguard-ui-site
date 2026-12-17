@@ -766,10 +766,24 @@ RELEASE_NOTES["v1.3.0"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.4.0"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Minimap", text: "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.", from: [1011] },
+      { label: "Mail", text: "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.", from: [1011] },
+      { label: "Addon buttons", text: "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.", from: [1011] },
+      { label: "Groups", text: "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.", from: [1015] },
+      { label: "Group search", text: "After {ui:Search the list}, a thin bar runs over the rows until the game answers.", from: [1015] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Herb pouch", text: "The herb pouch card shows its herbs; the game had drawn them under the bag window.", from: [1014] },
+      { label: "Loot rolls", text: "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.", from: [1013] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.3.0 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.4.0 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.3.0",
+  after: "v1.4.0",
   groups: [],
 };

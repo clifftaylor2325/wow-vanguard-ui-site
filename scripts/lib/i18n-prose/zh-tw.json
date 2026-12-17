@@ -1664,5 +1664,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "商人的「{ui:Stack}」和「{ui:Max}」會提示你放開按住的鍵，而不是毫無反應。",
  "Boss kills": "首領擊殺",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "在戰鬥中 /reload 後擊殺的首領也會計入地城卡片。",
- "Quest map": "任務日誌"
+ "Quest map": "任務日誌",
+ "Minimap": "小地圖",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "在方形小地圖下方，資訊條與它合成一張卡片：區域名寫在尖頭銘牌上，接縫處橫著一根黃銅桿，資訊條像旗幟一樣掛在下面。",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "待收郵件是地圖頂部條帶上一個點亮的小格，取代遊戲的信封。",
+ "Addon buttons": "插件按鈕",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "小地圖旁的抽屜也會收起其他插件自己做的按鈕，不再有按鈕壓在地圖自己的按鈕上。",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "隊伍佈告板可以拖動標題和邊緣，並在你放下的位置開啟；它不再透明，也更寬，名字能完整顯示。",
+ "Group search": "隊伍搜尋",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "點擊「{ui:Search the list}」後，一條細條會在各行上方滑動，直到遊戲回傳結果。",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "草藥包卡片會顯示裡面的草藥；遊戲之前把它們畫在了背包視窗下面。",
+ "Loot rolls": "戰利品擲骰",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "戰利品擲骰上的「{ui:Best use}」一行位於擲骰卡片內，與物品圖示對齊。"
 }

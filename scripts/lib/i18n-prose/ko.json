@@ -1664,5 +1664,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "상인의 {ui:Stack}와(과) {ui:Max}이(가) 아무것도 하지 않는 대신 누르고 있는 키를 떼라고 알려 줍니다.",
  "Boss kills": "우두머리 처치",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "전투 중 /reload 후에 처치한 우두머리도 던전 카드에 집계됩니다.",
- "Quest map": "퀘스트 목록"
+ "Quest map": "퀘스트 목록",
+ "Minimap": "미니맵",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "네모난 미니맵 아래에 정보 표시줄이 한 카드로 붙고, 지역 이름은 뾰족한 명판에, 이음새에는 놋쇠 막대가, 그 아래로 표시줄이 깃발처럼 걸립니다.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "기다리는 우편은 게임의 봉투 대신 지도 위쪽 띠의 작은 불 켜진 칸으로 보입니다.",
+ "Addon buttons": "애드온 버튼",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "미니맵 옆 서랍이 다른 애드온이 직접 만든 버튼도 모으므로, 지도 버튼 위에 놓이는 버튼이 없습니다.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "파티 게시판은 제목과 가장자리로 끌 수 있고 놓아 둔 곳에서 열리며, 불투명하고 더 넓어져 이름이 다 들어갑니다.",
+ "Group search": "파티 검색",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "{ui:Search the list} 후에는 게임이 답할 때까지 얇은 막대가 줄 위로 지나갑니다.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "약초 주머니 카드에 약초가 보입니다. 게임이 가방 창 아래에 그리고 있었습니다.",
+ "Loot rolls": "전리품 주사위",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "전리품 주사위의 {ui:Best use} 줄이 주사위 카드 안에 아이템 아이콘과 나란히 놓입니다."
 }
