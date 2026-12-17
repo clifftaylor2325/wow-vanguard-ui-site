@@ -62,7 +62,7 @@ export const MORE = {
   ChatWatch: { more: "Add phrases (for example \"LFM\") and pick the channels to watch. When someone says one, the whisper sound plays and a small toast shows who said it; click it to whisper them. Your own lines never ring.",
     check: ["phrases that ring a sound and show a toast you can click to whisper the sender", "Add phrases (\"LFM\"", "tick the channels to watch", "the whisper sound plays and a small accent-edged toast", "for 8 seconds; click it to whisper them", "your own lines (your name, alone or with your realm) never ring"], from: "Chat watch" },
   MinimapButtons: { more: "Other addons' round minimap buttons are gathered into a drawer beside the map. The small \"...\" button on the map's left edge opens it.",
-    check: ["other addons' round minimap buttons are gathered into a drawer beside the map; the small \"...\" button on the map's left edge opens and closes it"], from: "Minimap drawer" },
+    check: ["other addons' round minimap buttons are gathered into a drawer beside the map", "the small \"...\" button on the map's left edge opens and closes it"], from: "Minimap drawer" },
   AutoAccept: { more: "Accept summons (one offered in a fight is taken when it ends), accept resurrections, and loot faster. Each one is off until you switch it on.",
     check: ["each off until you switch it on, under Game windows", "accept summons (one offered in a fight is taken when the fight ends", "accept resurrections", "and faster auto-loot"], from: "Auto-accept" },
   Waypoints: { more: "Type /way with coordinates, such as /way 45.2 61.8, to put a waypoint on the map you're on, and the game's own navigation arrow points to it. While the world map is open, a line along its bottom shows your coordinates and the cursor's.",

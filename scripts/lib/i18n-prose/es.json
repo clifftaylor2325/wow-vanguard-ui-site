@@ -1676,5 +1676,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} y {ui:Max} del mercader te piden soltar una tecla pulsada en vez de no hacer nada.",
  "Boss kills": "Jefes derrotados",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "Un jefe derrotado tras un /reload en su combate cuenta en la tarjeta de mazmorra.",
- "Quest map": "Registro de misiones"
+ "Quest map": "Registro de misiones",
+ "Minimap": "Minimapa",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "Bajo un minimapa cuadrado, la franja de información se une como una sola tarjeta, con el nombre de la zona en una placa en punta, una barra de latón sobre la unión y la franja colgando debajo como un estandarte.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "El correo en espera es una pequeña casilla iluminada en la banda superior del mapa en lugar del sobre del juego.",
+ "Addon buttons": "Botones de addons",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "El cajón junto al minimapa también reúne los botones que otros addons crean por su cuenta, así que ninguno queda sobre los botones del mapa.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "El tablón de grupos se arrastra por su título y sus bordes y se abre donde lo dejaste; es opaco y más ancho, para que quepan los nombres.",
+ "Group search": "Búsqueda de grupos",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Tras {ui:Search the list}, una barra fina recorre las filas hasta que el juego responde.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "La tarjeta de la bolsa de hierbas muestra sus hierbas; el juego las dibujaba bajo la ventana de la bolsa.",
+ "Loot rolls": "Tiradas de botín",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La línea {ui:Best use} en una tirada de botín queda dentro de la tarjeta de la tirada, alineada con el icono del objeto."
 }

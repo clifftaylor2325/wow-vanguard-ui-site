@@ -1676,5 +1676,16 @@
  "A merchant's {ui:Stack} and {ui:Max} say to let go of a held key instead of doing nothing.": "{ui:Stack} et {ui:Max} chez le marchand vous disent de relâcher une touche maintenue au lieu de ne rien faire.",
  "Boss kills": "Boss vaincus",
  "A boss killed after a /reload in its fight counts on the dungeon card.": "Un boss tué après un /reload pendant son combat compte sur la carte de donjon.",
- "Quest map": "Journal de quêtes"
+ "Quest map": "Journal de quêtes",
+ "Minimap": "Minicarte",
+ "Under a square minimap the info strip joins on as one card, with the zone name on a pointed plate, a brass rod across the seam and the strip hanging below it like a banner.": "Sous une minicarte carrée, la bande d’infos s’y joint en une seule carte, avec le nom de la zone sur une plaque en pointe, une tringle de laiton sur la jointure et la bande suspendue dessous comme une bannière.",
+ "Mail waiting is a small lit slot on the map's top band instead of the game's envelope.": "Le courrier en attente est une petite case allumée sur le bandeau du haut de la carte au lieu de l’enveloppe du jeu.",
+ "Addon buttons": "Boutons d’addons",
+ "The drawer beside the minimap also gathers the buttons other addons make themselves, so none sits over the map's own buttons.": "Le tiroir à côté de la minicarte rassemble aussi les boutons que d’autres addons créent eux-mêmes, si bien qu’aucun ne recouvre les boutons de la carte.",
+ "The group board drags by its title and edges and opens where you left it, and it is opaque and wider, so names fit.": "Le tableau des groupes se déplace par son titre et ses bords et s’ouvre là où vous l’avez laissé ; il est opaque et plus large, pour que les noms tiennent.",
+ "Group search": "Recherche de groupes",
+ "After {ui:Search the list}, a thin bar runs over the rows until the game answers.": "Après {ui:Search the list}, une fine barre parcourt les lignes jusqu’à la réponse du jeu.",
+ "The herb pouch card shows its herbs; the game had drawn them under the bag window.": "La carte du sac d’herbes montre ses herbes ; le jeu les dessinait sous la fenêtre du sac.",
+ "Loot rolls": "Jets de butin",
+ "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La ligne {ui:Best use} d’un jet de butin se place dans la carte du jet, alignée sur l’icône de l’objet."
 }
