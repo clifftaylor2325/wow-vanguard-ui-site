@@ -1609,7 +1609,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Scegli una scena sopra l’immagine. L’indirizzo la segue, quindi un link apre la stessa scena.",
  "Open it on its own page": "Aprila in una pagina a sé",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Oppure <a href=\"/try/\">prova Vanguard nel tuo browser</a>: il suo codice, dal vivo",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Alcune icone in alto a destra del tuo personaggio seguono i potenziamenti che ti interessano, grigie con un punto esclamativo rosso finché ne manca uno che mantieni.",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Alcune icone appena sotto le tue barre delle azioni seguono i potenziamenti che ti interessano, grigie con un punto esclamativo rosso finché ne manca uno che mantieni.",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "Può seguire anche un effetto che il gioco illumina, un tempo di recupero e il tuo indebolimento sul bersaglio; mostra e avvisa, e non lancia mai nulla.",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "Quando chiudi un istruttore, un avviso dice quanti incantesimi o gradi nuovi hai ricevuto, e la sua scheda dice dove è finito ciascuno.",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap} mette un grado nuovo sul pulsante che tiene ancora il vecchio e {ui:Place} mette un incantesimo nuovo sul primo pulsante vuoto, entrambi a combattimento finito.",
@@ -1689,5 +1689,9 @@
  "Loot rolls": "Tiri per il bottino",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "La riga {ui:Best use} su un tiro per il bottino sta dentro la scheda del tiro, allineata con l’icona dell’oggetto.",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "La scheda della borsa delle erbe non ha più un riquadro scuro intorno: sulla scheda si vedono solo gli spazi della borsa.",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Il contorno dell’orlo della scheda della minimappa prosegue pulito dai lati della striscia fino alla punta, e il nome della zona si rimpicciolisce per stare sulla sua targa."
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Il contorno dell’orlo della scheda della minimappa prosegue pulito dai lati della striscia fino alla punta, e il nome della zona si rimpicciolisce per stare sulla sua targa.",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "La lista di controllo parte spenta, anche in un profilo che non l’ha mai cambiata; accendila in Moduli e le tue righe sono ancora lì. Il suo posto è appena sotto le barre delle azioni.",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} nel registro delle missioni apre la bacheca dei gruppi accanto al registro e davanti a esso.",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Il cassetto accanto alla minimappa mostra i pulsanti degli altri addon a colori pieni, senza che si veda nulla dietro."
 }

@@ -1597,7 +1597,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "그림 위에서 장면을 고르세요. 주소가 따라가므로 링크를 열면 같은 장면이 열립니다.",
  "Open it on its own page": "별도 페이지에서 열기",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "또는 <a href=\"/try/\">브라우저에서 Vanguard를 체험하세요</a>: 실제 코드, 실시간",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "캐릭터 오른쪽 위의 아이콘 몇 개가 신경 쓰는 강화 효과를 따라가며, 유지하던 효과가 사라지면 빨간 느낌표와 함께 회색으로 보입니다.",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "행동 단축바 바로 아래의 아이콘 몇 개가 신경 쓰는 강화 효과를 따라가며, 유지하던 효과가 사라지면 빨간 느낌표와 함께 회색으로 보입니다.",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "게임이 밝혀 주는 발동 효과, 재사용 대기시간, 대상에 건 내 약화 효과도 따라갈 수 있습니다. 보여 주고 알려 줄 뿐 아무것도 시전하지 않습니다.",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "훈련사 창을 닫으면 알림이 새 주문이나 등급이 몇 개인지 알려 주고, 그 카드가 각각 어디로 갔는지 알려 줍니다.",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap}은(는) 옛 등급이 남아 있는 버튼에 새 등급을 놓고, {ui:Place}은(는) 새 주문을 첫 빈 버튼에 놓으며, 둘 다 전투가 끝난 뒤에 합니다.",
@@ -1677,5 +1677,9 @@
  "Loot rolls": "전리품 주사위",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "전리품 주사위의 {ui:Best use} 줄이 주사위 카드 안에 아이템 아이콘과 나란히 놓입니다.",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "약초 주머니 카드 둘레에 더 이상 어두운 상자가 없습니다. 카드에는 주머니의 칸만 보입니다.",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "미니맵 카드 밑단의 윤곽선이 표시줄 옆면에서 끝점까지 깔끔하게 이어지고, 지역 이름은 명판에 맞게 줄어듭니다."
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "미니맵 카드 밑단의 윤곽선이 표시줄 옆면에서 끝점까지 깔끔하게 이어지고, 지역 이름은 명판에 맞게 줄어듭니다.",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "감시 목록은 꺼진 채로 시작하며, 한 번도 바꾸지 않은 프로필에서도 마찬가지입니다. 모듈에서 켜면 줄은 그대로 남아 있습니다. 자리는 행동 단축바 바로 아래입니다.",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "퀘스트 목록의 {ui:Find a group}은(는) 파티 게시판을 목록 옆, 목록 앞에 엽니다.",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "미니맵 옆 서랍이 다른 애드온의 버튼을 선명한 색으로 보여 주며, 뒤의 것이 비쳐 보이지 않습니다."
 }

@@ -374,7 +374,7 @@ export const LONGER = {
     R("Its tooltip, its loot roll and the dungeon card then say so, and trade chat rings when someone links it.", "its tooltip says \"On your wanted list\", in green", "a loot roll for it says so first on Best use's roll line", "the dungeon card counts the wanted items that drop where you stand", "a line on a numbered channel (trade chat) that links it rings"),
   ],
   WatchList: [
-    R("A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.", "puts a few icons up and right of your character", "for the buffs you care about", "while it is gone its icon shows greyed with a red \"!\""),
+    R("A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.", "puts a few icons just under your action bars", "for the buffs you care about", "while it is gone its icon shows greyed with a red \"!\""),
     R("It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.", "a spell the game has lit on its buttons", "a spell you cast that went on a cooldown longer than the global one", "a debuff you put on a target", "It shows and tells; it never casts"),
   ],
   TownRun: [

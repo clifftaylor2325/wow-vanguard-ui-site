@@ -1597,7 +1597,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "在画面上方选择一个场景。地址会随之变化，因此链接会打开同一场景。",
  "Open it on its own page": "在单独页面中打开",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "或者<a href=\"/try/\">在浏览器中试用 Vanguard</a>：它自己的代码，实时运行",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "角色右上方的几个图标会跟踪你在意的增益，你保持的某个增益消失时，图标变灰并带一个红色感叹号。",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "动作条正下方的几个图标会跟踪你在意的增益，你保持的某个增益消失时，图标变灰并带一个红色感叹号。",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "它也能跟踪游戏点亮的触发效果、一个冷却，以及你在目标身上的减益；它只显示和提醒，从不施放任何东西。",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "关闭训练师窗口时，一条通知会说你得到了几个新法术或新等级，它的卡片会说明每一个放到了哪里。",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap} 把新等级放到仍放着旧等级的按钮上，{ui:Place} 把新法术放到第一个空按钮上，两者都在战斗结束后进行。",
@@ -1677,5 +1677,9 @@
  "Loot rolls": "战利品掷骰",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "战利品掷骰上的“{ui:Best use}”一行位于掷骰卡片内，与物品图标对齐。",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "草药包卡片周围不再有深色方框：卡片上只显示草药包的格子。",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "小地图卡片的下摆轮廓从信息条两侧干净地延伸到尖端，区域名会缩小以适合铭牌。"
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "小地图卡片的下摆轮廓从信息条两侧干净地延伸到尖端，区域名会缩小以适合铭牌。",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "监视列表默认关闭，从未切换过它的配置也一样；在“模块”中打开它，你的条目仍然保留。它的位置在动作条正下方。",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "任务日志中的“{ui:Find a group}”会在日志旁边、日志前面打开队伍布告板。",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "小地图旁的抽屉以完整颜色显示其他插件的按钮，后面的东西不再透出来。"
 }

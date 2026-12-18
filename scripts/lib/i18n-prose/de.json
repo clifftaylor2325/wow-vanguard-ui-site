@@ -1603,7 +1603,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Wähl über dem Bild eine Szene. Die Adresse folgt ihr, also öffnet ein Link dieselbe Szene.",
  "Open it on its own page": "Auf eigener Seite öffnen",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Oder <a href=\"/try/\">probier Vanguard im Browser aus</a>: sein eigener Code, live",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Ein paar Symbole rechts oberhalb deines Charakters folgen den Buffs, die dir wichtig sind, ausgegraut mit einem roten Ausrufezeichen, solange einer fehlt, den du aufrechterhältst.",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Ein paar Symbole direkt unter deinen Aktionsleisten folgen den Buffs, die dir wichtig sind, ausgegraut mit einem roten Ausrufezeichen, solange einer fehlt, den du aufrechterhältst.",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "Es kann auch einem Proc folgen, den das Spiel aufleuchten lässt, einer Abklingzeit und deinem Debuff auf deinem Ziel; es zeigt und sagt an und wirkt nie etwas.",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "Wenn du einen Lehrer schließt, sagt eine Meldung, wie viele neue Zauber oder Ränge du bekommen hast, und ihre Karte sagt, wo jeder gelandet ist.",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap} legt einen neuen Rang auf den Button, der noch den alten hält, und {ui:Place} legt einen neuen Zauber auf den ersten leeren Button, beides sobald ein Kampf vorbei ist.",
@@ -1683,5 +1683,9 @@
  "Loot rolls": "Beutewürfe",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Die Zeile {ui:Best use} bei einem Beutewurf sitzt in der Wurfkarte, bündig mit dem Gegenstandssymbol.",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "Die Kräuterbeutel-Karte hat keinen dunklen Kasten mehr um sich: Auf der Karte erscheinen nur die Plätze des Beutels.",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Die Saumkontur der Minikarten-Karte läuft sauber von den Seiten der Leiste bis zur Spitze, und der Zonenname schrumpft, bis er auf sein Schild passt."
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Die Saumkontur der Minikarten-Karte läuft sauber von den Seiten der Leiste bis zur Spitze, und der Zonenname schrumpft, bis er auf sein Schild passt.",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "Die Beobachtungsliste startet ausgeschaltet, auch in einem Profil, das sie nie geschaltet hat; schalte sie unter Module ein, und deine Zeilen sind noch da. Ihr Platz ist direkt unter den Aktionsleisten.",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} im Questlog öffnet das Gruppenbrett neben dem Log und davor.",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Die Schublade neben der Minikarte zeigt die Buttons anderer Addons in voller Farbe, ohne dass etwas dahinter durchscheint."
 }
