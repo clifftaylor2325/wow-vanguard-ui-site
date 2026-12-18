@@ -1615,7 +1615,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Выберите сцену над картинкой. Адрес следует за ней, так что ссылка откроет ту же сцену.",
  "Open it on its own page": "Открыть на отдельной странице",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Или <a href=\"/try/\">попробуйте Vanguard в браузере</a>: его собственный код, вживую",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Несколько значков вверху справа от вашего персонажа следят за важными для вас эффектами: серый значок с красным восклицательным знаком, пока нет того, что вы поддерживаете.",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Несколько значков прямо под вашими панелями команд следят за важными для вас эффектами: серый значок с красным восклицательным знаком, пока нет того, что вы поддерживаете.",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "Он может следить и за способностью, которую игра подсвечивает, за восстановлением и за вашим ослаблением на цели; он показывает и сообщает, но никогда ничего не применяет.",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "Когда вы закрываете окно учителя, уведомление говорит, сколько новых заклинаний или рангов вы получили, а его карточка — куда попало каждое.",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap} ставит новый ранг на кнопку, где ещё стоит старый, а {ui:Place} ставит новое заклинание на первую пустую кнопку, оба — после боя.",
@@ -1695,5 +1695,9 @@
  "Loot rolls": "Броски за добычу",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "Строка «{ui:Best use}» при броске за добычу стоит внутри карточки броска, вровень со значком предмета.",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "Вокруг карточки сумки травника больше нет тёмной рамки: на карточке видны только ячейки сумки.",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Контур подола карточки миникарты ровно идёт от краёв полосы до острия, а название зоны уменьшается, чтобы поместиться на табличке."
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "Контур подола карточки миникарты ровно идёт от краёв полосы до острия, а название зоны уменьшается, чтобы поместиться на табличке.",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "Список наблюдения изначально выключен, даже в профиле, где его никогда не переключали; включите его в разделе «Модули», и ваши строки останутся на месте. Его место — прямо под панелями команд.",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "«{ui:Find a group}» в журнале заданий открывает доску групп рядом с журналом и поверх него.",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Ящик рядом с миникартой показывает кнопки других аддонов в полном цвете, и ничего позади не просвечивает."
 }

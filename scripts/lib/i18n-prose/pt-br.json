@@ -1609,7 +1609,7 @@
  "Pick a scene above the picture. The address follows it, so a link opens the same scene.": "Escolha uma cena acima da imagem. O endereço a acompanha, então um link abre a mesma cena.",
  "Open it on its own page": "Abrir em uma página própria",
  "Or <a href=\"/try/\">try Vanguard in your browser</a>: its own code, live": "Ou <a href=\"/try/\">experimente o Vanguard no seu navegador</a>: o próprio código, ao vivo",
- "A few icons up and right of your character follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Alguns ícones acima e à direita do seu personagem acompanham os bônus que importam para você, em cinza com um ponto de exclamação vermelho enquanto falta um que você mantém.",
+ "A few icons just under your action bars follow the buffs you care about, greyed with a red \"!\" while one you keep up is gone.": "Alguns ícones logo abaixo das suas barras de ação acompanham os bônus que importam para você, em cinza com um ponto de exclamação vermelho enquanto falta um que você mantém.",
  "It can also follow a proc the game lights, a cooldown and your debuff on your target; it shows and tells, and never casts.": "Também pode acompanhar um efeito que o jogo acende, uma recarga e a sua penalidade no seu alvo; mostra e avisa, e nunca lança nada.",
  "When you close a trainer, a notice says how many new spells or ranks you got, and its card says where each one went.": "Quando você fecha um instrutor, um aviso diz quantos feitiços ou níveis de feitiço novos você ganhou, e o cartão diz onde cada um foi parar.",
  "{ui:Swap} puts a new rank on the button that still holds the old one and {ui:Place} puts a new spell on the first empty button, both once a fight is over.": "{ui:Swap} põe um nível novo no botão que ainda tem o antigo e {ui:Place} põe um feitiço novo no primeiro botão vazio, os dois quando o combate termina.",
@@ -1689,5 +1689,9 @@
  "Loot rolls": "Rolagens de saque",
  "The {ui:Best use} line on a loot roll sits inside the roll card, lined up with the item icon.": "A linha {ui:Best use} numa rolagem de saque fica dentro do cartão da rolagem, alinhada ao ícone do item.",
  "The herb pouch card no longer has a dark box round it: only the pouch's slots show on the card.": "O cartão da bolsa de ervas não tem mais uma caixa escura em volta: só os espaços da bolsa aparecem no cartão.",
- "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "O contorno da barra do cartão do minimapa segue limpo dos lados da faixa até a ponta, e o nome da zona encolhe para caber na placa."
+ "The minimap card's hem outline runs on cleanly from the strip's sides to the point, and the zone name shrinks to fit its plate.": "O contorno da barra do cartão do minimapa segue limpo dos lados da faixa até a ponta, e o nome da zona encolhe para caber na placa.",
+ "{ui:Watch list}": "{ui:Watch list}",
+ "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "A lista de vigia começa desligada, também num perfil que nunca a mudou; ligue-a em Módulos e suas linhas continuam lá. O lugar dela é logo abaixo das barras de ação.",
+ "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} no registro de missões abre o quadro de grupos ao lado do registro e na frente dele.",
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "A gaveta ao lado do minimapa mostra os botões de outros addons em cores plenas, sem nada atrás aparecendo."
 }

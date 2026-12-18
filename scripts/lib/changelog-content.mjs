@@ -787,10 +787,20 @@ RELEASE_NOTES["v1.4.1"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.4.2"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "{ui:Watch list}", text: "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.", from: [1020] },
+      { label: "Groups", text: "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.", from: [1022] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "Addon buttons", text: "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.", from: [1021] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.4.1 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.4.2 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.4.1",
+  after: "v1.4.2",
   groups: [],
 };
