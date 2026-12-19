@@ -1693,5 +1693,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "La liste de surveillance démarre désactivée, même sur un profil qui ne l’a jamais réglée ; activez-la dans Modules et vos lignes sont toujours là. Sa place est juste sous les barres d’action.",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} dans le journal de quêtes ouvre le tableau des groupes à côté du journal et devant lui.",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Le tiroir à côté de la minicarte affiche les boutons des autres addons en pleines couleurs, sans que rien derrière ne transparaisse."
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Le tiroir à côté de la minicarte affiche les boutons des autres addons en pleines couleurs, sans que rien derrière ne transparaisse.",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "À la première connexion d’un nouveau personnage, l’alerte de perte de contrôle garde sa taille habituelle au lieu de déclencher une erreur d’échelle.",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "Les lignes suivantes d’une erreur sont décalées sous elle, si bien que la note de contamination du jeu reste avec l’erreur à laquelle elle appartient.",
+ "Auction scan": "Analyse des enchères",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "Pendant une analyse, son bouton dit où elle en est (attente de l’hôtel, lecture, enregistrement des prix), une jauge se remplit dessous, et la ligne en dessous compte les annonces, puis les objets.",
+ "Auction scan chat": "Analyse dans la discussion",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "La discussion indique quand une analyse commence, combien d’annonces l’hôtel a envoyées, et quand l’hôtel a fermé avant que chaque annonce soit lue.",
+ "Auction prices": "Prix des enchères",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "Une liste que l’hôtel des ventes envoie en plusieurs parties est lue en entier ; avant, seule sa première partie recevait un prix."
 }

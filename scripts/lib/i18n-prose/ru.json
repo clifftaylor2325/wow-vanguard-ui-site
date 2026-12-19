@@ -1699,5 +1699,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "Список наблюдения изначально выключен, даже в профиле, где его никогда не переключали; включите его в разделе «Модули», и ваши строки останутся на месте. Его место — прямо под панелями команд.",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "«{ui:Find a group}» в журнале заданий открывает доску групп рядом с журналом и поверх него.",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Ящик рядом с миникартой показывает кнопки других аддонов в полном цвете, и ничего позади не просвечивает."
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Ящик рядом с миникартой показывает кнопки других аддонов в полном цвете, и ничего позади не просвечивает.",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "При первом входе нового персонажа оповещение о потере контроля сохраняет свой обычный размер, а не вызывает ошибку масштаба.",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "Следующие строки ошибки идут с отступом под ней, так что пометка игры о заражении остаётся рядом со своей ошибкой.",
+ "Auction scan": "Сканирование аукциона",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "Пока идёт сканирование, его кнопка показывает этап (ожидание аукциона, чтение, сохранение цен), полоска под ней заполняется, а строка ниже считает лоты, затем предметы.",
+ "Auction scan chat": "Сканирование в чате",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "Чат сообщает, когда сканирование началось, сколько лотов прислал аукцион и что аукцион закрылся, прежде чем были прочитаны все лоты.",
+ "Auction prices": "Цены аукциона",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "Список, который аукцион присылает частями, читается целиком; раньше цены получала только его первая часть."
 }

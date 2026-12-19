@@ -1693,5 +1693,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "A lista de vigia começa desligada, também num perfil que nunca a mudou; ligue-a em Módulos e suas linhas continuam lá. O lugar dela é logo abaixo das barras de ação.",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} no registro de missões abre o quadro de grupos ao lado do registro e na frente dele.",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "A gaveta ao lado do minimapa mostra os botões de outros addons em cores plenas, sem nada atrás aparecendo."
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "A gaveta ao lado do minimapa mostra os botões de outros addons em cores plenas, sem nada atrás aparecendo.",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "No primeiro login de um personagem novo, o alerta de perda de controle mantém o tamanho de sempre em vez de gerar um erro de escala.",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "As linhas seguintes de um erro ficam recuadas abaixo dele, então a nota de contaminação do jogo fica junto do erro a que pertence.",
+ "Auction scan": "Varredura do leilão",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "Enquanto uma varredura roda, o botão dela diz em que ponto está (esperando a casa, lendo, salvando preços), uma barra abaixo se enche e a linha de baixo conta anúncios, depois itens.",
+ "Auction scan chat": "Varredura no bate-papo",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "O bate-papo diz quando uma varredura começa, quantos anúncios a casa enviou e quando a casa fechou antes de todos os anúncios serem lidos.",
+ "Auction prices": "Preços do leilão",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "Uma lista que a casa de leilões envia em partes é lida inteira; antes, só a primeira parte recebia preço."
 }
