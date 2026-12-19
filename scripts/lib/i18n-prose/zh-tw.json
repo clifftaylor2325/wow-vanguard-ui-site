@@ -1681,5 +1681,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "監視清單預設關閉，從未切換過它的設定檔也一樣；在「模組」中開啟它，你的條目仍會保留。它的位置在快捷列正下方。",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "任務日誌中的「{ui:Find a group}」會在日誌旁邊、日誌前面開啟隊伍佈告板。",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "小地圖旁的抽屜以完整顏色顯示其他插件的按鈕，後面的東西不再透出來。"
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "小地圖旁的抽屜以完整顏色顯示其他插件的按鈕，後面的東西不再透出來。",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "新角色首次登入時，失控提示保持平常大小，不再引發縮放錯誤。",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "錯誤的後續行縮排顯示在其下方，遊戲的汙染提示會留在它所屬的錯誤旁邊。",
+ "Auction scan": "拍賣掃描",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "掃描進行時，按鈕會顯示進度（等待拍賣場、讀取中、儲存價格），下方的進度條逐漸填滿，再下面一行先計算拍賣條目，再計算物品。",
+ "Auction scan chat": "拍賣掃描聊天",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "聊天會說明掃描何時開始、拍賣場傳送了多少條目，以及拍賣場在讀完所有條目前關閉。",
+ "Auction prices": "拍賣價格",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "拍賣場分批傳送的清單會完整讀取；以前只給第一批定價。"
 }

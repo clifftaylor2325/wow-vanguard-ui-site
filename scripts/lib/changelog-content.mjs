@@ -797,10 +797,22 @@ RELEASE_NOTES["v1.4.2"] = { groups: [
     ] },
 ] };
 
+RELEASE_NOTES["v1.4.3"] = { groups: [
+    { id: "improved", title: "Improved", items: [
+      { label: "Auction scan", text: "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.", from: [1025] },
+      { label: "Auction scan chat", text: "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.", from: [1025] },
+    ] },
+    { id: "fixed", title: "Fixed", items: [
+      { label: "{ui:Loss of control}", text: "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.", from: [1024] },
+      { label: "{ui:Bug log}", text: "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.", from: [1024] },
+      { label: "Auction prices", text: "A list the auction house sends in parts is read whole; before, only its first part was priced.", from: [1025] },
+    ] },
+] };
+
 // What's merged since the release named in `after`: shown only while that is
 // still the current release, so it can't go stale after the next one ships.
-// Nothing yet: v1.4.2 is the current release, and the pinned source is its commit.
+// Nothing yet: v1.4.3 is the current release, and the pinned source is its commit.
 export const NEXT_RELEASE = {
-  after: "v1.4.2",
+  after: "v1.4.3",
   groups: [],
 };

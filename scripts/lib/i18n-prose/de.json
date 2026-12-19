@@ -1687,5 +1687,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "Die Beobachtungsliste startet ausgeschaltet, auch in einem Profil, das sie nie geschaltet hat; schalte sie unter Module ein, und deine Zeilen sind noch da. Ihr Platz ist direkt unter den Aktionsleisten.",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} im Questlog öffnet das Gruppenbrett neben dem Log und davor.",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Die Schublade neben der Minikarte zeigt die Buttons anderer Addons in voller Farbe, ohne dass etwas dahinter durchscheint."
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Die Schublade neben der Minikarte zeigt die Buttons anderer Addons in voller Farbe, ohne dass etwas dahinter durchscheint.",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "Beim ersten Login eines neuen Charakters behält die Kontrollverlust-Meldung ihre übliche Größe, statt einen Skalierungsfehler auszulösen.",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "Die weiteren Zeilen eines Fehlers stehen eingerückt darunter, sodass der Taint-Hinweis des Spiels bei dem Fehler bleibt, zu dem er gehört.",
+ "Auction scan": "Auktionsscan",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "Während ein Scan läuft, sagt sein Button, wo er steht (wartet auf das Auktionshaus, liest, speichert Preise), eine Leiste darunter füllt sich, und die Zeile darunter zählt Angebote, dann Gegenstände.",
+ "Auction scan chat": "Auktionsscan im Chat",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "Der Chat sagt, wann ein Scan beginnt, wie viele Angebote das Auktionshaus geschickt hat und wann es schloss, bevor jedes Angebot gelesen war.",
+ "Auction prices": "Auktionspreise",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "Eine Liste, die das Auktionshaus in Teilen schickt, wird ganz gelesen; vorher wurde nur ihr erster Teil bepreist."
 }

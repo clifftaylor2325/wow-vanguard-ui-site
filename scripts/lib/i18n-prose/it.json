@@ -1693,5 +1693,15 @@
  "{ui:Watch list}": "{ui:Watch list}",
  "The watch list starts off, also on a profile that never switched it; turn it on under Modules and your lines are still there. Its spot is just under the action bars.": "La lista di controllo parte spenta, anche in un profilo che non l’ha mai cambiata; accendila in Moduli e le tue righe sono ancora lì. Il suo posto è appena sotto le barre delle azioni.",
  "{ui:Find a group} in the quest log opens the group board beside the log and in front of it.": "{ui:Find a group} nel registro delle missioni apre la bacheca dei gruppi accanto al registro e davanti a esso.",
- "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Il cassetto accanto alla minimappa mostra i pulsanti degli altri addon a colori pieni, senza che si veda nulla dietro."
+ "The drawer beside the minimap draws other addons' buttons in full colour, with nothing behind showing through.": "Il cassetto accanto alla minimappa mostra i pulsanti degli altri addon a colori pieni, senza che si veda nulla dietro.",
+ "{ui:Loss of control}": "{ui:Loss of control}",
+ "On a new character's first login, the loss of control alert keeps its usual size instead of raising a scale error.": "Al primo accesso di un nuovo personaggio, l’avviso di perdita di controllo mantiene la sua dimensione abituale invece di sollevare un errore di scala.",
+ "{ui:Bug log}": "{ui:Bug log}",
+ "An error's further lines are indented under it, so the game's taint note stays with the error it belongs to.": "Le righe successive di un errore sono rientrate sotto di esso, così la nota di contaminazione del gioco resta con l’errore a cui appartiene.",
+ "Auction scan": "Scansione dell’asta",
+ "While a scan runs, its button says where it is (waiting for the house, reading, saving prices), a meter under it fills, and the line below counts listings, then items.": "Mentre una scansione è in corso, il suo pulsante dice a che punto è (in attesa della casa, lettura, salvataggio dei prezzi), una barra sotto si riempie e la riga sotto conta le inserzioni, poi gli oggetti.",
+ "Auction scan chat": "Scansione in chat",
+ "Chat says when a scan starts, how many listings the house sent, and when the house closed before every listing was read.": "La chat dice quando inizia una scansione, quante inserzioni ha mandato la casa e quando la casa ha chiuso prima che ogni inserzione fosse letta.",
+ "Auction prices": "Prezzi dell’asta",
+ "A list the auction house sends in parts is read whole; before, only its first part was priced.": "Una lista che la casa d’aste manda in parti viene letta tutta; prima solo la sua prima parte riceveva un prezzo."
 }
